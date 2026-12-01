@@ -1,0 +1,14 @@
+test,result
+desktop/tests/test_desktop.py::test_background_and_card_shapes,PASSED
+desktop/tests/test_desktop.py::test_text_contrast_on_glass,PASSED
+desktop/tests/test_desktop.py::test_text_contrast_on_highlight_cards,PASSED
+desktop/tests/test_desktop.py::test_gauges_render_at_requested_size,PASSED
+desktop/tests/test_desktop.py::test_line_chart_is_transparent,PASSED
+desktop/tests/test_desktop.py::test_scaling,PASSED
+tests/test_dashboard.py::test_spearman_perfect_agreement,PASSED
+tests/test_dashboard.py::test_quality_gate,PASSED
+tests/test_dashboard.py::test_risk_scoring,PASSED
+tests/test_dashboard.py::test_run_validation_on_sample,PASSED
+tests/test_dashboard.py::test_dashboard_renders,PASSED
+tests/test_dashboard.py::test_dashboard_uses_deploy_data_when_outputs_missing,PASSED
+[1],SKIPPED

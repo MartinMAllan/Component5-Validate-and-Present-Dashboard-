@@ -1,0 +1,1168 @@
+rsa_region,skill,skill_group,postings,demand_share,weighted_hours,supply_share,gap,region_postings,has_supply_data,small_cell,rank_in_region
+Aberdeen City and Shire,customer service,Transversal,281.0,0.06515,0.0,0.0,0.06515,2625,False,False,1
+Aberdeen City and Shire,oil and gas,Engineering,220.0,0.05101,0.0,0.0,0.05101,2625,False,False,2
+Aberdeen City and Shire,drive vehicles,Logistics,175.0,0.04058,0.0,0.0,0.04058,2625,False,False,3
+Aberdeen City and Shire,operations management,Management,156.0,0.03617,0.0,0.0,0.03617,2625,False,False,4
+Aberdeen City and Shire,sales techniques,Sales,119.0,0.02759,0.0,0.0,0.02759,2625,False,False,5
+Aberdeen City and Shire,retail sales,Sales,116.0,0.0269,0.0,0.0,0.0269,2625,False,False,6
+Aberdeen City and Shire,personal care,Health,115.0,0.02666,0.0,0.0,0.02666,2625,False,False,7
+Aberdeen City and Shire,human resources,Management,111.0,0.02574,0.0,0.0,0.02574,2625,False,False,8
+Aberdeen City and Shire,risk management,Finance,110.0,0.0255,0.0,0.0,0.0255,2625,False,False,9
+Aberdeen City and Shire,leadership,Management,101.0,0.02342,0.0,0.0,0.02342,2625,False,False,10
+Aberdeen City and Shire,cook,Hospitality,100.0,0.02319,0.0,0.0,0.02319,2625,False,False,11
+Aberdeen City and Shire,hotel management,Hospitality,98.0,0.02272,0.0,0.0,0.02272,2625,False,False,12
+Aberdeen City and Shire,construction,Construction,97.0,0.02249,0.0,0.0,0.02249,2625,False,False,13
+Aberdeen City and Shire,manage staff,Management,90.0,0.02087,0.0,0.0,0.02087,2625,False,False,14
+Aberdeen City and Shire,cleaning,Hospitality,75.0,0.01739,0.0,0.0,0.01739,2625,False,False,15
+Aberdeen City and Shire,lean manufacturing,Engineering,75.0,0.01739,0.0,0.0,0.01739,2625,False,False,16
+Aberdeen City and Shire,accounting,Finance,71.0,0.01646,0.0,0.0,0.01646,2625,False,False,17
+Aberdeen City and Shire,travel services,Hospitality,71.0,0.01646,0.0,0.0,0.01646,2625,False,False,18
+Aberdeen City and Shire,administration,Transversal,69.0,0.016,0.0,0.0,0.016,2625,False,False,19
+Aberdeen City and Shire,environmental management,Science,69.0,0.016,0.0,0.0,0.016,2625,False,False,20
+Aberdeen City and Shire,nursing,Health,66.0,0.0153,0.0,0.0,0.0153,2625,False,False,21
+Aberdeen City and Shire,communication,Transversal,60.0,0.01391,0.0,0.0,0.01391,2625,False,False,22
+Aberdeen City and Shire,maintain electrical equipment,Engineering,58.0,0.01345,0.0,0.0,0.01345,2625,False,False,23
+Aberdeen City and Shire,HGV driving,Logistics,57.0,0.01322,0.0,0.0,0.01322,2625,False,False,24
+Aberdeen City and Shire,manufacturing operations,Engineering,57.0,0.01322,0.0,0.0,0.01322,2625,False,False,25
+Aberdeen City and Shire,teaching,Education,53.0,0.01229,0.0,0.0,0.01229,2625,False,False,26
+Aberdeen City and Shire,project management,Management,51.0,0.01182,0.0,0.0,0.01182,2625,False,False,27
+Aberdeen City and Shire,taxation,Finance,51.0,0.01182,0.0,0.0,0.01182,2625,False,False,28
+Aberdeen City and Shire,childcare,Education,48.0,0.01113,0.0,0.0,0.01113,2625,False,False,29
+Aberdeen City and Shire,legal advice,Legal,48.0,0.01113,0.0,0.0,0.01113,2625,False,False,30
+Aberdeen City and Shire,time management,Transversal,48.0,0.01113,0.0,0.0,0.01113,2625,False,False,31
+Aberdeen City and Shire,warehouse operations,Logistics,47.0,0.0109,0.0,0.0,0.0109,2625,False,False,32
+Aberdeen City and Shire,clinical assessment,Health,45.0,0.01043,0.0,0.0,0.01043,2625,False,False,33
+Aberdeen City and Shire,budgeting,Finance,43.0,0.00997,0.0,0.0,0.00997,2625,False,False,34
+Aberdeen City and Shire,civil engineering,Engineering,41.0,0.00951,0.0,0.0,0.00951,2625,False,False,35
+Aberdeen City and Shire,contract management,Legal,39.0,0.00904,0.0,0.0,0.00904,2625,False,False,36
+Aberdeen City and Shire,stakeholder management,Management,39.0,0.00904,0.0,0.0,0.00904,2625,False,False,37
+Aberdeen City and Shire,supply chain management,Logistics,39.0,0.00904,0.0,0.0,0.00904,2625,False,False,38
+Aberdeen City and Shire,audit,Finance,38.0,0.00881,0.0,0.0,0.00881,2625,False,False,39
+Aberdeen City and Shire,serve food and drinks,Hospitality,35.0,0.00812,0.0,0.0,0.00812,2625,False,False,40
+Aberdeen City and Shire,electrical engineering,Engineering,33.0,0.00765,0.0,0.0,0.00765,2625,False,False,41
+Aberdeen City and Shire,housekeeping,Hospitality,33.0,0.00765,0.0,0.0,0.00765,2625,False,False,42
+Aberdeen City and Shire,financial reporting,Finance,32.0,0.00742,0.0,0.0,0.00742,2625,False,False,43
+Aberdeen City and Shire,building surveying,Construction,31.0,0.00719,0.0,0.0,0.00719,2625,False,False,44
+Aberdeen City and Shire,work independently,Transversal,31.0,0.00719,0.0,0.0,0.00719,2625,False,False,45
+Aberdeen City and Shire,quality assurance,Engineering,30.0,0.00696,0.0,0.0,0.00696,2625,False,False,46
+Aberdeen City and Shire,renewable energy technologies,Engineering,30.0,0.00696,0.0,0.0,0.00696,2625,False,False,47
+Aberdeen City and Shire,strategic planning,Management,30.0,0.00696,0.0,0.0,0.00696,2625,False,False,48
+Aberdeen City and Shire,health and safety regulations,Transversal,29.0,0.00672,0.0,0.0,0.00672,2625,False,False,49
+Aberdeen City and Shire,manage diary,Transversal,29.0,0.00672,0.0,0.0,0.00672,2625,False,False,50
+Aberdeen City and Shire,attention to detail,Transversal,28.0,0.00649,0.0,0.0,0.00649,2625,False,False,51
+Aberdeen City and Shire,change management,Management,27.0,0.00626,0.0,0.0,0.00626,2625,False,False,52
+Aberdeen City and Shire,teamwork,Transversal,27.0,0.00626,0.0,0.0,0.00626,2625,False,False,53
+Aberdeen City and Shire,CSCS card,Construction,26.0,0.00603,0.0,0.0,0.00603,2625,False,False,54
+Aberdeen City and Shire,charity fundraising,Social care,26.0,0.00603,0.0,0.0,0.00603,2625,False,False,55
+Aberdeen City and Shire,carpentry,Construction,23.0,0.00533,0.0,0.0,0.00533,2625,False,False,56
+Aberdeen City and Shire,research,Science,22.0,0.0051,0.0,0.0,0.0051,2625,False,False,57
+Aberdeen City and Shire,laboratory techniques,Science,21.0,0.00487,0.0,0.0,0.00487,2625,False,False,58
+Aberdeen City and Shire,payroll,Finance,21.0,0.00487,0.0,0.0,0.00487,2625,False,False,59
+Aberdeen City and Shire,critical thinking,Transversal,17.0,0.00394,0.0,0.0,0.00394,2625,False,False,60
+Aberdeen City and Shire,operate forklift,Logistics,17.0,0.00394,0.0,0.0,0.00394,2625,False,False,61
+Aberdeen City and Shire,painting and decorating,Construction,17.0,0.00394,0.0,0.0,0.00394,2625,False,False,62
+Aberdeen City and Shire,maintain mechanical equipment,Engineering,16.0,0.00371,0.0,0.0,0.00371,2625,False,False,63
+Aberdeen City and Shire,patient care,Health,16.0,0.00371,0.0,0.0,0.00371,2625,False,False,64
+Aberdeen City and Shire,provide ICT support,Digital,16.0,0.00371,0.0,0.0,0.00371,2625,False,False,65
+Aberdeen City and Shire,site management,Construction,16.0,0.00371,0.0,0.0,0.00371,2625,False,False,66
+Aberdeen City and Shire,bookkeeping,Finance,15.0,0.00348,0.0,0.0,0.00348,2625,False,False,67
+Aberdeen City and Shire,welding,Engineering,15.0,0.00348,0.0,0.0,0.00348,2625,False,False,68
+Aberdeen City and Shire,marketing,Sales,14.0,0.00325,0.0,0.0,0.00325,2625,False,False,69
+Aberdeen City and Shire,medication administration,Health,14.0,0.00325,0.0,0.0,0.00325,2625,False,False,70
+Aberdeen City and Shire,mental health,Health,14.0,0.00325,0.0,0.0,0.00325,2625,False,False,71
+Aberdeen City and Shire,safeguarding,Social care,14.0,0.00325,0.0,0.0,0.00325,2625,False,False,72
+Aberdeen City and Shire,cloud technologies,Digital,13.0,0.00301,0.0,0.0,0.00301,2625,False,False,73
+Aberdeen City and Shire,problem solving,Transversal,13.0,0.00301,0.0,0.0,0.00301,2625,False,False,74
+Aberdeen City and Shire,cyber security,Digital,12.0,0.00278,0.0,0.0,0.00278,2625,False,False,75
+Aberdeen City and Shire,inventory management,Logistics,11.0,0.00255,0.0,0.0,0.00255,2625,False,False,76
+Aberdeen City and Shire,negotiation,Transversal,11.0,0.00255,0.0,0.0,0.00255,2625,False,False,77
+Aberdeen City and Shire,support people with disabilities,Social care,11.0,0.00255,0.0,0.0,0.00255,2625,False,False,78
+Aberdeen City and Shire,adaptability,Transversal,10.0,0.00232,0.0,0.0,0.00232,2625,False,False,79
+Aberdeen City and Shire,mechanical engineering,Engineering,10.0,0.00232,0.0,0.0,0.00232,2625,False,False,80
+Aberdeen City and Shire,operate cash register,Sales,10.0,0.00232,0.0,0.0,0.00232,2625,False,False,81
+Aberdeen City and Shire,plumbing,Construction,10.0,0.00232,0.0,0.0,0.00232,2625,False,False,82
+Aberdeen City and Shire,read engineering drawings,Construction,10.0,0.00232,0.0,0.0,0.00232,2625,False,False,83
+Aberdeen City and Shire,security guard duties,Transversal,9.0,0.00209,0.0,0.0,0.00209,2625,False,True,84
+Aberdeen City and Shire,interpersonal skills,Transversal,8.0,0.00185,0.0,0.0,0.00185,2625,False,True,85
+Aberdeen City and Shire,C#,Digital,7.0,0.00162,0.0,0.0,0.00162,2625,False,True,86
+Aberdeen City and Shire,CRM software,Sales,7.0,0.00162,0.0,0.0,0.00162,2625,False,True,87
+Aberdeen City and Shire,account management,Sales,7.0,0.00162,0.0,0.0,0.00162,2625,False,True,88
+Aberdeen City and Shire,bricklaying,Construction,7.0,0.00162,0.0,0.0,0.00162,2625,False,True,89
+Aberdeen City and Shire,recruitment,Management,7.0,0.00162,0.0,0.0,0.00162,2625,False,True,90
+Aberdeen City and Shire,social work,Social care,7.0,0.00162,0.0,0.0,0.00162,2625,False,True,91
+Aberdeen City and Shire,ACCA or CIMA qualification,Finance,6.0,0.00139,0.0,0.0,0.00139,2625,False,True,92
+Aberdeen City and Shire,HVAC systems,Engineering,6.0,0.00139,0.0,0.0,0.00139,2625,False,True,93
+Aberdeen City and Shire,PLC programming,Engineering,6.0,0.00139,0.0,0.0,0.00139,2625,False,True,94
+Aberdeen City and Shire,SSSC registration,Social care,6.0,0.00139,0.0,0.0,0.00139,2625,False,True,95
+Aberdeen City and Shire,additional support needs,Education,6.0,0.00139,0.0,0.0,0.00139,2625,False,True,96
+Aberdeen City and Shire,food hygiene,Hospitality,6.0,0.00139,0.0,0.0,0.00139,2625,False,True,97
+Aberdeen City and Shire,presentation skills,Transversal,6.0,0.00139,0.0,0.0,0.00139,2625,False,True,98
+Aberdeen City and Shire,agile project management,Digital,5.0,0.00116,0.0,0.0,0.00116,2625,False,True,99
+Aberdeen City and Shire,computer-aided design,Engineering,5.0,0.00116,0.0,0.0,0.00116,2625,False,True,100
+Aberdeen City and Shire,curriculum design,Education,5.0,0.00116,0.0,0.0,0.00116,2625,False,True,101
+Aberdeen City and Shire,data analytics,Digital,5.0,0.00116,0.0,0.0,0.00116,2625,False,True,102
+Aberdeen City and Shire,data entry,Transversal,5.0,0.00116,0.0,0.0,0.00116,2625,False,True,103
+Aberdeen City and Shire,merchandising,Sales,5.0,0.00116,0.0,0.0,0.00116,2625,False,True,104
+Aberdeen City and Shire,use spreadsheets software,Digital,5.0,0.00116,0.0,0.0,0.00116,2625,False,True,105
+Aberdeen City and Shire,Sage accounting software,Finance,4.0,0.00093,0.0,0.0,0.00093,2625,False,True,106
+Aberdeen City and Shire,first aid,Health,4.0,0.00093,0.0,0.0,0.00093,2625,False,True,107
+Aberdeen City and Shire,property management,Sales,4.0,0.00093,0.0,0.0,0.00093,2625,False,True,108
+Aberdeen City and Shire,software development,Digital,4.0,0.00093,0.0,0.0,0.00093,2625,False,True,109
+Aberdeen City and Shire,statistics,Science,4.0,0.00093,0.0,0.0,0.00093,2625,False,True,110
+Aberdeen City and Shire,database management systems,Digital,3.0,0.0007,0.0,0.0,0.0007,2625,False,True,111
+Aberdeen City and Shire,manage ICT network,Digital,3.0,0.0007,0.0,0.0,0.0007,2625,False,True,112
+Aberdeen City and Shire,scientific method,Science,3.0,0.0007,0.0,0.0,0.0007,2625,False,True,113
+Aberdeen City and Shire,DevOps,Digital,2.0,0.00046,0.0,0.0,0.00046,2625,False,True,114
+Aberdeen City and Shire,SQL,Digital,2.0,0.00046,0.0,0.0,0.00046,2625,False,True,115
+Aberdeen City and Shire,call centre operations,Sales,2.0,0.00046,0.0,0.0,0.00046,2625,False,True,116
+Aberdeen City and Shire,machine learning,Digital,2.0,0.00046,0.0,0.0,0.00046,2625,False,True,117
+Aberdeen City and Shire,use Microsoft Office,Digital,2.0,0.00046,0.0,0.0,0.00046,2625,False,True,118
+Aberdeen City and Shire,Java (computer programming),Digital,1.0,0.00023,0.0,0.0,0.00023,2625,False,True,119
+Aberdeen City and Shire,business intelligence,Digital,1.0,0.00023,0.0,0.0,0.00023,2625,False,True,120
+Aberdeen City and Shire,financial analysis,Finance,1.0,0.00023,0.0,0.0,0.00023,2625,False,True,121
+Aberdeen City and Shire,infection control,Health,1.0,0.00023,0.0,0.0,0.00023,2625,False,True,122
+Aberdeen City and Shire,web development,Digital,1.0,0.00023,0.0,0.0,0.00023,2625,False,True,123
+All Scotland,customer service,Transversal,4143.0,0.08562,150.0,0.00225,0.08337,32037,True,False,1
+All Scotland,drive vehicles,Logistics,2634.0,0.05443,0.0,0.0,0.05443,32037,True,False,2
+All Scotland,retail sales,Sales,2103.0,0.04346,0.0,0.0,0.04346,32037,True,False,3
+All Scotland,sales techniques,Sales,1726.0,0.03567,189.17000000000002,0.00284,0.03283,32037,True,False,4
+All Scotland,cleaning,Hospitality,1391.0,0.02875,0.0,0.0,0.02875,32037,True,False,5
+All Scotland,human resources,Management,1284.0,0.02653,90.0,0.00135,0.02518,32037,True,False,6
+All Scotland,cook,Hospitality,1232.0,0.02546,66.67,0.001,0.02446,32037,True,False,7
+All Scotland,manage staff,Management,1117.0,0.02308,50.0,0.00075,0.02233,32037,True,False,8
+All Scotland,operations management,Management,1152.0,0.02381,165.0,0.00248,0.02133,32037,True,False,9
+All Scotland,manufacturing operations,Engineering,1023.0,0.02114,48.61,0.00073,0.02041,32037,True,False,10
+All Scotland,personal care,Health,1265.0,0.02614,400.0,0.00601,0.02013,32037,True,False,11
+All Scotland,hotel management,Hospitality,942.0,0.01947,0.0,0.0,0.01947,32037,True,False,12
+All Scotland,HGV driving,Logistics,845.0,0.01746,50.0,0.00075,0.01671,32037,True,False,13
+All Scotland,warehouse operations,Logistics,806.0,0.01666,50.0,0.00075,0.01591,32037,True,False,14
+All Scotland,administration,Transversal,826.0,0.01707,90.0,0.00135,0.01572,32037,True,False,15
+All Scotland,construction,Construction,1078.0,0.02228,523.34,0.00786,0.01442,32037,True,False,16
+All Scotland,travel services,Hospitality,798.0,0.01649,350.0,0.00526,0.01123,32037,True,False,17
+All Scotland,contract management,Legal,537.0,0.0111,40.0,0.0006,0.0105,32037,True,False,18
+All Scotland,civil engineering,Engineering,577.0,0.01192,160.0,0.0024,0.00952,32037,True,False,19
+All Scotland,serve food and drinks,Hospitality,454.0,0.00938,0.0,0.0,0.00938,32037,True,False,20
+All Scotland,leadership,Management,950.0,0.01963,688.34,0.01034,0.00929,32037,True,False,21
+All Scotland,maintain electrical equipment,Engineering,447.0,0.00924,0.0,0.0,0.00924,32037,True,False,22
+All Scotland,housekeeping,Hospitality,416.0,0.0086,0.0,0.0,0.0086,32037,True,False,23
+All Scotland,renewable energy technologies,Engineering,384.0,0.00794,0.0,0.0,0.00794,32037,True,False,24
+All Scotland,building surveying,Construction,409.0,0.00845,100.0,0.0015,0.00695,32037,True,False,25
+All Scotland,maintain mechanical equipment,Engineering,307.0,0.00634,0.0,0.0,0.00634,32037,True,False,26
+All Scotland,oil and gas,Engineering,301.0,0.00622,0.0,0.0,0.00622,32037,True,False,27
+All Scotland,risk management,Finance,865.0,0.01788,793.34,0.01192,0.00596,32037,True,False,28
+All Scotland,charity fundraising,Social care,301.0,0.00622,20.0,0.0003,0.00592,32037,True,False,29
+All Scotland,site management,Construction,286.0,0.00591,0.0,0.0,0.00591,32037,True,False,30
+All Scotland,change management,Management,426.0,0.0088,203.32999999999998,0.00305,0.00575,32037,True,False,31
+All Scotland,carpentry,Construction,273.0,0.00564,0.0,0.0,0.00564,32037,True,False,32
+All Scotland,supply chain management,Logistics,302.0,0.00624,50.0,0.00075,0.00549,32037,True,False,33
+All Scotland,electrical engineering,Engineering,259.0,0.00535,0.0,0.0,0.00535,32037,True,False,34
+All Scotland,painting and decorating,Construction,247.0,0.0051,0.0,0.0,0.0051,32037,True,False,35
+All Scotland,manage diary,Transversal,274.0,0.00566,50.0,0.00075,0.00491,32037,True,False,36
+All Scotland,nursing,Health,794.0,0.01641,775.0,0.01164,0.00477,32037,True,False,37
+All Scotland,security guard duties,Transversal,203.0,0.0042,0.0,0.0,0.0042,32037,True,False,38
+All Scotland,provide ICT support,Digital,202.0,0.00417,0.0,0.0,0.00417,32037,True,False,39
+All Scotland,plumbing,Construction,199.0,0.00411,0.0,0.0,0.00411,32037,True,False,40
+All Scotland,CSCS card,Construction,193.0,0.00399,0.0,0.0,0.00399,32037,True,False,41
+All Scotland,operate forklift,Logistics,182.0,0.00376,0.0,0.0,0.00376,32037,True,False,42
+All Scotland,stakeholder management,Management,352.0,0.00727,245.82999999999998,0.00369,0.00358,32037,True,False,43
+All Scotland,cloud technologies,Digital,221.0,0.00457,80.0,0.0012,0.00337,32037,True,False,44
+All Scotland,account management,Sales,154.0,0.00318,0.0,0.0,0.00318,32037,True,False,45
+All Scotland,time management,Transversal,671.0,0.01387,727.5,0.01093,0.00294,32037,True,False,46
+All Scotland,support people with disabilities,Social care,178.0,0.00368,60.0,0.0009,0.00278,32037,True,False,47
+All Scotland,agile project management,Digital,126.0,0.0026,0.0,0.0,0.0026,32037,True,False,48
+All Scotland,lean manufacturing,Engineering,222.0,0.00459,133.32999999999998,0.002,0.00258,32037,True,False,49
+All Scotland,strategic planning,Management,297.0,0.00614,236.66,0.00356,0.00258,32037,True,False,50
+All Scotland,mechanical engineering,Engineering,121.0,0.0025,0.0,0.0,0.0025,32037,True,False,51
+All Scotland,additional support needs,Education,118.0,0.00244,0.0,0.0,0.00244,32037,True,False,52
+All Scotland,operate cash register,Sales,112.0,0.00231,0.0,0.0,0.00231,32037,True,False,53
+All Scotland,payroll,Finance,109.0,0.00225,0.0,0.0,0.00225,32037,True,False,54
+All Scotland,teamwork,Transversal,404.0,0.00835,408.35,0.00614,0.00221,32037,True,False,55
+All Scotland,property management,Sales,104.0,0.00215,0.0,0.0,0.00215,32037,True,False,56
+All Scotland,recruitment,Management,102.0,0.00211,0.0,0.0,0.00211,32037,True,False,57
+All Scotland,bookkeeping,Finance,94.0,0.00194,0.0,0.0,0.00194,32037,True,False,58
+All Scotland,PLC programming,Engineering,89.0,0.00184,0.0,0.0,0.00184,32037,True,False,59
+All Scotland,attention to detail,Transversal,240.0,0.00496,210.0,0.00316,0.0018,32037,True,False,60
+All Scotland,Java (computer programming),Digital,87.0,0.0018,0.0,0.0,0.0018,32037,True,False,61
+All Scotland,quality assurance,Engineering,166.0,0.00343,111.11,0.00167,0.00176,32037,True,False,62
+All Scotland,bricklaying,Construction,84.0,0.00174,0.0,0.0,0.00174,32037,True,False,63
+All Scotland,HVAC systems,Engineering,101.0,0.00209,25.0,0.00038,0.00171,32037,True,False,64
+All Scotland,call centre operations,Sales,80.0,0.00165,0.0,0.0,0.00165,32037,True,False,65
+All Scotland,food hygiene,Hospitality,121.0,0.0025,60.0,0.0009,0.0016,32037,True,False,66
+All Scotland,accounting,Finance,496.0,0.01025,581.6700000000001,0.00874,0.00151,32037,True,False,67
+All Scotland,adaptability,Transversal,70.0,0.00145,0.0,0.0,0.00145,32037,True,False,68
+All Scotland,project management,Management,493.0,0.01019,583.34,0.00876,0.00142,32037,True,False,69
+All Scotland,read engineering drawings,Construction,68.0,0.00141,0.0,0.0,0.00141,32037,True,False,70
+All Scotland,software development,Digital,149.0,0.00308,116.67,0.00175,0.00133,32037,True,False,71
+All Scotland,SSSC registration,Social care,60.0,0.00124,0.0,0.0,0.00124,32037,True,False,72
+All Scotland,DevOps,Digital,49.0,0.00101,0.0,0.0,0.00101,32037,True,False,73
+All Scotland,merchandising,Sales,80.0,0.00165,50.0,0.00075,0.0009,32037,True,False,74
+All Scotland,data entry,Transversal,41.0,0.00085,0.0,0.0,0.00085,32037,True,False,75
+All Scotland,medication administration,Health,65.0,0.00134,33.33,0.0005,0.00084,32037,True,False,76
+All Scotland,inventory management,Logistics,83.0,0.00172,66.67,0.001,0.00071,32037,True,False,77
+All Scotland,ACCA or CIMA qualification,Finance,34.0,0.0007,0.0,0.0,0.0007,32037,True,False,78
+All Scotland,Python (computer programming),Digital,75.0,0.00155,60.0,0.0009,0.00065,32037,True,False,79
+All Scotland,use Microsoft Office,Digital,29.0,0.0006,0.0,0.0,0.0006,32037,True,False,80
+All Scotland,use spreadsheets software,Digital,54.0,0.00112,40.0,0.0006,0.00051,32037,True,False,81
+All Scotland,Gaelic language,Transversal,36.0,0.00074,20.0,0.0003,0.00044,32037,True,False,82
+All Scotland,GMP compliance,Science,17.0,0.00035,0.0,0.0,0.00035,32037,True,False,83
+All Scotland,Sage accounting software,Finance,9.0,0.00019,0.0,0.0,0.00019,32037,True,True,84
+All Scotland,GTCS registration,Education,7.0,0.00014,0.0,0.0,0.00014,32037,True,True,85
+All Scotland,graphic design,Creative,7.0,0.00014,0.0,0.0,0.00014,32037,True,True,86
+All Scotland,financial analysis,Finance,30.0,0.00062,33.33,0.0005,0.00012,32037,True,False,87
+All Scotland,budgeting,Finance,238.0,0.00492,321.67,0.00483,9e-05,32037,True,False,88
+All Scotland,R (computer programming),Digital,2.0,4e-05,0.0,0.0,4e-05,32037,True,True,89
+All Scotland,content creation,Creative,2.0,4e-05,0.0,0.0,4e-05,32037,True,True,90
+All Scotland,machine learning,Digital,44.0,0.00091,60.0,0.0009,1e-05,32037,True,False,91
+All Scotland,audit,Finance,220.0,0.00455,305.0,0.00458,-4e-05,32037,True,False,92
+All Scotland,SQL,Digital,36.0,0.00074,66.67,0.001,-0.00026,32037,True,False,93
+All Scotland,first aid,Health,22.0,0.00045,55.56,0.00083,-0.00038,32037,True,False,94
+All Scotland,JavaScript,Digital,50.0,0.00103,100.0,0.0015,-0.00047,32037,True,False,95
+All Scotland,computer-aided design,Engineering,69.0,0.00143,133.34,0.002,-0.00058,32037,True,False,96
+All Scotland,C#,Digital,19.0,0.00039,66.66,0.001,-0.00061,32037,True,False,97
+All Scotland,welding,Engineering,104.0,0.00215,200.0,0.003,-0.00086,32037,True,False,98
+All Scotland,work independently,Transversal,388.0,0.00802,613.5699999999999,0.00922,-0.0012,32037,True,False,99
+All Scotland,taxation,Finance,265.0,0.00548,448.34999999999997,0.00674,-0.00126,32037,True,False,100
+All Scotland,teaching,Education,514.0,0.01062,800.0,0.01202,-0.0014,32037,True,False,101
+All Scotland,C++,Digital,8.0,0.00017,133.32999999999998,0.002,-0.00184,32037,True,True,102
+All Scotland,cyber security,Digital,112.0,0.00231,300.0,0.00451,-0.00219,32037,True,False,103
+All Scotland,business intelligence,Digital,33.0,0.00068,200.01,0.003,-0.00232,32037,True,False,104
+All Scotland,negotiation,Transversal,56.0,0.00116,231.67000000000002,0.00348,-0.00232,32037,True,False,105
+All Scotland,safeguarding,Social care,57.0,0.00118,250.0,0.00376,-0.00258,32037,True,False,106
+All Scotland,infection control,Health,10.0,0.00021,240.01,0.00361,-0.0034,32037,True,False,107
+All Scotland,curriculum design,Education,64.0,0.00132,340.0,0.00511,-0.00379,32037,True,False,108
+All Scotland,ICT system administration,Digital,22.0,0.00045,313.34000000000003,0.00471,-0.00425,32037,True,False,109
+All Scotland,database management systems,Digital,37.0,0.00076,391.9,0.00589,-0.00512,32037,True,False,110
+All Scotland,web development,Digital,39.0,0.00081,416.67,0.00626,-0.00545,32037,True,False,111
+All Scotland,financial reporting,Finance,98.0,0.00203,510.0,0.00766,-0.00564,32037,True,False,112
+All Scotland,interpersonal skills,Transversal,58.0,0.0012,493.34000000000003,0.00741,-0.00621,32037,True,False,113
+All Scotland,written communication,Transversal,8.0,0.00017,427.78000000000003,0.00643,-0.00626,32037,True,True,114
+All Scotland,manage ICT network,Digital,89.0,0.00184,540.0,0.00811,-0.00627,32037,True,False,115
+All Scotland,data analytics,Digital,135.0,0.00279,655.84,0.00985,-0.00706,32037,True,False,116
+All Scotland,mental health,Health,124.0,0.00256,681.67,0.01024,-0.00768,32037,True,False,117
+All Scotland,patient care,Health,359.0,0.00742,1060.83,0.01594,-0.00852,32037,True,False,118
+All Scotland,problem solving,Transversal,134.0,0.00277,761.6700000000001,0.01144,-0.00867,32037,True,False,119
+All Scotland,CRM software,Sales,65.0,0.00134,685.01,0.01029,-0.00895,32037,True,False,120
+All Scotland,childcare,Education,886.0,0.01831,2055.03,0.03087,-0.01256,32037,True,False,121
+All Scotland,health and safety regulations,Transversal,302.0,0.00624,1328.9,0.01997,-0.01372,32037,True,False,122
+All Scotland,marketing,Sales,249.0,0.00515,1350.01,0.02028,-0.01514,32037,True,False,123
+All Scotland,social work,Social care,108.0,0.00223,1176.68,0.01768,-0.01545,32037,True,False,124
+All Scotland,environmental management,Science,733.0,0.01515,2334.17,0.03507,-0.01992,32037,True,False,125
+All Scotland,presentation skills,Transversal,41.0,0.00085,1470.01,0.02209,-0.02124,32037,True,False,126
+All Scotland,critical thinking,Transversal,97.0,0.002,1704.73,0.02561,-0.02361,32037,True,False,127
+All Scotland,statistics,Science,22.0,0.00045,1705.85,0.02563,-0.02517,32037,True,False,128
+All Scotland,legal advice,Legal,410.0,0.00847,2514.41,0.03778,-0.0293,32037,True,False,129
+All Scotland,clinical assessment,Health,424.0,0.00876,3395.5699999999997,0.05101,-0.04225,32037,True,False,130
+All Scotland,laboratory techniques,Science,126.0,0.0026,2989.74,0.04492,-0.04231,32037,True,False,131
+All Scotland,scientific method,Science,133.0,0.00275,3731.38,0.05606,-0.05331,32037,True,False,132
+All Scotland,communication,Transversal,651.0,0.01345,9045.060000000001,0.13589,-0.12244,32037,True,False,133
+All Scotland,research,Science,268.0,0.00554,10969.21,0.1648,-0.15926,32037,True,False,134
+Ayrshire,customer service,Transversal,172.0,0.09931,0.0,0.0,0.09931,1253,False,False,1
+Ayrshire,drive vehicles,Logistics,144.0,0.08314,0.0,0.0,0.08314,1253,False,False,2
+Ayrshire,human resources,Management,105.0,0.06062,0.0,0.0,0.06062,1253,False,False,3
+Ayrshire,personal care,Health,94.0,0.05427,0.0,0.0,0.05427,1253,False,False,4
+Ayrshire,retail sales,Sales,82.0,0.04734,0.0,0.0,0.04734,1253,False,False,5
+Ayrshire,cleaning,Hospitality,68.0,0.03926,0.0,0.0,0.03926,1253,False,False,6
+Ayrshire,manufacturing operations,Engineering,67.0,0.03868,0.0,0.0,0.03868,1253,False,False,7
+Ayrshire,childcare,Education,61.0,0.03522,0.0,0.0,0.03522,1253,False,False,8
+Ayrshire,nursing,Health,56.0,0.03233,0.0,0.0,0.03233,1253,False,False,9
+Ayrshire,manage staff,Management,44.0,0.0254,0.0,0.0,0.0254,1253,False,False,10
+Ayrshire,sales techniques,Sales,42.0,0.02425,0.0,0.0,0.02425,1253,False,False,11
+Ayrshire,administration,Transversal,33.0,0.01905,0.0,0.0,0.01905,1253,False,False,12
+Ayrshire,operations management,Management,33.0,0.01905,0.0,0.0,0.01905,1253,False,False,13
+Ayrshire,warehouse operations,Logistics,30.0,0.01732,0.0,0.0,0.01732,1253,False,False,14
+Ayrshire,risk management,Finance,26.0,0.01501,0.0,0.0,0.01501,1253,False,False,15
+Ayrshire,leadership,Management,24.0,0.01386,0.0,0.0,0.01386,1253,False,False,16
+Ayrshire,time management,Transversal,24.0,0.01386,0.0,0.0,0.01386,1253,False,False,17
+Ayrshire,contract management,Legal,22.0,0.0127,0.0,0.0,0.0127,1253,False,False,18
+Ayrshire,maintain electrical equipment,Engineering,22.0,0.0127,0.0,0.0,0.0127,1253,False,False,19
+Ayrshire,construction,Construction,21.0,0.01212,0.0,0.0,0.01212,1253,False,False,20
+Ayrshire,painting and decorating,Construction,21.0,0.01212,0.0,0.0,0.01212,1253,False,False,21
+Ayrshire,renewable energy technologies,Engineering,21.0,0.01212,0.0,0.0,0.01212,1253,False,False,22
+Ayrshire,teaching,Education,20.0,0.01155,0.0,0.0,0.01155,1253,False,False,23
+Ayrshire,carpentry,Construction,18.0,0.01039,0.0,0.0,0.01039,1253,False,False,24
+Ayrshire,patient care,Health,18.0,0.01039,0.0,0.0,0.01039,1253,False,False,25
+Ayrshire,maintain mechanical equipment,Engineering,17.0,0.00982,0.0,0.0,0.00982,1253,False,False,26
+Ayrshire,civil engineering,Engineering,16.0,0.00924,0.0,0.0,0.00924,1253,False,False,27
+Ayrshire,building surveying,Construction,15.0,0.00866,0.0,0.0,0.00866,1253,False,False,28
+Ayrshire,cook,Hospitality,14.0,0.00808,0.0,0.0,0.00808,1253,False,False,29
+Ayrshire,mental health,Health,13.0,0.00751,0.0,0.0,0.00751,1253,False,False,30
+Ayrshire,project management,Management,13.0,0.00751,0.0,0.0,0.00751,1253,False,False,31
+Ayrshire,teamwork,Transversal,13.0,0.00751,0.0,0.0,0.00751,1253,False,False,32
+Ayrshire,welding,Engineering,13.0,0.00751,0.0,0.0,0.00751,1253,False,False,33
+Ayrshire,charity fundraising,Social care,12.0,0.00693,0.0,0.0,0.00693,1253,False,False,34
+Ayrshire,communication,Transversal,12.0,0.00693,0.0,0.0,0.00693,1253,False,False,35
+Ayrshire,HGV driving,Logistics,11.0,0.00635,0.0,0.0,0.00635,1253,False,False,36
+Ayrshire,environmental management,Science,11.0,0.00635,0.0,0.0,0.00635,1253,False,False,37
+Ayrshire,legal advice,Legal,11.0,0.00635,0.0,0.0,0.00635,1253,False,False,38
+Ayrshire,security guard duties,Transversal,11.0,0.00635,0.0,0.0,0.00635,1253,False,False,39
+Ayrshire,site management,Construction,11.0,0.00635,0.0,0.0,0.00635,1253,False,False,40
+Ayrshire,CSCS card,Construction,10.0,0.00577,0.0,0.0,0.00577,1253,False,False,41
+Ayrshire,electrical engineering,Engineering,10.0,0.00577,0.0,0.0,0.00577,1253,False,False,42
+Ayrshire,health and safety regulations,Transversal,10.0,0.00577,0.0,0.0,0.00577,1253,False,False,43
+Ayrshire,hotel management,Hospitality,10.0,0.00577,0.0,0.0,0.00577,1253,False,False,44
+Ayrshire,research,Science,10.0,0.00577,0.0,0.0,0.00577,1253,False,False,45
+Ayrshire,support people with disabilities,Social care,10.0,0.00577,0.0,0.0,0.00577,1253,False,False,46
+Ayrshire,travel services,Hospitality,10.0,0.00577,0.0,0.0,0.00577,1253,False,False,47
+Ayrshire,work independently,Transversal,10.0,0.00577,0.0,0.0,0.00577,1253,False,False,48
+Ayrshire,accounting,Finance,9.0,0.0052,0.0,0.0,0.0052,1253,False,True,49
+Ayrshire,plumbing,Construction,9.0,0.0052,0.0,0.0,0.0052,1253,False,True,50
+Ayrshire,additional support needs,Education,8.0,0.00462,0.0,0.0,0.00462,1253,False,True,51
+Ayrshire,attention to detail,Transversal,8.0,0.00462,0.0,0.0,0.00462,1253,False,True,52
+Ayrshire,clinical assessment,Health,7.0,0.00404,0.0,0.0,0.00404,1253,False,True,53
+Ayrshire,food hygiene,Hospitality,7.0,0.00404,0.0,0.0,0.00404,1253,False,True,54
+Ayrshire,housekeeping,Hospitality,7.0,0.00404,0.0,0.0,0.00404,1253,False,True,55
+Ayrshire,inventory management,Logistics,7.0,0.00404,0.0,0.0,0.00404,1253,False,True,56
+Ayrshire,lean manufacturing,Engineering,7.0,0.00404,0.0,0.0,0.00404,1253,False,True,57
+Ayrshire,operate cash register,Sales,7.0,0.00404,0.0,0.0,0.00404,1253,False,True,58
+Ayrshire,property management,Sales,7.0,0.00404,0.0,0.0,0.00404,1253,False,True,59
+Ayrshire,social work,Social care,7.0,0.00404,0.0,0.0,0.00404,1253,False,True,60
+Ayrshire,bricklaying,Construction,6.0,0.00346,0.0,0.0,0.00346,1253,False,True,61
+Ayrshire,operate forklift,Logistics,6.0,0.00346,0.0,0.0,0.00346,1253,False,True,62
+Ayrshire,serve food and drinks,Hospitality,6.0,0.00346,0.0,0.0,0.00346,1253,False,True,63
+Ayrshire,supply chain management,Logistics,6.0,0.00346,0.0,0.0,0.00346,1253,False,True,64
+Ayrshire,SSSC registration,Social care,5.0,0.00289,0.0,0.0,0.00289,1253,False,True,65
+Ayrshire,marketing,Sales,5.0,0.00289,0.0,0.0,0.00289,1253,False,True,66
+Ayrshire,budgeting,Finance,4.0,0.00231,0.0,0.0,0.00231,1253,False,True,67
+Ayrshire,call centre operations,Sales,4.0,0.00231,0.0,0.0,0.00231,1253,False,True,68
+Ayrshire,laboratory techniques,Science,4.0,0.00231,0.0,0.0,0.00231,1253,False,True,69
+Ayrshire,mechanical engineering,Engineering,4.0,0.00231,0.0,0.0,0.00231,1253,False,True,70
+Ayrshire,quality assurance,Engineering,4.0,0.00231,0.0,0.0,0.00231,1253,False,True,71
+Ayrshire,read engineering drawings,Construction,4.0,0.00231,0.0,0.0,0.00231,1253,False,True,72
+Ayrshire,safeguarding,Social care,4.0,0.00231,0.0,0.0,0.00231,1253,False,True,73
+Ayrshire,strategic planning,Management,4.0,0.00231,0.0,0.0,0.00231,1253,False,True,74
+Ayrshire,medication administration,Health,3.0,0.00173,0.0,0.0,0.00173,1253,False,True,75
+Ayrshire,provide ICT support,Digital,3.0,0.00173,0.0,0.0,0.00173,1253,False,True,76
+Ayrshire,stakeholder management,Management,3.0,0.00173,0.0,0.0,0.00173,1253,False,True,77
+Ayrshire,bookkeeping,Finance,2.0,0.00115,0.0,0.0,0.00115,1253,False,True,78
+Ayrshire,interpersonal skills,Transversal,2.0,0.00115,0.0,0.0,0.00115,1253,False,True,79
+Ayrshire,manage ICT network,Digital,2.0,0.00115,0.0,0.0,0.00115,1253,False,True,80
+Ayrshire,problem solving,Transversal,2.0,0.00115,0.0,0.0,0.00115,1253,False,True,81
+Ayrshire,taxation,Finance,2.0,0.00115,0.0,0.0,0.00115,1253,False,True,82
+Ayrshire,PLC programming,Engineering,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,83
+Ayrshire,account management,Sales,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,84
+Ayrshire,adaptability,Transversal,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,85
+Ayrshire,audit,Finance,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,86
+Ayrshire,change management,Management,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,87
+Ayrshire,computer-aided design,Engineering,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,88
+Ayrshire,critical thinking,Transversal,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,89
+Ayrshire,curriculum design,Education,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,90
+Ayrshire,data analytics,Digital,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,91
+Ayrshire,financial reporting,Finance,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,92
+Ayrshire,first aid,Health,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,93
+Ayrshire,manage diary,Transversal,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,94
+Ayrshire,merchandising,Sales,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,95
+Ayrshire,presentation skills,Transversal,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,96
+Ayrshire,recruitment,Management,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,97
+Ayrshire,use spreadsheets software,Digital,1.0,0.00058,0.0,0.0,0.00058,1253,False,True,98
+Edinburgh and South East Scotland,customer service,Transversal,1151.0,0.08414,100.0,0.00368,0.08046,9088,True,False,1
+Edinburgh and South East Scotland,retail sales,Sales,646.0,0.04723,0.0,0.0,0.04723,9088,True,False,2
+Edinburgh and South East Scotland,drive vehicles,Logistics,630.0,0.04606,0.0,0.0,0.04606,9088,True,False,3
+Edinburgh and South East Scotland,sales techniques,Sales,495.0,0.03619,22.5,0.00083,0.03536,9088,True,False,4
+Edinburgh and South East Scotland,cook,Hospitality,456.0,0.03334,0.0,0.0,0.03334,9088,True,False,5
+Edinburgh and South East Scotland,cleaning,Hospitality,428.0,0.03129,0.0,0.0,0.03129,9088,True,False,6
+Edinburgh and South East Scotland,hotel management,Hospitality,391.0,0.02858,0.0,0.0,0.02858,9088,True,False,7
+Edinburgh and South East Scotland,manage staff,Management,362.0,0.02646,0.0,0.0,0.02646,9088,True,False,8
+Edinburgh and South East Scotland,human resources,Management,361.0,0.02639,40.0,0.00147,0.02492,9088,True,False,9
+Edinburgh and South East Scotland,personal care,Health,303.0,0.02215,0.0,0.0,0.02215,9088,True,False,10
+Edinburgh and South East Scotland,childcare,Education,272.0,0.01988,13.33,0.00049,0.01939,9088,True,False,11
+Edinburgh and South East Scotland,leadership,Management,319.0,0.02332,113.34,0.00417,0.01915,9088,True,False,12
+Edinburgh and South East Scotland,operations management,Management,272.0,0.01988,20.0,0.00074,0.01915,9088,True,False,13
+Edinburgh and South East Scotland,manufacturing operations,Engineering,257.0,0.01879,37.5,0.00138,0.01741,9088,True,False,14
+Edinburgh and South East Scotland,warehouse operations,Logistics,236.0,0.01725,0.0,0.0,0.01725,9088,True,False,15
+Edinburgh and South East Scotland,administration,Transversal,222.0,0.01623,0.0,0.0,0.01623,9088,True,False,16
+Edinburgh and South East Scotland,travel services,Hospitality,245.0,0.01791,50.0,0.00184,0.01607,9088,True,False,17
+Edinburgh and South East Scotland,serve food and drinks,Hospitality,202.0,0.01477,0.0,0.0,0.01477,9088,True,False,18
+Edinburgh and South East Scotland,nursing,Health,201.0,0.01469,0.0,0.0,0.01469,9088,True,False,19
+Edinburgh and South East Scotland,construction,Construction,231.0,0.01689,100.0,0.00368,0.01321,9088,True,False,20
+Edinburgh and South East Scotland,HGV driving,Logistics,162.0,0.01184,0.0,0.0,0.01184,9088,True,False,21
+Edinburgh and South East Scotland,housekeeping,Hospitality,152.0,0.01111,0.0,0.0,0.01111,9088,True,False,22
+Edinburgh and South East Scotland,contract management,Legal,140.0,0.01023,0.0,0.0,0.01023,9088,True,False,23
+Edinburgh and South East Scotland,project management,Management,135.0,0.00987,0.0,0.0,0.00987,9088,True,False,24
+Edinburgh and South East Scotland,change management,Management,156.0,0.0114,70.0,0.00258,0.00883,9088,True,False,25
+Edinburgh and South East Scotland,manage diary,Transversal,106.0,0.00775,0.0,0.0,0.00775,9088,True,False,26
+Edinburgh and South East Scotland,maintain electrical equipment,Engineering,100.0,0.00731,0.0,0.0,0.00731,9088,True,False,27
+Edinburgh and South East Scotland,stakeholder management,Management,116.0,0.00848,37.5,0.00138,0.0071,9088,True,False,28
+Edinburgh and South East Scotland,building surveying,Construction,91.0,0.00665,0.0,0.0,0.00665,9088,True,False,29
+Edinburgh and South East Scotland,strategic planning,Management,109.0,0.00797,45.0,0.00166,0.00631,9088,True,False,30
+Edinburgh and South East Scotland,security guard duties,Transversal,85.0,0.00621,0.0,0.0,0.00621,9088,True,False,31
+Edinburgh and South East Scotland,charity fundraising,Social care,84.0,0.00614,0.0,0.0,0.00614,9088,True,False,32
+Edinburgh and South East Scotland,site management,Construction,84.0,0.00614,0.0,0.0,0.00614,9088,True,False,33
+Edinburgh and South East Scotland,risk management,Finance,219.0,0.01601,270.0,0.00993,0.00608,9088,True,False,34
+Edinburgh and South East Scotland,maintain mechanical equipment,Engineering,82.0,0.00599,0.0,0.0,0.00599,9088,True,False,35
+Edinburgh and South East Scotland,electrical engineering,Engineering,78.0,0.0057,0.0,0.0,0.0057,9088,True,False,36
+Edinburgh and South East Scotland,taxation,Finance,82.0,0.00599,8.33,0.00031,0.00569,9088,True,False,37
+Edinburgh and South East Scotland,supply chain management,Logistics,77.0,0.00563,0.0,0.0,0.00563,9088,True,False,38
+Edinburgh and South East Scotland,renewable energy technologies,Engineering,72.0,0.00526,0.0,0.0,0.00526,9088,True,False,39
+Edinburgh and South East Scotland,provide ICT support,Digital,71.0,0.00519,0.0,0.0,0.00519,9088,True,False,40
+Edinburgh and South East Scotland,CSCS card,Construction,68.0,0.00497,0.0,0.0,0.00497,9088,True,False,41
+Edinburgh and South East Scotland,carpentry,Construction,64.0,0.00468,0.0,0.0,0.00468,9088,True,False,42
+Edinburgh and South East Scotland,civil engineering,Engineering,120.0,0.00877,120.0,0.00441,0.00436,9088,True,False,43
+Edinburgh and South East Scotland,operate forklift,Logistics,54.0,0.00395,0.0,0.0,0.00395,9088,True,False,44
+Edinburgh and South East Scotland,painting and decorating,Construction,54.0,0.00395,0.0,0.0,0.00395,9088,True,False,45
+Edinburgh and South East Scotland,account management,Sales,51.0,0.00373,0.0,0.0,0.00373,9088,True,False,46
+Edinburgh and South East Scotland,lean manufacturing,Engineering,50.0,0.00366,0.0,0.0,0.00366,9088,True,False,47
+Edinburgh and South East Scotland,quality assurance,Engineering,49.0,0.00358,0.0,0.0,0.00358,9088,True,False,48
+Edinburgh and South East Scotland,cloud technologies,Digital,66.0,0.00482,40.0,0.00147,0.00335,9088,True,False,49
+Edinburgh and South East Scotland,plumbing,Construction,43.0,0.00314,0.0,0.0,0.00314,9088,True,False,50
+Edinburgh and South East Scotland,software development,Digital,40.0,0.00292,0.0,0.0,0.00292,9088,True,False,51
+Edinburgh and South East Scotland,support people with disabilities,Social care,45.0,0.00329,10.0,0.00037,0.00292,9088,True,False,52
+Edinburgh and South East Scotland,property management,Sales,39.0,0.00285,0.0,0.0,0.00285,9088,True,False,53
+Edinburgh and South East Scotland,food hygiene,Hospitality,37.0,0.0027,0.0,0.0,0.0027,9088,True,False,54
+Edinburgh and South East Scotland,cyber security,Digital,36.0,0.00263,0.0,0.0,0.00263,9088,True,False,55
+Edinburgh and South East Scotland,recruitment,Management,36.0,0.00263,0.0,0.0,0.00263,9088,True,False,56
+Edinburgh and South East Scotland,merchandising,Sales,34.0,0.00249,0.0,0.0,0.00249,9088,True,False,57
+Edinburgh and South East Scotland,payroll,Finance,30.0,0.00219,0.0,0.0,0.00219,9088,True,False,58
+Edinburgh and South East Scotland,mechanical engineering,Engineering,28.0,0.00205,0.0,0.0,0.00205,9088,True,False,59
+Edinburgh and South East Scotland,health and safety regulations,Transversal,67.0,0.0049,80.0,0.00294,0.00196,9088,True,False,60
+Edinburgh and South East Scotland,inventory management,Logistics,26.0,0.0019,0.0,0.0,0.0019,9088,True,False,61
+Edinburgh and South East Scotland,operate cash register,Sales,26.0,0.0019,0.0,0.0,0.0019,9088,True,False,62
+Edinburgh and South East Scotland,PLC programming,Engineering,23.0,0.00168,0.0,0.0,0.00168,9088,True,False,63
+Edinburgh and South East Scotland,additional support needs,Education,23.0,0.00168,0.0,0.0,0.00168,9088,True,False,64
+Edinburgh and South East Scotland,HVAC systems,Engineering,34.0,0.00249,25.0,0.00092,0.00157,9088,True,False,65
+Edinburgh and South East Scotland,teamwork,Transversal,122.0,0.00892,200.01,0.00736,0.00156,9088,True,False,66
+Edinburgh and South East Scotland,bookkeeping,Finance,21.0,0.00154,0.0,0.0,0.00154,9088,True,False,67
+Edinburgh and South East Scotland,adaptability,Transversal,20.0,0.00146,0.0,0.0,0.00146,9088,True,False,68
+Edinburgh and South East Scotland,call centre operations,Sales,20.0,0.00146,0.0,0.0,0.00146,9088,True,False,69
+Edinburgh and South East Scotland,agile project management,Digital,19.0,0.00139,0.0,0.0,0.00139,9088,True,False,70
+Edinburgh and South East Scotland,welding,Engineering,19.0,0.00139,0.0,0.0,0.00139,9088,True,False,71
+Edinburgh and South East Scotland,bricklaying,Construction,18.0,0.00132,0.0,0.0,0.00132,9088,True,False,72
+Edinburgh and South East Scotland,Java (computer programming),Digital,17.0,0.00124,0.0,0.0,0.00124,9088,True,False,73
+Edinburgh and South East Scotland,JavaScript,Digital,17.0,0.00124,0.0,0.0,0.00124,9088,True,False,74
+Edinburgh and South East Scotland,data entry,Transversal,17.0,0.00124,0.0,0.0,0.00124,9088,True,False,75
+Edinburgh and South East Scotland,computer-aided design,Engineering,16.0,0.00117,0.0,0.0,0.00117,9088,True,False,76
+Edinburgh and South East Scotland,accounting,Finance,116.0,0.00848,200.0,0.00736,0.00112,9088,True,False,77
+Edinburgh and South East Scotland,DevOps,Digital,15.0,0.0011,0.0,0.0,0.0011,9088,True,False,78
+Edinburgh and South East Scotland,interpersonal skills,Transversal,15.0,0.0011,0.0,0.0,0.0011,9088,True,False,79
+Edinburgh and South East Scotland,use spreadsheets software,Digital,15.0,0.0011,0.0,0.0,0.0011,9088,True,False,80
+Edinburgh and South East Scotland,oil and gas,Engineering,14.0,0.00102,0.0,0.0,0.00102,9088,True,False,81
+Edinburgh and South East Scotland,web development,Digital,14.0,0.00102,0.0,0.0,0.00102,9088,True,False,82
+Edinburgh and South East Scotland,use Microsoft Office,Digital,13.0,0.00095,0.0,0.0,0.00095,9088,True,False,83
+Edinburgh and South East Scotland,financial analysis,Finance,11.0,0.0008,0.0,0.0,0.0008,9088,True,False,84
+Edinburgh and South East Scotland,safeguarding,Social care,10.0,0.00073,0.0,0.0,0.00073,9088,True,False,85
+Edinburgh and South East Scotland,business intelligence,Digital,9.0,0.00066,0.0,0.0,0.00066,9088,True,True,86
+Edinburgh and South East Scotland,attention to detail,Transversal,84.0,0.00614,150.0,0.00552,0.00062,9088,True,False,87
+Edinburgh and South East Scotland,ACCA or CIMA qualification,Finance,8.0,0.00058,0.0,0.0,0.00058,9088,True,True,88
+Edinburgh and South East Scotland,SQL,Digital,8.0,0.00058,0.0,0.0,0.00058,9088,True,True,89
+Edinburgh and South East Scotland,read engineering drawings,Construction,8.0,0.00058,0.0,0.0,0.00058,9088,True,True,90
+Edinburgh and South East Scotland,ICT system administration,Digital,6.0,0.00044,0.0,0.0,0.00044,9088,True,True,91
+Edinburgh and South East Scotland,SSSC registration,Social care,6.0,0.00044,0.0,0.0,0.00044,9088,True,True,92
+Edinburgh and South East Scotland,infection control,Health,6.0,0.00044,0.0,0.0,0.00044,9088,True,True,93
+Edinburgh and South East Scotland,budgeting,Finance,46.0,0.00336,80.0,0.00294,0.00042,9088,True,False,94
+Edinburgh and South East Scotland,C#,Digital,5.0,0.00037,0.0,0.0,0.00037,9088,True,True,95
+Edinburgh and South East Scotland,GMP compliance,Science,5.0,0.00037,0.0,0.0,0.00037,9088,True,True,96
+Edinburgh and South East Scotland,C++,Digital,3.0,0.00022,0.0,0.0,0.00022,9088,True,True,97
+Edinburgh and South East Scotland,GTCS registration,Education,2.0,0.00015,0.0,0.0,0.00015,9088,True,True,98
+Edinburgh and South East Scotland,Python (computer programming),Digital,12.0,0.00088,20.0,0.00074,0.00014,9088,True,False,99
+Edinburgh and South East Scotland,R (computer programming),Digital,1.0,7e-05,0.0,0.0,7e-05,9088,True,True,100
+Edinburgh and South East Scotland,Sage accounting software,Finance,1.0,7e-05,0.0,0.0,7e-05,9088,True,True,101
+Edinburgh and South East Scotland,marketing,Sales,81.0,0.00592,166.67000000000002,0.00613,-0.00021,9088,True,False,102
+Edinburgh and South East Scotland,Gaelic language,Transversal,2.0,0.00015,20.0,0.00074,-0.00059,9088,True,True,103
+Edinburgh and South East Scotland,medication administration,Health,7.0,0.00051,33.33,0.00123,-0.00071,9088,True,True,104
+Edinburgh and South East Scotland,mental health,Health,35.0,0.00256,90.0,0.00331,-0.00075,9088,True,False,105
+Edinburgh and South East Scotland,audit,Finance,76.0,0.00556,180.0,0.00662,-0.00107,9088,True,False,106
+Edinburgh and South East Scotland,curriculum design,Education,17.0,0.00124,66.67,0.00245,-0.00121,9088,True,False,107
+Edinburgh and South East Scotland,database management systems,Digital,7.0,0.00051,50.0,0.00184,-0.00133,9088,True,True,108
+Edinburgh and South East Scotland,first aid,Health,6.0,0.00044,55.56,0.00204,-0.00161,9088,True,True,109
+Edinburgh and South East Scotland,machine learning,Digital,8.0,0.00058,60.0,0.00221,-0.00162,9088,True,True,110
+Edinburgh and South East Scotland,financial reporting,Finance,16.0,0.00117,90.0,0.00331,-0.00214,9088,True,False,111
+Edinburgh and South East Scotland,negotiation,Transversal,13.0,0.00095,100.0,0.00368,-0.00273,9088,True,False,112
+Edinburgh and South East Scotland,teaching,Education,147.0,0.01075,380.0,0.01398,-0.00323,9088,True,False,113
+Edinburgh and South East Scotland,environmental management,Science,206.0,0.01506,550.84,0.02026,-0.0052,9088,True,False,114
+Edinburgh and South East Scotland,work independently,Transversal,85.0,0.00621,320.0,0.01177,-0.00556,9088,True,False,115
+Edinburgh and South East Scotland,problem solving,Transversal,50.0,0.00366,253.32999999999998,0.00932,-0.00566,9088,True,False,116
+Edinburgh and South East Scotland,CRM software,Sales,31.0,0.00227,240.0,0.00883,-0.00656,9088,True,False,117
+Edinburgh and South East Scotland,time management,Transversal,200.0,0.01462,595.8299999999999,0.02192,-0.0073,9088,True,False,118
+Edinburgh and South East Scotland,written communication,Transversal,0.0,0.0,216.11,0.00795,-0.00795,9088,True,True,119
+Edinburgh and South East Scotland,patient care,Health,116.0,0.00848,455.83,0.01677,-0.00829,9088,True,False,120
+Edinburgh and South East Scotland,legal advice,Legal,126.0,0.00921,482.5,0.01775,-0.00854,9088,True,False,121
+Edinburgh and South East Scotland,social work,Social care,23.0,0.00168,335.0,0.01232,-0.01064,9088,True,False,122
+Edinburgh and South East Scotland,data analytics,Digital,62.0,0.00453,417.5,0.01536,-0.01083,9088,True,False,123
+Edinburgh and South East Scotland,manage ICT network,Digital,23.0,0.00168,340.0,0.01251,-0.01083,9088,True,False,124
+Edinburgh and South East Scotland,statistics,Science,9.0,0.00066,515.83,0.01898,-0.01832,9088,True,True,125
+Edinburgh and South East Scotland,critical thinking,Transversal,37.0,0.0027,819.1600000000001,0.03013,-0.02743,9088,True,False,126
+Edinburgh and South East Scotland,laboratory techniques,Science,42.0,0.00307,959.16,0.03528,-0.03221,9088,True,False,127
+Edinburgh and South East Scotland,presentation skills,Transversal,6.0,0.00044,937.78,0.0345,-0.03406,9088,True,True,128
+Edinburgh and South East Scotland,clinical assessment,Health,139.0,0.01016,2225.56,0.08187,-0.07171,9088,True,False,129
+Edinburgh and South East Scotland,scientific method,Science,29.0,0.00212,2527.49,0.09298,-0.09086,9088,True,False,130
+Edinburgh and South East Scotland,communication,Transversal,207.0,0.01513,4586.71,0.16873,-0.15359,9088,True,False,131
+Edinburgh and South East Scotland,research,Science,110.0,0.00804,7260.84,0.2671,-0.25906,9088,True,False,132
+Forth Valley,customer service,Transversal,215.0,0.10113,0.0,0.0,0.10113,1399,False,False,1
+Forth Valley,drive vehicles,Logistics,125.0,0.0588,0.0,0.0,0.0588,1399,False,False,2
+Forth Valley,retail sales,Sales,106.0,0.04986,0.0,0.0,0.04986,1399,False,False,3
+Forth Valley,personal care,Health,102.0,0.04798,0.0,0.0,0.04798,1399,False,False,4
+Forth Valley,sales techniques,Sales,98.0,0.0461,0.0,0.0,0.0461,1399,False,False,5
+Forth Valley,childcare,Education,64.0,0.0301,0.0,0.0,0.0301,1399,False,False,6
+Forth Valley,cleaning,Hospitality,61.0,0.02869,0.0,0.0,0.02869,1399,False,False,7
+Forth Valley,cook,Hospitality,58.0,0.02728,0.0,0.0,0.02728,1399,False,False,8
+Forth Valley,construction,Construction,52.0,0.02446,0.0,0.0,0.02446,1399,False,False,9
+Forth Valley,human resources,Management,51.0,0.02399,0.0,0.0,0.02399,1399,False,False,10
+Forth Valley,manage staff,Management,51.0,0.02399,0.0,0.0,0.02399,1399,False,False,11
+Forth Valley,nursing,Health,51.0,0.02399,0.0,0.0,0.02399,1399,False,False,12
+Forth Valley,communication,Transversal,49.0,0.02305,0.0,0.0,0.02305,1399,False,False,13
+Forth Valley,operations management,Management,47.0,0.02211,0.0,0.0,0.02211,1399,False,False,14
+Forth Valley,HGV driving,Logistics,42.0,0.01976,0.0,0.0,0.01976,1399,False,False,15
+Forth Valley,administration,Transversal,42.0,0.01976,0.0,0.0,0.01976,1399,False,False,16
+Forth Valley,time management,Transversal,42.0,0.01976,0.0,0.0,0.01976,1399,False,False,17
+Forth Valley,manufacturing operations,Engineering,39.0,0.01834,0.0,0.0,0.01834,1399,False,False,18
+Forth Valley,leadership,Management,33.0,0.01552,0.0,0.0,0.01552,1399,False,False,19
+Forth Valley,contract management,Legal,31.0,0.01458,0.0,0.0,0.01458,1399,False,False,20
+Forth Valley,environmental management,Science,31.0,0.01458,0.0,0.0,0.01458,1399,False,False,21
+Forth Valley,risk management,Finance,29.0,0.01364,0.0,0.0,0.01364,1399,False,False,22
+Forth Valley,teaching,Education,25.0,0.01176,0.0,0.0,0.01176,1399,False,False,23
+Forth Valley,warehouse operations,Logistics,25.0,0.01176,0.0,0.0,0.01176,1399,False,False,24
+Forth Valley,clinical assessment,Health,24.0,0.01129,0.0,0.0,0.01129,1399,False,False,25
+Forth Valley,travel services,Hospitality,24.0,0.01129,0.0,0.0,0.01129,1399,False,False,26
+Forth Valley,maintain electrical equipment,Engineering,23.0,0.01082,0.0,0.0,0.01082,1399,False,False,27
+Forth Valley,teamwork,Transversal,23.0,0.01082,0.0,0.0,0.01082,1399,False,False,28
+Forth Valley,work independently,Transversal,23.0,0.01082,0.0,0.0,0.01082,1399,False,False,29
+Forth Valley,hotel management,Hospitality,22.0,0.01035,0.0,0.0,0.01035,1399,False,False,30
+Forth Valley,housekeeping,Hospitality,22.0,0.01035,0.0,0.0,0.01035,1399,False,False,31
+Forth Valley,health and safety regulations,Transversal,19.0,0.00894,0.0,0.0,0.00894,1399,False,False,32
+Forth Valley,painting and decorating,Construction,18.0,0.00847,0.0,0.0,0.00847,1399,False,False,33
+Forth Valley,carpentry,Construction,17.0,0.008,0.0,0.0,0.008,1399,False,False,34
+Forth Valley,accounting,Finance,16.0,0.00753,0.0,0.0,0.00753,1399,False,False,35
+Forth Valley,renewable energy technologies,Engineering,16.0,0.00753,0.0,0.0,0.00753,1399,False,False,36
+Forth Valley,supply chain management,Logistics,16.0,0.00753,0.0,0.0,0.00753,1399,False,False,37
+Forth Valley,civil engineering,Engineering,15.0,0.00706,0.0,0.0,0.00706,1399,False,False,38
+Forth Valley,plumbing,Construction,15.0,0.00706,0.0,0.0,0.00706,1399,False,False,39
+Forth Valley,project management,Management,15.0,0.00706,0.0,0.0,0.00706,1399,False,False,40
+Forth Valley,additional support needs,Education,14.0,0.00659,0.0,0.0,0.00659,1399,False,False,41
+Forth Valley,patient care,Health,14.0,0.00659,0.0,0.0,0.00659,1399,False,False,42
+Forth Valley,charity fundraising,Social care,13.0,0.00611,0.0,0.0,0.00611,1399,False,False,43
+Forth Valley,payroll,Finance,12.0,0.00564,0.0,0.0,0.00564,1399,False,False,44
+Forth Valley,food hygiene,Hospitality,10.0,0.0047,0.0,0.0,0.0047,1399,False,False,45
+Forth Valley,taxation,Finance,10.0,0.0047,0.0,0.0,0.0047,1399,False,False,46
+Forth Valley,CSCS card,Construction,9.0,0.00423,0.0,0.0,0.00423,1399,False,True,47
+Forth Valley,attention to detail,Transversal,9.0,0.00423,0.0,0.0,0.00423,1399,False,True,48
+Forth Valley,electrical engineering,Engineering,9.0,0.00423,0.0,0.0,0.00423,1399,False,True,49
+Forth Valley,laboratory techniques,Science,9.0,0.00423,0.0,0.0,0.00423,1399,False,True,50
+Forth Valley,maintain mechanical equipment,Engineering,9.0,0.00423,0.0,0.0,0.00423,1399,False,True,51
+Forth Valley,manage diary,Transversal,8.0,0.00376,0.0,0.0,0.00376,1399,False,True,52
+Forth Valley,medication administration,Health,8.0,0.00376,0.0,0.0,0.00376,1399,False,True,53
+Forth Valley,operate forklift,Logistics,8.0,0.00376,0.0,0.0,0.00376,1399,False,True,54
+Forth Valley,security guard duties,Transversal,8.0,0.00376,0.0,0.0,0.00376,1399,False,True,55
+Forth Valley,stakeholder management,Management,8.0,0.00376,0.0,0.0,0.00376,1399,False,True,56
+Forth Valley,support people with disabilities,Social care,8.0,0.00376,0.0,0.0,0.00376,1399,False,True,57
+Forth Valley,PLC programming,Engineering,7.0,0.00329,0.0,0.0,0.00329,1399,False,True,58
+Forth Valley,bricklaying,Construction,7.0,0.00329,0.0,0.0,0.00329,1399,False,True,59
+Forth Valley,legal advice,Legal,7.0,0.00329,0.0,0.0,0.00329,1399,False,True,60
+Forth Valley,merchandising,Sales,7.0,0.00329,0.0,0.0,0.00329,1399,False,True,61
+Forth Valley,serve food and drinks,Hospitality,7.0,0.00329,0.0,0.0,0.00329,1399,False,True,62
+Forth Valley,site management,Construction,7.0,0.00329,0.0,0.0,0.00329,1399,False,True,63
+Forth Valley,budgeting,Finance,6.0,0.00282,0.0,0.0,0.00282,1399,False,True,64
+Forth Valley,property management,Sales,6.0,0.00282,0.0,0.0,0.00282,1399,False,True,65
+Forth Valley,strategic planning,Management,6.0,0.00282,0.0,0.0,0.00282,1399,False,True,66
+Forth Valley,SSSC registration,Social care,5.0,0.00235,0.0,0.0,0.00235,1399,False,True,67
+Forth Valley,account management,Sales,5.0,0.00235,0.0,0.0,0.00235,1399,False,True,68
+Forth Valley,building surveying,Construction,5.0,0.00235,0.0,0.0,0.00235,1399,False,True,69
+Forth Valley,change management,Management,5.0,0.00235,0.0,0.0,0.00235,1399,False,True,70
+Forth Valley,interpersonal skills,Transversal,5.0,0.00235,0.0,0.0,0.00235,1399,False,True,71
+Forth Valley,marketing,Sales,5.0,0.00235,0.0,0.0,0.00235,1399,False,True,72
+Forth Valley,oil and gas,Engineering,5.0,0.00235,0.0,0.0,0.00235,1399,False,True,73
+Forth Valley,operate cash register,Sales,5.0,0.00235,0.0,0.0,0.00235,1399,False,True,74
+Forth Valley,audit,Finance,4.0,0.00188,0.0,0.0,0.00188,1399,False,True,75
+Forth Valley,call centre operations,Sales,4.0,0.00188,0.0,0.0,0.00188,1399,False,True,76
+Forth Valley,data analytics,Digital,4.0,0.00188,0.0,0.0,0.00188,1399,False,True,77
+Forth Valley,inventory management,Logistics,4.0,0.00188,0.0,0.0,0.00188,1399,False,True,78
+Forth Valley,problem solving,Transversal,4.0,0.00188,0.0,0.0,0.00188,1399,False,True,79
+Forth Valley,cyber security,Digital,3.0,0.00141,0.0,0.0,0.00141,1399,False,True,80
+Forth Valley,first aid,Health,3.0,0.00141,0.0,0.0,0.00141,1399,False,True,81
+Forth Valley,lean manufacturing,Engineering,3.0,0.00141,0.0,0.0,0.00141,1399,False,True,82
+Forth Valley,mental health,Health,3.0,0.00141,0.0,0.0,0.00141,1399,False,True,83
+Forth Valley,provide ICT support,Digital,3.0,0.00141,0.0,0.0,0.00141,1399,False,True,84
+Forth Valley,quality assurance,Engineering,3.0,0.00141,0.0,0.0,0.00141,1399,False,True,85
+Forth Valley,read engineering drawings,Construction,3.0,0.00141,0.0,0.0,0.00141,1399,False,True,86
+Forth Valley,research,Science,3.0,0.00141,0.0,0.0,0.00141,1399,False,True,87
+Forth Valley,use spreadsheets software,Digital,3.0,0.00141,0.0,0.0,0.00141,1399,False,True,88
+Forth Valley,welding,Engineering,3.0,0.00141,0.0,0.0,0.00141,1399,False,True,89
+Forth Valley,GMP compliance,Science,2.0,0.00094,0.0,0.0,0.00094,1399,False,True,90
+Forth Valley,HVAC systems,Engineering,2.0,0.00094,0.0,0.0,0.00094,1399,False,True,91
+Forth Valley,Python (computer programming),Digital,2.0,0.00094,0.0,0.0,0.00094,1399,False,True,92
+Forth Valley,financial reporting,Finance,2.0,0.00094,0.0,0.0,0.00094,1399,False,True,93
+Forth Valley,mechanical engineering,Engineering,2.0,0.00094,0.0,0.0,0.00094,1399,False,True,94
+Forth Valley,presentation skills,Transversal,2.0,0.00094,0.0,0.0,0.00094,1399,False,True,95
+Forth Valley,recruitment,Management,2.0,0.00094,0.0,0.0,0.00094,1399,False,True,96
+Forth Valley,CRM software,Sales,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,97
+Forth Valley,Gaelic language,Transversal,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,98
+Forth Valley,SQL,Digital,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,99
+Forth Valley,adaptability,Transversal,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,100
+Forth Valley,agile project management,Digital,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,101
+Forth Valley,bookkeeping,Finance,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,102
+Forth Valley,business intelligence,Digital,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,103
+Forth Valley,cloud technologies,Digital,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,104
+Forth Valley,computer-aided design,Engineering,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,105
+Forth Valley,curriculum design,Education,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,106
+Forth Valley,database management systems,Digital,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,107
+Forth Valley,financial analysis,Finance,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,108
+Forth Valley,manage ICT network,Digital,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,109
+Forth Valley,negotiation,Transversal,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,110
+Forth Valley,safeguarding,Social care,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,111
+Forth Valley,scientific method,Science,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,112
+Forth Valley,social work,Social care,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,113
+Forth Valley,statistics,Science,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,114
+Forth Valley,web development,Digital,1.0,0.00047,0.0,0.0,0.00047,1399,False,True,115
+Glasgow City Region,customer service,Transversal,1408.0,0.08244,50.0,0.00127,0.08117,11070,True,False,1
+Glasgow City Region,drive vehicles,Logistics,966.0,0.05656,0.0,0.0,0.05656,11070,True,False,2
+Glasgow City Region,retail sales,Sales,668.0,0.03911,0.0,0.0,0.03911,11070,True,False,3
+Glasgow City Region,sales techniques,Sales,651.0,0.03812,166.67000000000002,0.00423,0.03388,11070,True,False,4
+Glasgow City Region,human resources,Management,468.0,0.0274,50.0,0.00127,0.02613,11070,True,False,5
+Glasgow City Region,HGV driving,Logistics,442.0,0.02588,50.0,0.00127,0.02461,11070,True,False,6
+Glasgow City Region,manufacturing operations,Engineering,423.0,0.02477,11.11,0.00028,0.02449,11070,True,False,7
+Glasgow City Region,cleaning,Hospitality,407.0,0.02383,0.0,0.0,0.02383,11070,True,False,8
+Glasgow City Region,operations management,Management,419.0,0.02453,145.0,0.00368,0.02085,11070,True,False,9
+Glasgow City Region,manage staff,Management,376.0,0.02202,50.0,0.00127,0.02075,11070,True,False,10
+Glasgow City Region,warehouse operations,Logistics,354.0,0.02073,50.0,0.00127,0.01946,11070,True,False,11
+Glasgow City Region,cook,Hospitality,305.0,0.01786,66.67,0.00169,0.01617,11070,True,False,12
+Glasgow City Region,administration,Transversal,302.0,0.01768,90.0,0.00229,0.0154,11070,True,False,13
+Glasgow City Region,civil engineering,Engineering,277.0,0.01622,40.0,0.00102,0.0152,11070,True,False,14
+Glasgow City Region,construction,Construction,434.0,0.02541,423.34000000000003,0.01075,0.01466,11070,True,False,15
+Glasgow City Region,hotel management,Hospitality,220.0,0.01288,0.0,0.0,0.01288,11070,True,False,16
+Glasgow City Region,time management,Transversal,240.0,0.01405,131.67000000000002,0.00334,0.01071,11070,True,False,17
+Glasgow City Region,building surveying,Construction,217.0,0.01271,100.0,0.00254,0.01017,11070,True,False,18
+Glasgow City Region,contract management,Legal,185.0,0.01083,40.0,0.00102,0.00982,11070,True,False,19
+Glasgow City Region,maintain electrical equipment,Engineering,146.0,0.00855,0.0,0.0,0.00855,11070,True,False,20
+Glasgow City Region,renewable energy technologies,Engineering,143.0,0.00837,0.0,0.0,0.00837,11070,True,False,21
+Glasgow City Region,change management,Management,199.0,0.01165,133.32999999999998,0.00339,0.00827,11070,True,False,22
+Glasgow City Region,travel services,Hospitality,267.0,0.01563,300.0,0.00762,0.00801,11070,True,False,23
+Glasgow City Region,housekeeping,Hospitality,128.0,0.00749,0.0,0.0,0.00749,11070,True,False,24
+Glasgow City Region,serve food and drinks,Hospitality,127.0,0.00744,0.0,0.0,0.00744,11070,True,False,25
+Glasgow City Region,personal care,Health,297.0,0.01739,400.0,0.01016,0.00723,11070,True,False,26
+Glasgow City Region,maintain mechanical equipment,Engineering,115.0,0.00673,0.0,0.0,0.00673,11070,True,False,27
+Glasgow City Region,cloud technologies,Digital,131.0,0.00767,40.0,0.00102,0.00665,11070,True,False,28
+Glasgow City Region,charity fundraising,Social care,112.0,0.00656,20.0,0.00051,0.00605,11070,True,False,29
+Glasgow City Region,electrical engineering,Engineering,102.0,0.00597,0.0,0.0,0.00597,11070,True,False,30
+Glasgow City Region,risk management,Finance,325.0,0.01903,523.34,0.01329,0.00574,11070,True,False,31
+Glasgow City Region,supply chain management,Logistics,114.0,0.00667,50.0,0.00127,0.00541,11070,True,False,32
+Glasgow City Region,carpentry,Construction,82.0,0.0048,0.0,0.0,0.0048,11070,True,False,33
+Glasgow City Region,agile project management,Digital,80.0,0.00468,0.0,0.0,0.00468,11070,True,False,34
+Glasgow City Region,site management,Construction,80.0,0.00468,0.0,0.0,0.00468,11070,True,False,35
+Glasgow City Region,provide ICT support,Digital,78.0,0.00457,0.0,0.0,0.00457,11070,True,False,36
+Glasgow City Region,painting and decorating,Construction,73.0,0.00427,0.0,0.0,0.00427,11070,True,False,37
+Glasgow City Region,account management,Sales,71.0,0.00416,0.0,0.0,0.00416,11070,True,False,38
+Glasgow City Region,plumbing,Construction,71.0,0.00416,0.0,0.0,0.00416,11070,True,False,39
+Glasgow City Region,Java (computer programming),Digital,67.0,0.00392,0.0,0.0,0.00392,11070,True,False,40
+Glasgow City Region,operate forklift,Logistics,67.0,0.00392,0.0,0.0,0.00392,11070,True,False,41
+Glasgow City Region,leadership,Management,315.0,0.01844,575.0,0.0146,0.00384,11070,True,False,42
+Glasgow City Region,manage diary,Transversal,81.0,0.00474,50.0,0.00127,0.00347,11070,True,False,43
+Glasgow City Region,stakeholder management,Management,149.0,0.00872,208.32999999999998,0.00529,0.00343,11070,True,False,44
+Glasgow City Region,attention to detail,Transversal,80.0,0.00468,60.0,0.00152,0.00316,11070,True,False,45
+Glasgow City Region,accounting,Finance,215.0,0.01259,381.67,0.00969,0.0029,11070,True,False,46
+Glasgow City Region,HVAC systems,Engineering,49.0,0.00287,0.0,0.0,0.00287,11070,True,False,47
+Glasgow City Region,mechanical engineering,Engineering,49.0,0.00287,0.0,0.0,0.00287,11070,True,False,48
+Glasgow City Region,security guard duties,Transversal,48.0,0.00281,0.0,0.0,0.00281,11070,True,False,49
+Glasgow City Region,operate cash register,Sales,45.0,0.00263,0.0,0.0,0.00263,11070,True,False,50
+Glasgow City Region,software development,Digital,95.0,0.00556,116.67,0.00296,0.0026,11070,True,False,51
+Glasgow City Region,Python (computer programming),Digital,61.0,0.00357,40.0,0.00102,0.00256,11070,True,False,52
+Glasgow City Region,teamwork,Transversal,134.0,0.00785,208.34,0.00529,0.00255,11070,True,False,53
+Glasgow City Region,bookkeeping,Finance,43.0,0.00252,0.0,0.0,0.00252,11070,True,False,54
+Glasgow City Region,CSCS card,Construction,41.0,0.0024,0.0,0.0,0.0024,11070,True,False,55
+Glasgow City Region,payroll,Finance,39.0,0.00228,0.0,0.0,0.00228,11070,True,False,56
+Glasgow City Region,call centre operations,Sales,38.0,0.00222,0.0,0.0,0.00222,11070,True,False,57
+Glasgow City Region,recruitment,Management,37.0,0.00217,0.0,0.0,0.00217,11070,True,False,58
+Glasgow City Region,property management,Sales,35.0,0.00205,0.0,0.0,0.00205,11070,True,False,59
+Glasgow City Region,machine learning,Digital,31.0,0.00182,0.0,0.0,0.00182,11070,True,False,60
+Glasgow City Region,strategic planning,Management,112.0,0.00656,191.66,0.00487,0.00169,11070,True,False,61
+Glasgow City Region,DevOps,Digital,26.0,0.00152,0.0,0.0,0.00152,11070,True,False,62
+Glasgow City Region,read engineering drawings,Construction,25.0,0.00146,0.0,0.0,0.00146,11070,True,False,63
+Glasgow City Region,additional support needs,Education,24.0,0.00141,0.0,0.0,0.00141,11070,True,False,64
+Glasgow City Region,medication administration,Health,24.0,0.00141,0.0,0.0,0.00141,11070,True,False,65
+Glasgow City Region,PLC programming,Engineering,22.0,0.00129,0.0,0.0,0.00129,11070,True,False,66
+Glasgow City Region,bricklaying,Construction,22.0,0.00129,0.0,0.0,0.00129,11070,True,False,67
+Glasgow City Region,oil and gas,Engineering,22.0,0.00129,0.0,0.0,0.00129,11070,True,False,68
+Glasgow City Region,adaptability,Transversal,21.0,0.00123,0.0,0.0,0.00123,11070,True,False,69
+Glasgow City Region,audit,Finance,75.0,0.00439,125.0,0.00317,0.00122,11070,True,False,70
+Glasgow City Region,food hygiene,Hospitality,43.0,0.00252,60.0,0.00152,0.00099,11070,True,False,71
+Glasgow City Region,ACCA or CIMA qualification,Finance,13.0,0.00076,0.0,0.0,0.00076,11070,True,False,72
+Glasgow City Region,use Microsoft Office,Digital,12.0,0.0007,0.0,0.0,0.0007,11070,True,False,73
+Glasgow City Region,work independently,Transversal,138.0,0.00808,293.57,0.00746,0.00062,11070,True,False,74
+Glasgow City Region,support people with disabilities,Social care,32.0,0.00187,50.0,0.00127,0.0006,11070,True,False,75
+Glasgow City Region,GMP compliance,Science,10.0,0.00059,0.0,0.0,0.00059,11070,True,False,76
+Glasgow City Region,data entry,Transversal,10.0,0.00059,0.0,0.0,0.00059,11070,True,False,77
+Glasgow City Region,use spreadsheets software,Digital,24.0,0.00141,40.0,0.00102,0.00039,11070,True,False,78
+Glasgow City Region,quality assurance,Engineering,54.0,0.00316,111.11,0.00282,0.00034,11070,True,False,79
+Glasgow City Region,graphic design,Creative,5.0,0.00029,0.0,0.0,0.00029,11070,True,True,80
+Glasgow City Region,lean manufacturing,Engineering,62.0,0.00363,133.32999999999998,0.00339,0.00024,11070,True,False,81
+Glasgow City Region,Gaelic language,Transversal,3.0,0.00018,0.0,0.0,0.00018,11070,True,True,82
+Glasgow City Region,SSSC registration,Social care,3.0,0.00018,0.0,0.0,0.00018,11070,True,True,83
+Glasgow City Region,Sage accounting software,Finance,3.0,0.00018,0.0,0.0,0.00018,11070,True,True,84
+Glasgow City Region,content creation,Creative,2.0,0.00012,0.0,0.0,0.00012,11070,True,True,85
+Glasgow City Region,R (computer programming),Digital,1.0,6e-05,0.0,0.0,6e-05,11070,True,True,86
+Glasgow City Region,first aid,Health,1.0,6e-05,0.0,0.0,6e-05,11070,True,True,87
+Glasgow City Region,merchandising,Sales,20.0,0.00117,50.0,0.00127,-0.0001,11070,True,False,88
+Glasgow City Region,inventory management,Logistics,27.0,0.00158,66.67,0.00169,-0.00011,11070,True,False,89
+Glasgow City Region,financial analysis,Finance,11.0,0.00064,33.33,0.00085,-0.0002,11070,True,False,90
+Glasgow City Region,SQL,Digital,23.0,0.00135,66.67,0.00169,-0.00035,11070,True,False,91
+Glasgow City Region,budgeting,Finance,98.0,0.00574,241.67000000000002,0.00614,-0.0004,11070,True,False,92
+Glasgow City Region,JavaScript,Digital,31.0,0.00182,100.0,0.00254,-0.00072,11070,True,False,93
+Glasgow City Region,C#,Digital,5.0,0.00029,66.66,0.00169,-0.0014,11070,True,True,94
+Glasgow City Region,computer-aided design,Engineering,32.0,0.00187,133.34,0.00339,-0.00151,11070,True,False,95
+Glasgow City Region,negotiation,Transversal,23.0,0.00135,131.67000000000002,0.00334,-0.002,11070,True,False,96
+Glasgow City Region,manage ICT network,Digital,50.0,0.00293,200.0,0.00508,-0.00215,11070,True,False,97
+Glasgow City Region,welding,Engineering,40.0,0.00234,200.0,0.00508,-0.00274,11070,True,False,98
+Glasgow City Region,data analytics,Digital,56.0,0.00328,238.34,0.00605,-0.00277,11070,True,False,99
+Glasgow City Region,project management,Management,205.0,0.012,583.34,0.01481,-0.00281,11070,True,False,100
+Glasgow City Region,nursing,Health,283.0,0.01657,775.0,0.01968,-0.00311,11070,True,False,101
+Glasgow City Region,C++,Digital,3.0,0.00018,133.32999999999998,0.00339,-0.00321,11070,True,True,102
+Glasgow City Region,business intelligence,Digital,19.0,0.00111,200.01,0.00508,-0.00397,11070,True,False,103
+Glasgow City Region,teaching,Education,110.0,0.00644,420.0,0.01067,-0.00423,11070,True,False,104
+Glasgow City Region,cyber security,Digital,51.0,0.00299,300.0,0.00762,-0.00463,11070,True,False,105
+Glasgow City Region,written communication,Transversal,3.0,0.00018,211.67000000000002,0.00538,-0.0052,11070,True,True,106
+Glasgow City Region,safeguarding,Social care,16.0,0.00094,250.0,0.00635,-0.00541,11070,True,False,107
+Glasgow City Region,taxation,Finance,90.0,0.00527,440.02,0.01117,-0.00591,11070,True,False,108
+Glasgow City Region,infection control,Health,2.0,0.00012,240.01,0.0061,-0.00598,11070,True,True,109
+Glasgow City Region,curriculum design,Education,10.0,0.00059,273.33,0.00694,-0.00636,11070,True,False,110
+Glasgow City Region,ICT system administration,Digital,12.0,0.0007,313.34000000000003,0.00796,-0.00726,11070,True,False,111
+Glasgow City Region,database management systems,Digital,19.0,0.00111,341.9,0.00868,-0.00757,11070,True,False,112
+Glasgow City Region,financial reporting,Finance,37.0,0.00217,420.0,0.01067,-0.0085,11070,True,False,113
+Glasgow City Region,patient care,Health,108.0,0.00632,605.0,0.01536,-0.00904,11070,True,False,114
+Glasgow City Region,web development,Digital,15.0,0.00088,416.67,0.01058,-0.0097,11070,True,False,115
+Glasgow City Region,CRM software,Sales,19.0,0.00111,445.01,0.0113,-0.01019,11070,True,False,116
+Glasgow City Region,problem solving,Transversal,45.0,0.00263,508.34000000000003,0.01291,-0.01028,11070,True,False,117
+Glasgow City Region,interpersonal skills,Transversal,19.0,0.00111,493.34000000000003,0.01253,-0.01142,11070,True,False,118
+Glasgow City Region,presentation skills,Transversal,20.0,0.00117,532.23,0.01352,-0.01235,11070,True,False,119
+Glasgow City Region,mental health,Health,32.0,0.00187,591.67,0.01503,-0.01315,11070,True,False,120
+Glasgow City Region,social work,Social care,30.0,0.00176,841.6800000000001,0.02138,-0.01962,11070,True,False,121
+Glasgow City Region,critical thinking,Transversal,35.0,0.00205,885.57,0.02249,-0.02044,11070,True,False,122
+Glasgow City Region,clinical assessment,Health,130.0,0.00761,1170.01,0.02971,-0.0221,11070,True,False,123
+Glasgow City Region,marketing,Sales,122.0,0.00714,1183.34,0.03005,-0.02291,11070,True,False,124
+Glasgow City Region,scientific method,Science,98.0,0.00574,1203.89,0.03057,-0.02484,11070,True,False,125
+Glasgow City Region,health and safety regulations,Transversal,104.0,0.00609,1248.9,0.03172,-0.02563,11070,True,False,126
+Glasgow City Region,environmental management,Science,283.0,0.01657,1783.33,0.04529,-0.02872,11070,True,False,127
+Glasgow City Region,statistics,Science,7.0,0.00041,1190.02,0.03022,-0.02981,11070,True,True,128
+Glasgow City Region,childcare,Education,228.0,0.01335,2041.7,0.05185,-0.0385,11070,True,False,129
+Glasgow City Region,legal advice,Legal,162.0,0.00949,2031.91,0.0516,-0.04212,11070,True,False,130
+Glasgow City Region,laboratory techniques,Science,35.0,0.00205,2030.58,0.05157,-0.04952,11070,True,False,131
+Glasgow City Region,research,Science,78.0,0.00457,3708.37,0.09418,-0.08961,11070,True,False,132
+Glasgow City Region,communication,Transversal,222.0,0.013,4458.35,0.11323,-0.10023,11070,True,False,133
+Highlands and Islands,customer service,Transversal,417.0,0.0943,0.0,0.0,0.0943,3032,False,False,1
+Highlands and Islands,drive vehicles,Logistics,305.0,0.06897,0.0,0.0,0.06897,3032,False,False,2
+Highlands and Islands,retail sales,Sales,205.0,0.04636,0.0,0.0,0.04636,3032,False,False,3
+Highlands and Islands,cleaning,Hospitality,182.0,0.04116,0.0,0.0,0.04116,3032,False,False,4
+Highlands and Islands,personal care,Health,154.0,0.03483,0.0,0.0,0.03483,3032,False,False,5
+Highlands and Islands,cook,Hospitality,153.0,0.0346,0.0,0.0,0.0346,3032,False,False,6
+Highlands and Islands,construction,Construction,131.0,0.02962,0.0,0.0,0.02962,3032,False,False,7
+Highlands and Islands,operations management,Management,108.0,0.02442,0.0,0.0,0.02442,3032,False,False,8
+Highlands and Islands,childcare,Education,102.0,0.02307,0.0,0.0,0.02307,3032,False,False,9
+Highlands and Islands,sales techniques,Sales,102.0,0.02307,0.0,0.0,0.02307,3032,False,False,10
+Highlands and Islands,teaching,Education,100.0,0.02261,0.0,0.0,0.02261,3032,False,False,11
+Highlands and Islands,hotel management,Hospitality,96.0,0.02171,0.0,0.0,0.02171,3032,False,False,12
+Highlands and Islands,manage staff,Management,95.0,0.02148,0.0,0.0,0.02148,3032,False,False,13
+Highlands and Islands,risk management,Finance,95.0,0.02148,0.0,0.0,0.02148,3032,False,False,14
+Highlands and Islands,human resources,Management,90.0,0.02035,0.0,0.0,0.02035,3032,False,False,15
+Highlands and Islands,travel services,Hospitality,87.0,0.01967,0.0,0.0,0.01967,3032,False,False,16
+Highlands and Islands,environmental management,Science,76.0,0.01719,0.0,0.0,0.01719,3032,False,False,17
+Highlands and Islands,leadership,Management,76.0,0.01719,0.0,0.0,0.01719,3032,False,False,18
+Highlands and Islands,administration,Transversal,69.0,0.0156,0.0,0.0,0.0156,3032,False,False,19
+Highlands and Islands,HGV driving,Logistics,67.0,0.01515,0.0,0.0,0.01515,3032,False,False,20
+Highlands and Islands,civil engineering,Engineering,66.0,0.01493,0.0,0.0,0.01493,3032,False,False,21
+Highlands and Islands,contract management,Legal,63.0,0.01425,0.0,0.0,0.01425,3032,False,False,22
+Highlands and Islands,manufacturing operations,Engineering,62.0,0.01402,0.0,0.0,0.01402,3032,False,False,23
+Highlands and Islands,renewable energy technologies,Engineering,53.0,0.01199,0.0,0.0,0.01199,3032,False,False,24
+Highlands and Islands,warehouse operations,Logistics,53.0,0.01199,0.0,0.0,0.01199,3032,False,False,25
+Highlands and Islands,time management,Transversal,52.0,0.01176,0.0,0.0,0.01176,3032,False,False,26
+Highlands and Islands,site management,Construction,48.0,0.01085,0.0,0.0,0.01085,3032,False,False,27
+Highlands and Islands,housekeeping,Hospitality,45.0,0.01018,0.0,0.0,0.01018,3032,False,False,28
+Highlands and Islands,maintain electrical equipment,Engineering,45.0,0.01018,0.0,0.0,0.01018,3032,False,False,29
+Highlands and Islands,nursing,Health,44.0,0.00995,0.0,0.0,0.00995,3032,False,False,30
+Highlands and Islands,patient care,Health,42.0,0.0095,0.0,0.0,0.0095,3032,False,False,31
+Highlands and Islands,health and safety regulations,Transversal,38.0,0.00859,0.0,0.0,0.00859,3032,False,False,32
+Highlands and Islands,work independently,Transversal,38.0,0.00859,0.0,0.0,0.00859,3032,False,False,33
+Highlands and Islands,legal advice,Legal,37.0,0.00837,0.0,0.0,0.00837,3032,False,False,34
+Highlands and Islands,project management,Management,37.0,0.00837,0.0,0.0,0.00837,3032,False,False,35
+Highlands and Islands,communication,Transversal,35.0,0.00791,0.0,0.0,0.00791,3032,False,False,36
+Highlands and Islands,teamwork,Transversal,33.0,0.00746,0.0,0.0,0.00746,3032,False,False,37
+Highlands and Islands,maintain mechanical equipment,Engineering,32.0,0.00724,0.0,0.0,0.00724,3032,False,False,38
+Highlands and Islands,additional support needs,Education,31.0,0.00701,0.0,0.0,0.00701,3032,False,False,39
+Highlands and Islands,accounting,Finance,30.0,0.00678,0.0,0.0,0.00678,3032,False,False,40
+Highlands and Islands,charity fundraising,Social care,30.0,0.00678,0.0,0.0,0.00678,3032,False,False,41
+Highlands and Islands,building surveying,Construction,28.0,0.00633,0.0,0.0,0.00633,3032,False,False,42
+Highlands and Islands,Gaelic language,Transversal,27.0,0.00611,0.0,0.0,0.00611,3032,False,False,43
+Highlands and Islands,painting and decorating,Construction,27.0,0.00611,0.0,0.0,0.00611,3032,False,False,44
+Highlands and Islands,serve food and drinks,Hospitality,27.0,0.00611,0.0,0.0,0.00611,3032,False,False,45
+Highlands and Islands,support people with disabilities,Social care,27.0,0.00611,0.0,0.0,0.00611,3032,False,False,46
+Highlands and Islands,clinical assessment,Health,26.0,0.00588,0.0,0.0,0.00588,3032,False,False,47
+Highlands and Islands,curriculum design,Education,26.0,0.00588,0.0,0.0,0.00588,3032,False,False,48
+Highlands and Islands,budgeting,Finance,24.0,0.00543,0.0,0.0,0.00543,3032,False,False,49
+Highlands and Islands,carpentry,Construction,24.0,0.00543,0.0,0.0,0.00543,3032,False,False,50
+Highlands and Islands,supply chain management,Logistics,21.0,0.00475,0.0,0.0,0.00475,3032,False,False,51
+Highlands and Islands,CSCS card,Construction,20.0,0.00452,0.0,0.0,0.00452,3032,False,False,52
+Highlands and Islands,stakeholder management,Management,20.0,0.00452,0.0,0.0,0.00452,3032,False,False,53
+Highlands and Islands,manage diary,Transversal,19.0,0.0043,0.0,0.0,0.0043,3032,False,False,54
+Highlands and Islands,plumbing,Construction,19.0,0.0043,0.0,0.0,0.0043,3032,False,False,55
+Highlands and Islands,strategic planning,Management,19.0,0.0043,0.0,0.0,0.0043,3032,False,False,56
+Highlands and Islands,PLC programming,Engineering,18.0,0.00407,0.0,0.0,0.00407,3032,False,False,57
+Highlands and Islands,oil and gas,Engineering,18.0,0.00407,0.0,0.0,0.00407,3032,False,False,58
+Highlands and Islands,quality assurance,Engineering,16.0,0.00362,0.0,0.0,0.00362,3032,False,False,59
+Highlands and Islands,attention to detail,Transversal,15.0,0.00339,0.0,0.0,0.00339,3032,False,False,60
+Highlands and Islands,change management,Management,15.0,0.00339,0.0,0.0,0.00339,3032,False,False,61
+Highlands and Islands,electrical engineering,Engineering,15.0,0.00339,0.0,0.0,0.00339,3032,False,False,62
+Highlands and Islands,provide ICT support,Digital,15.0,0.00339,0.0,0.0,0.00339,3032,False,False,63
+Highlands and Islands,audit,Finance,14.0,0.00317,0.0,0.0,0.00317,3032,False,False,64
+Highlands and Islands,lean manufacturing,Engineering,14.0,0.00317,0.0,0.0,0.00317,3032,False,False,65
+Highlands and Islands,mechanical engineering,Engineering,14.0,0.00317,0.0,0.0,0.00317,3032,False,False,66
+Highlands and Islands,security guard duties,Transversal,14.0,0.00317,0.0,0.0,0.00317,3032,False,False,67
+Highlands and Islands,operate forklift,Logistics,13.0,0.00294,0.0,0.0,0.00294,3032,False,False,68
+Highlands and Islands,social work,Social care,12.0,0.00271,0.0,0.0,0.00271,3032,False,False,69
+Highlands and Islands,taxation,Finance,12.0,0.00271,0.0,0.0,0.00271,3032,False,False,70
+Highlands and Islands,marketing,Sales,11.0,0.00249,0.0,0.0,0.00249,3032,False,False,71
+Highlands and Islands,mental health,Health,11.0,0.00249,0.0,0.0,0.00249,3032,False,False,72
+Highlands and Islands,problem solving,Transversal,11.0,0.00249,0.0,0.0,0.00249,3032,False,False,73
+Highlands and Islands,bookkeeping,Finance,10.0,0.00226,0.0,0.0,0.00226,3032,False,False,74
+Highlands and Islands,bricklaying,Construction,10.0,0.00226,0.0,0.0,0.00226,3032,False,False,75
+Highlands and Islands,operate cash register,Sales,10.0,0.00226,0.0,0.0,0.00226,3032,False,False,76
+Highlands and Islands,property management,Sales,9.0,0.00204,0.0,0.0,0.00204,3032,False,True,77
+Highlands and Islands,safeguarding,Social care,9.0,0.00204,0.0,0.0,0.00204,3032,False,True,78
+Highlands and Islands,adaptability,Transversal,8.0,0.00181,0.0,0.0,0.00181,3032,False,True,79
+Highlands and Islands,financial reporting,Finance,8.0,0.00181,0.0,0.0,0.00181,3032,False,True,80
+Highlands and Islands,recruitment,Management,8.0,0.00181,0.0,0.0,0.00181,3032,False,True,81
+Highlands and Islands,research,Science,8.0,0.00181,0.0,0.0,0.00181,3032,False,True,82
+Highlands and Islands,merchandising,Sales,7.0,0.00158,0.0,0.0,0.00158,3032,False,True,83
+Highlands and Islands,read engineering drawings,Construction,7.0,0.00158,0.0,0.0,0.00158,3032,False,True,84
+Highlands and Islands,software development,Digital,7.0,0.00158,0.0,0.0,0.00158,3032,False,True,85
+Highlands and Islands,cyber security,Digital,6.0,0.00136,0.0,0.0,0.00136,3032,False,True,86
+Highlands and Islands,database management systems,Digital,6.0,0.00136,0.0,0.0,0.00136,3032,False,True,87
+Highlands and Islands,negotiation,Transversal,6.0,0.00136,0.0,0.0,0.00136,3032,False,True,88
+Highlands and Islands,welding,Engineering,6.0,0.00136,0.0,0.0,0.00136,3032,False,True,89
+Highlands and Islands,CRM software,Sales,5.0,0.00113,0.0,0.0,0.00113,3032,False,True,90
+Highlands and Islands,computer-aided design,Engineering,5.0,0.00113,0.0,0.0,0.00113,3032,False,True,91
+Highlands and Islands,food hygiene,Hospitality,5.0,0.00113,0.0,0.0,0.00113,3032,False,True,92
+Highlands and Islands,laboratory techniques,Science,5.0,0.00113,0.0,0.0,0.00113,3032,False,True,93
+Highlands and Islands,HVAC systems,Engineering,4.0,0.0009,0.0,0.0,0.0009,3032,False,True,94
+Highlands and Islands,account management,Sales,4.0,0.0009,0.0,0.0,0.0009,3032,False,True,95
+Highlands and Islands,critical thinking,Transversal,4.0,0.0009,0.0,0.0,0.0009,3032,False,True,96
+Highlands and Islands,interpersonal skills,Transversal,4.0,0.0009,0.0,0.0,0.0009,3032,False,True,97
+Highlands and Islands,ACCA or CIMA qualification,Finance,3.0,0.00068,0.0,0.0,0.00068,3032,False,True,98
+Highlands and Islands,business intelligence,Digital,3.0,0.00068,0.0,0.0,0.00068,3032,False,True,99
+Highlands and Islands,inventory management,Logistics,3.0,0.00068,0.0,0.0,0.00068,3032,False,True,100
+Highlands and Islands,manage ICT network,Digital,3.0,0.00068,0.0,0.0,0.00068,3032,False,True,101
+Highlands and Islands,payroll,Finance,3.0,0.00068,0.0,0.0,0.00068,3032,False,True,102
+Highlands and Islands,presentation skills,Transversal,3.0,0.00068,0.0,0.0,0.00068,3032,False,True,103
+Highlands and Islands,use spreadsheets software,Digital,3.0,0.00068,0.0,0.0,0.00068,3032,False,True,104
+Highlands and Islands,web development,Digital,3.0,0.00068,0.0,0.0,0.00068,3032,False,True,105
+Highlands and Islands,SSSC registration,Social care,2.0,0.00045,0.0,0.0,0.00045,3032,False,True,106
+Highlands and Islands,call centre operations,Sales,2.0,0.00045,0.0,0.0,0.00045,3032,False,True,107
+Highlands and Islands,data entry,Transversal,2.0,0.00045,0.0,0.0,0.00045,3032,False,True,108
+Highlands and Islands,financial analysis,Finance,2.0,0.00045,0.0,0.0,0.00045,3032,False,True,109
+Highlands and Islands,first aid,Health,2.0,0.00045,0.0,0.0,0.00045,3032,False,True,110
+Highlands and Islands,machine learning,Digital,2.0,0.00045,0.0,0.0,0.00045,3032,False,True,111
+Highlands and Islands,use Microsoft Office,Digital,2.0,0.00045,0.0,0.0,0.00045,3032,False,True,112
+Highlands and Islands,GTCS registration,Education,1.0,0.00023,0.0,0.0,0.00023,3032,False,True,113
+Highlands and Islands,Java (computer programming),Digital,1.0,0.00023,0.0,0.0,0.00023,3032,False,True,114
+Highlands and Islands,cloud technologies,Digital,1.0,0.00023,0.0,0.0,0.00023,3032,False,True,115
+Highlands and Islands,data analytics,Digital,1.0,0.00023,0.0,0.0,0.00023,3032,False,True,116
+Highlands and Islands,infection control,Health,1.0,0.00023,0.0,0.0,0.00023,3032,False,True,117
+Highlands and Islands,medication administration,Health,1.0,0.00023,0.0,0.0,0.00023,3032,False,True,118
+Highlands and Islands,written communication,Transversal,1.0,0.00023,0.0,0.0,0.00023,3032,False,True,119
+South of Scotland,customer service,Transversal,160.0,0.1142,0.0,0.0,0.1142,1010,False,False,1
+South of Scotland,drive vehicles,Logistics,99.0,0.07066,0.0,0.0,0.07066,1010,False,False,2
+South of Scotland,retail sales,Sales,89.0,0.06353,0.0,0.0,0.06353,1010,False,False,3
+South of Scotland,personal care,Health,87.0,0.0621,0.0,0.0,0.0621,1010,False,False,4
+South of Scotland,cleaning,Hospitality,79.0,0.05639,0.0,0.0,0.05639,1010,False,False,5
+South of Scotland,childcare,Education,53.0,0.03783,0.0,0.0,0.03783,1010,False,False,6
+South of Scotland,sales techniques,Sales,43.0,0.03069,0.0,0.0,0.03069,1010,False,False,7
+South of Scotland,cook,Hospitality,38.0,0.02712,0.0,0.0,0.02712,1010,False,False,8
+South of Scotland,manufacturing operations,Engineering,33.0,0.02355,0.0,0.0,0.02355,1010,False,False,9
+South of Scotland,manage staff,Management,31.0,0.02213,0.0,0.0,0.02213,1010,False,False,10
+South of Scotland,work independently,Transversal,30.0,0.02141,0.0,0.0,0.02141,1010,False,False,11
+South of Scotland,human resources,Management,29.0,0.0207,0.0,0.0,0.0207,1010,False,False,12
+South of Scotland,SSSC registration,Social care,25.0,0.01784,0.0,0.0,0.01784,1010,False,False,13
+South of Scotland,HGV driving,Logistics,23.0,0.01642,0.0,0.0,0.01642,1010,False,False,14
+South of Scotland,support people with disabilities,Social care,23.0,0.01642,0.0,0.0,0.01642,1010,False,False,15
+South of Scotland,leadership,Management,22.0,0.0157,0.0,0.0,0.0157,1010,False,False,16
+South of Scotland,teaching,Education,21.0,0.01499,0.0,0.0,0.01499,1010,False,False,17
+South of Scotland,warehouse operations,Logistics,21.0,0.01499,0.0,0.0,0.01499,1010,False,False,18
+South of Scotland,administration,Transversal,20.0,0.01428,0.0,0.0,0.01428,1010,False,False,19
+South of Scotland,contract management,Legal,20.0,0.01428,0.0,0.0,0.01428,1010,False,False,20
+South of Scotland,time management,Transversal,20.0,0.01428,0.0,0.0,0.01428,1010,False,False,21
+South of Scotland,operations management,Management,19.0,0.01356,0.0,0.0,0.01356,1010,False,False,22
+South of Scotland,teamwork,Transversal,18.0,0.01285,0.0,0.0,0.01285,1010,False,False,23
+South of Scotland,nursing,Health,17.0,0.01213,0.0,0.0,0.01213,1010,False,False,24
+South of Scotland,clinical assessment,Health,16.0,0.01142,0.0,0.0,0.01142,1010,False,False,25
+South of Scotland,communication,Transversal,16.0,0.01142,0.0,0.0,0.01142,1010,False,False,26
+South of Scotland,patient care,Health,16.0,0.01142,0.0,0.0,0.01142,1010,False,False,27
+South of Scotland,construction,Construction,15.0,0.01071,0.0,0.0,0.01071,1010,False,False,28
+South of Scotland,serve food and drinks,Hospitality,15.0,0.01071,0.0,0.0,0.01071,1010,False,False,29
+South of Scotland,travel services,Hospitality,15.0,0.01071,0.0,0.0,0.01071,1010,False,False,30
+South of Scotland,maintain electrical equipment,Engineering,14.0,0.00999,0.0,0.0,0.00999,1010,False,False,31
+South of Scotland,maintain mechanical equipment,Engineering,14.0,0.00999,0.0,0.0,0.00999,1010,False,False,32
+South of Scotland,social work,Social care,14.0,0.00999,0.0,0.0,0.00999,1010,False,False,33
+South of Scotland,security guard duties,Transversal,13.0,0.00928,0.0,0.0,0.00928,1010,False,False,34
+South of Scotland,environmental management,Science,12.0,0.00857,0.0,0.0,0.00857,1010,False,False,35
+South of Scotland,risk management,Finance,12.0,0.00857,0.0,0.0,0.00857,1010,False,False,36
+South of Scotland,hotel management,Hospitality,10.0,0.00714,0.0,0.0,0.00714,1010,False,False,37
+South of Scotland,painting and decorating,Construction,10.0,0.00714,0.0,0.0,0.00714,1010,False,False,38
+South of Scotland,supply chain management,Logistics,10.0,0.00714,0.0,0.0,0.00714,1010,False,False,39
+South of Scotland,accounting,Finance,8.0,0.00571,0.0,0.0,0.00571,1010,False,True,40
+South of Scotland,carpentry,Construction,8.0,0.00571,0.0,0.0,0.00571,1010,False,True,41
+South of Scotland,manage diary,Transversal,8.0,0.00571,0.0,0.0,0.00571,1010,False,True,42
+South of Scotland,research,Science,8.0,0.00571,0.0,0.0,0.00571,1010,False,True,43
+South of Scotland,civil engineering,Engineering,7.0,0.005,0.0,0.0,0.005,1010,False,True,44
+South of Scotland,health and safety regulations,Transversal,6.0,0.00428,0.0,0.0,0.00428,1010,False,True,45
+South of Scotland,mechanical engineering,Engineering,6.0,0.00428,0.0,0.0,0.00428,1010,False,True,46
+South of Scotland,plumbing,Construction,6.0,0.00428,0.0,0.0,0.00428,1010,False,True,47
+South of Scotland,call centre operations,Sales,5.0,0.00357,0.0,0.0,0.00357,1010,False,True,48
+South of Scotland,charity fundraising,Social care,5.0,0.00357,0.0,0.0,0.00357,1010,False,True,49
+South of Scotland,mental health,Health,5.0,0.00357,0.0,0.0,0.00357,1010,False,True,50
+South of Scotland,renewable energy technologies,Engineering,5.0,0.00357,0.0,0.0,0.00357,1010,False,True,51
+South of Scotland,taxation,Finance,5.0,0.00357,0.0,0.0,0.00357,1010,False,True,52
+South of Scotland,CSCS card,Construction,4.0,0.00286,0.0,0.0,0.00286,1010,False,True,53
+South of Scotland,bricklaying,Construction,4.0,0.00286,0.0,0.0,0.00286,1010,False,True,54
+South of Scotland,budgeting,Finance,4.0,0.00286,0.0,0.0,0.00286,1010,False,True,55
+South of Scotland,laboratory techniques,Science,4.0,0.00286,0.0,0.0,0.00286,1010,False,True,56
+South of Scotland,lean manufacturing,Engineering,4.0,0.00286,0.0,0.0,0.00286,1010,False,True,57
+South of Scotland,merchandising,Sales,4.0,0.00286,0.0,0.0,0.00286,1010,False,True,58
+South of Scotland,operate cash register,Sales,4.0,0.00286,0.0,0.0,0.00286,1010,False,True,59
+South of Scotland,site management,Construction,4.0,0.00286,0.0,0.0,0.00286,1010,False,True,60
+South of Scotland,account management,Sales,3.0,0.00214,0.0,0.0,0.00214,1010,False,True,61
+South of Scotland,attention to detail,Transversal,3.0,0.00214,0.0,0.0,0.00214,1010,False,True,62
+South of Scotland,building surveying,Construction,3.0,0.00214,0.0,0.0,0.00214,1010,False,True,63
+South of Scotland,change management,Management,3.0,0.00214,0.0,0.0,0.00214,1010,False,True,64
+South of Scotland,food hygiene,Hospitality,3.0,0.00214,0.0,0.0,0.00214,1010,False,True,65
+South of Scotland,housekeeping,Hospitality,3.0,0.00214,0.0,0.0,0.00214,1010,False,True,66
+South of Scotland,inventory management,Logistics,3.0,0.00214,0.0,0.0,0.00214,1010,False,True,67
+South of Scotland,provide ICT support,Digital,3.0,0.00214,0.0,0.0,0.00214,1010,False,True,68
+South of Scotland,use spreadsheets software,Digital,3.0,0.00214,0.0,0.0,0.00214,1010,False,True,69
+South of Scotland,PLC programming,Engineering,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,70
+South of Scotland,additional support needs,Education,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,71
+South of Scotland,audit,Finance,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,72
+South of Scotland,cloud technologies,Digital,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,73
+South of Scotland,data analytics,Digital,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,74
+South of Scotland,financial analysis,Finance,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,75
+South of Scotland,financial reporting,Finance,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,76
+South of Scotland,legal advice,Legal,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,77
+South of Scotland,marketing,Sales,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,78
+South of Scotland,property management,Sales,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,79
+South of Scotland,welding,Engineering,2.0,0.00143,0.0,0.0,0.00143,1010,False,True,80
+South of Scotland,HVAC systems,Engineering,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,81
+South of Scotland,adaptability,Transversal,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,82
+South of Scotland,agile project management,Digital,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,83
+South of Scotland,critical thinking,Transversal,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,84
+South of Scotland,cyber security,Digital,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,85
+South of Scotland,manage ICT network,Digital,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,86
+South of Scotland,operate forklift,Logistics,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,87
+South of Scotland,project management,Management,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,88
+South of Scotland,quality assurance,Engineering,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,89
+South of Scotland,recruitment,Management,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,90
+South of Scotland,safeguarding,Social care,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,91
+South of Scotland,stakeholder management,Management,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,92
+South of Scotland,statistics,Science,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,93
+South of Scotland,strategic planning,Management,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,94
+South of Scotland,web development,Digital,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,95
+South of Scotland,written communication,Transversal,1.0,0.00071,0.0,0.0,0.00071,1010,False,True,96
+Tayside,customer service,Transversal,309.0,0.10651,0.0,0.0,0.10651,2024,False,False,1
+Tayside,retail sales,Sales,172.0,0.05929,0.0,0.0,0.05929,2024,False,False,2
+Tayside,drive vehicles,Logistics,170.0,0.0586,0.0,0.0,0.0586,2024,False,False,3
+Tayside,sales techniques,Sales,110.0,0.03792,0.0,0.0,0.03792,2024,False,False,4
+Tayside,personal care,Health,107.0,0.03688,0.0,0.0,0.03688,2024,False,False,5
+Tayside,cook,Hospitality,89.0,0.03068,0.0,0.0,0.03068,2024,False,False,6
+Tayside,hotel management,Hospitality,88.0,0.03033,0.0,0.0,0.03033,2024,False,False,7
+Tayside,cleaning,Hospitality,85.0,0.0293,0.0,0.0,0.0293,2024,False,False,8
+Tayside,operations management,Management,77.0,0.02654,0.0,0.0,0.02654,2024,False,False,9
+Tayside,nursing,Health,73.0,0.02516,0.0,0.0,0.02516,2024,False,False,10
+Tayside,construction,Construction,70.0,0.02413,0.0,0.0,0.02413,2024,False,False,11
+Tayside,administration,Transversal,63.0,0.02172,0.0,0.0,0.02172,2024,False,False,12
+Tayside,manage staff,Management,61.0,0.02103,0.0,0.0,0.02103,2024,False,False,13
+Tayside,childcare,Education,56.0,0.0193,0.0,0.0,0.0193,2024,False,False,14
+Tayside,manufacturing operations,Engineering,53.0,0.01827,0.0,0.0,0.01827,2024,False,False,15
+Tayside,human resources,Management,49.0,0.01689,0.0,0.0,0.01689,2024,False,False,16
+Tayside,time management,Transversal,43.0,0.01482,0.0,0.0,0.01482,2024,False,False,17
+Tayside,travel services,Hospitality,40.0,0.01379,0.0,0.0,0.01379,2024,False,False,18
+Tayside,leadership,Management,39.0,0.01344,0.0,0.0,0.01344,2024,False,False,19
+Tayside,communication,Transversal,38.0,0.0131,0.0,0.0,0.0131,2024,False,False,20
+Tayside,teaching,Education,38.0,0.0131,0.0,0.0,0.0131,2024,False,False,21
+Tayside,warehouse operations,Logistics,37.0,0.01275,0.0,0.0,0.01275,2024,False,False,22
+Tayside,HGV driving,Logistics,32.0,0.01103,0.0,0.0,0.01103,2024,False,False,23
+Tayside,renewable energy technologies,Engineering,32.0,0.01103,0.0,0.0,0.01103,2024,False,False,24
+Tayside,serve food and drinks,Hospitality,32.0,0.01103,0.0,0.0,0.01103,2024,False,False,25
+Tayside,clinical assessment,Health,31.0,0.01069,0.0,0.0,0.01069,2024,False,False,26
+Tayside,teamwork,Transversal,31.0,0.01069,0.0,0.0,0.01069,2024,False,False,27
+Tayside,risk management,Finance,30.0,0.01034,0.0,0.0,0.01034,2024,False,False,28
+Tayside,site management,Construction,30.0,0.01034,0.0,0.0,0.01034,2024,False,False,29
+Tayside,carpentry,Construction,28.0,0.00965,0.0,0.0,0.00965,2024,False,False,30
+Tayside,contract management,Legal,28.0,0.00965,0.0,0.0,0.00965,2024,False,False,31
+Tayside,environmental management,Science,27.0,0.00931,0.0,0.0,0.00931,2024,False,False,32
+Tayside,housekeeping,Hospitality,26.0,0.00896,0.0,0.0,0.00896,2024,False,False,33
+Tayside,work independently,Transversal,26.0,0.00896,0.0,0.0,0.00896,2024,False,False,34
+Tayside,research,Science,25.0,0.00862,0.0,0.0,0.00862,2024,False,False,35
+Tayside,civil engineering,Engineering,23.0,0.00793,0.0,0.0,0.00793,2024,False,False,36
+Tayside,maintain electrical equipment,Engineering,23.0,0.00793,0.0,0.0,0.00793,2024,False,False,37
+Tayside,patient care,Health,23.0,0.00793,0.0,0.0,0.00793,2024,False,False,38
+Tayside,project management,Management,23.0,0.00793,0.0,0.0,0.00793,2024,False,False,39
+Tayside,painting and decorating,Construction,21.0,0.00724,0.0,0.0,0.00724,2024,False,False,40
+Tayside,agile project management,Digital,20.0,0.00689,0.0,0.0,0.00689,2024,False,False,41
+Tayside,health and safety regulations,Transversal,20.0,0.00689,0.0,0.0,0.00689,2024,False,False,42
+Tayside,plumbing,Construction,20.0,0.00689,0.0,0.0,0.00689,2024,False,False,43
+Tayside,support people with disabilities,Social care,19.0,0.00655,0.0,0.0,0.00655,2024,False,False,44
+Tayside,manage diary,Transversal,16.0,0.00552,0.0,0.0,0.00552,2024,False,False,45
+Tayside,legal advice,Legal,15.0,0.00517,0.0,0.0,0.00517,2024,False,False,46
+Tayside,maintain mechanical equipment,Engineering,15.0,0.00517,0.0,0.0,0.00517,2024,False,False,47
+Tayside,oil and gas,Engineering,15.0,0.00517,0.0,0.0,0.00517,2024,False,False,48
+Tayside,security guard duties,Transversal,15.0,0.00517,0.0,0.0,0.00517,2024,False,False,49
+Tayside,supply chain management,Logistics,15.0,0.00517,0.0,0.0,0.00517,2024,False,False,50
+Tayside,accounting,Finance,14.0,0.00483,0.0,0.0,0.00483,2024,False,False,51
+Tayside,charity fundraising,Social care,14.0,0.00483,0.0,0.0,0.00483,2024,False,False,52
+Tayside,operate forklift,Logistics,13.0,0.00448,0.0,0.0,0.00448,2024,False,False,53
+Tayside,CSCS card,Construction,12.0,0.00414,0.0,0.0,0.00414,2024,False,False,54
+Tayside,building surveying,Construction,12.0,0.00414,0.0,0.0,0.00414,2024,False,False,55
+Tayside,social work,Social care,12.0,0.00414,0.0,0.0,0.00414,2024,False,False,56
+Tayside,taxation,Finance,12.0,0.00414,0.0,0.0,0.00414,2024,False,False,57
+Tayside,attention to detail,Transversal,11.0,0.00379,0.0,0.0,0.00379,2024,False,False,58
+Tayside,provide ICT support,Digital,11.0,0.00379,0.0,0.0,0.00379,2024,False,False,59
+Tayside,change management,Management,10.0,0.00345,0.0,0.0,0.00345,2024,False,False,60
+Tayside,computer-aided design,Engineering,9.0,0.0031,0.0,0.0,0.0031,2024,False,True,61
+Tayside,mental health,Health,9.0,0.0031,0.0,0.0,0.0031,2024,False,True,62
+Tayside,stakeholder management,Management,9.0,0.0031,0.0,0.0,0.0031,2024,False,True,63
+Tayside,PLC programming,Engineering,8.0,0.00276,0.0,0.0,0.00276,2024,False,True,64
+Tayside,SSSC registration,Social care,8.0,0.00276,0.0,0.0,0.00276,2024,False,True,65
+Tayside,adaptability,Transversal,8.0,0.00276,0.0,0.0,0.00276,2024,False,True,66
+Tayside,additional support needs,Education,8.0,0.00276,0.0,0.0,0.00276,2024,False,True,67
+Tayside,bricklaying,Construction,8.0,0.00276,0.0,0.0,0.00276,2024,False,True,68
+Tayside,budgeting,Finance,8.0,0.00276,0.0,0.0,0.00276,2024,False,True,69
+Tayside,food hygiene,Hospitality,8.0,0.00276,0.0,0.0,0.00276,2024,False,True,70
+Tayside,marketing,Sales,8.0,0.00276,0.0,0.0,0.00276,2024,False,True,71
+Tayside,read engineering drawings,Construction,8.0,0.00276,0.0,0.0,0.00276,2024,False,True,72
+Tayside,strategic planning,Management,8.0,0.00276,0.0,0.0,0.00276,2024,False,True,73
+Tayside,data entry,Transversal,7.0,0.00241,0.0,0.0,0.00241,2024,False,True,74
+Tayside,mechanical engineering,Engineering,7.0,0.00241,0.0,0.0,0.00241,2024,False,True,75
+Tayside,medication administration,Health,7.0,0.00241,0.0,0.0,0.00241,2024,False,True,76
+Tayside,DevOps,Digital,6.0,0.00207,0.0,0.0,0.00207,2024,False,True,77
+Tayside,cloud technologies,Digital,6.0,0.00207,0.0,0.0,0.00207,2024,False,True,78
+Tayside,recruitment,Management,6.0,0.00207,0.0,0.0,0.00207,2024,False,True,79
+Tayside,call centre operations,Sales,5.0,0.00172,0.0,0.0,0.00172,2024,False,True,80
+Tayside,first aid,Health,5.0,0.00172,0.0,0.0,0.00172,2024,False,True,81
+Tayside,interpersonal skills,Transversal,5.0,0.00172,0.0,0.0,0.00172,2024,False,True,82
+Tayside,problem solving,Transversal,5.0,0.00172,0.0,0.0,0.00172,2024,False,True,83
+Tayside,GTCS registration,Education,4.0,0.00138,0.0,0.0,0.00138,2024,False,True,84
+Tayside,audit,Finance,4.0,0.00138,0.0,0.0,0.00138,2024,False,True,85
+Tayside,curriculum design,Education,4.0,0.00138,0.0,0.0,0.00138,2024,False,True,86
+Tayside,data analytics,Digital,4.0,0.00138,0.0,0.0,0.00138,2024,False,True,87
+Tayside,electrical engineering,Engineering,4.0,0.00138,0.0,0.0,0.00138,2024,False,True,88
+Tayside,lean manufacturing,Engineering,4.0,0.00138,0.0,0.0,0.00138,2024,False,True,89
+Tayside,manage ICT network,Digital,4.0,0.00138,0.0,0.0,0.00138,2024,False,True,90
+Tayside,operate cash register,Sales,4.0,0.00138,0.0,0.0,0.00138,2024,False,True,91
+Tayside,web development,Digital,4.0,0.00138,0.0,0.0,0.00138,2024,False,True,92
+Tayside,welding,Engineering,4.0,0.00138,0.0,0.0,0.00138,2024,False,True,93
+Tayside,ACCA or CIMA qualification,Finance,3.0,0.00103,0.0,0.0,0.00103,2024,False,True,94
+Tayside,Gaelic language,Transversal,3.0,0.00103,0.0,0.0,0.00103,2024,False,True,95
+Tayside,ICT system administration,Digital,3.0,0.00103,0.0,0.0,0.00103,2024,False,True,96
+Tayside,laboratory techniques,Science,3.0,0.00103,0.0,0.0,0.00103,2024,False,True,97
+Tayside,presentation skills,Transversal,3.0,0.00103,0.0,0.0,0.00103,2024,False,True,98
+Tayside,quality assurance,Engineering,3.0,0.00103,0.0,0.0,0.00103,2024,False,True,99
+Tayside,CRM software,Sales,2.0,0.00069,0.0,0.0,0.00069,2024,False,True,100
+Tayside,account management,Sales,2.0,0.00069,0.0,0.0,0.00069,2024,False,True,101
+Tayside,bookkeeping,Finance,2.0,0.00069,0.0,0.0,0.00069,2024,False,True,102
+Tayside,graphic design,Creative,2.0,0.00069,0.0,0.0,0.00069,2024,False,True,103
+Tayside,inventory management,Logistics,2.0,0.00069,0.0,0.0,0.00069,2024,False,True,104
+Tayside,merchandising,Sales,2.0,0.00069,0.0,0.0,0.00069,2024,False,True,105
+Tayside,property management,Sales,2.0,0.00069,0.0,0.0,0.00069,2024,False,True,106
+Tayside,software development,Digital,2.0,0.00069,0.0,0.0,0.00069,2024,False,True,107
+Tayside,C#,Digital,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,108
+Tayside,C++,Digital,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,109
+Tayside,HVAC systems,Engineering,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,110
+Tayside,JavaScript,Digital,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,111
+Tayside,SQL,Digital,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,112
+Tayside,cyber security,Digital,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,113
+Tayside,database management systems,Digital,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,114
+Tayside,financial analysis,Finance,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,115
+Tayside,machine learning,Digital,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,116
+Tayside,negotiation,Transversal,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,117
+Tayside,payroll,Finance,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,118
+Tayside,safeguarding,Social care,1.0,0.00034,0.0,0.0,0.00034,2024,False,True,119
+Unassigned,sales techniques,Sales,66.0,0.08967,0.0,0.0,0.08967,536,False,False,1
+Unassigned,travel services,Hospitality,39.0,0.05299,0.0,0.0,0.05299,536,False,False,2
+Unassigned,manufacturing operations,Engineering,32.0,0.04348,0.0,0.0,0.04348,536,False,False,3
+Unassigned,customer service,Transversal,30.0,0.04076,0.0,0.0,0.04076,536,False,False,4
+Unassigned,construction,Construction,27.0,0.03668,0.0,0.0,0.03668,536,False,False,5
+Unassigned,leadership,Management,21.0,0.02853,0.0,0.0,0.02853,536,False,False,6
+Unassigned,operations management,Management,21.0,0.02853,0.0,0.0,0.02853,536,False,False,7
+Unassigned,drive vehicles,Logistics,20.0,0.02717,0.0,0.0,0.02717,536,False,False,8
+Unassigned,human resources,Management,20.0,0.02717,0.0,0.0,0.02717,536,False,False,9
+Unassigned,cook,Hospitality,19.0,0.02582,0.0,0.0,0.02582,536,False,False,10
+Unassigned,retail sales,Sales,19.0,0.02582,0.0,0.0,0.02582,536,False,False,11
+Unassigned,risk management,Finance,19.0,0.02582,0.0,0.0,0.02582,536,False,False,12
+Unassigned,environmental management,Science,18.0,0.02446,0.0,0.0,0.02446,536,False,False,13
+Unassigned,accounting,Finance,17.0,0.0231,0.0,0.0,0.0231,536,False,False,14
+Unassigned,maintain electrical equipment,Engineering,16.0,0.02174,0.0,0.0,0.02174,536,False,False,15
+Unassigned,project management,Management,13.0,0.01766,0.0,0.0,0.01766,536,False,False,16
+Unassigned,civil engineering,Engineering,12.0,0.0163,0.0,0.0,0.0163,536,False,False,17
+Unassigned,communication,Transversal,12.0,0.0163,0.0,0.0,0.0163,536,False,False,18
+Unassigned,renewable energy technologies,Engineering,12.0,0.0163,0.0,0.0,0.0163,536,False,False,19
+Unassigned,account management,Sales,10.0,0.01359,0.0,0.0,0.01359,536,False,False,20
+Unassigned,change management,Management,10.0,0.01359,0.0,0.0,0.01359,536,False,False,21
+Unassigned,HGV driving,Logistics,9.0,0.01223,0.0,0.0,0.01223,536,False,True,22
+Unassigned,carpentry,Construction,9.0,0.01223,0.0,0.0,0.01223,536,False,True,23
+Unassigned,contract management,Legal,9.0,0.01223,0.0,0.0,0.01223,536,False,True,24
+Unassigned,health and safety regulations,Transversal,9.0,0.01223,0.0,0.0,0.01223,536,False,True,25
+Unassigned,electrical engineering,Engineering,8.0,0.01087,0.0,0.0,0.01087,536,False,True,26
+Unassigned,strategic planning,Management,8.0,0.01087,0.0,0.0,0.01087,536,False,True,27
+Unassigned,building surveying,Construction,7.0,0.00951,0.0,0.0,0.00951,536,False,True,28
+Unassigned,hotel management,Hospitality,7.0,0.00951,0.0,0.0,0.00951,536,False,True,29
+Unassigned,maintain mechanical equipment,Engineering,7.0,0.00951,0.0,0.0,0.00951,536,False,True,30
+Unassigned,manage staff,Management,7.0,0.00951,0.0,0.0,0.00951,536,False,True,31
+Unassigned,oil and gas,Engineering,7.0,0.00951,0.0,0.0,0.00951,536,False,True,32
+Unassigned,stakeholder management,Management,7.0,0.00951,0.0,0.0,0.00951,536,False,True,33
+Unassigned,work independently,Transversal,7.0,0.00951,0.0,0.0,0.00951,536,False,True,34
+Unassigned,administration,Transversal,6.0,0.00815,0.0,0.0,0.00815,536,False,True,35
+Unassigned,audit,Finance,6.0,0.00815,0.0,0.0,0.00815,536,False,True,36
+Unassigned,cleaning,Hospitality,6.0,0.00815,0.0,0.0,0.00815,536,False,True,37
+Unassigned,clinical assessment,Health,6.0,0.00815,0.0,0.0,0.00815,536,False,True,38
+Unassigned,manage diary,Transversal,6.0,0.00815,0.0,0.0,0.00815,536,False,True,39
+Unassigned,painting and decorating,Construction,6.0,0.00815,0.0,0.0,0.00815,536,False,True,40
+Unassigned,patient care,Health,6.0,0.00815,0.0,0.0,0.00815,536,False,True,41
+Unassigned,personal care,Health,6.0,0.00815,0.0,0.0,0.00815,536,False,True,42
+Unassigned,plumbing,Construction,6.0,0.00815,0.0,0.0,0.00815,536,False,True,43
+Unassigned,quality assurance,Engineering,6.0,0.00815,0.0,0.0,0.00815,536,False,True,44
+Unassigned,site management,Construction,6.0,0.00815,0.0,0.0,0.00815,536,False,True,45
+Unassigned,budgeting,Finance,5.0,0.00679,0.0,0.0,0.00679,536,False,True,46
+Unassigned,charity fundraising,Social care,5.0,0.00679,0.0,0.0,0.00679,536,False,True,47
+Unassigned,HVAC systems,Engineering,4.0,0.00543,0.0,0.0,0.00543,536,False,True,48
+Unassigned,problem solving,Transversal,4.0,0.00543,0.0,0.0,0.00543,536,False,True,49
+Unassigned,recruitment,Management,4.0,0.00543,0.0,0.0,0.00543,536,False,True,50
+Unassigned,research,Science,4.0,0.00543,0.0,0.0,0.00543,536,False,True,51
+Unassigned,supply chain management,Logistics,4.0,0.00543,0.0,0.0,0.00543,536,False,True,52
+Unassigned,CSCS card,Construction,3.0,0.00408,0.0,0.0,0.00408,536,False,True,53
+Unassigned,laboratory techniques,Science,3.0,0.00408,0.0,0.0,0.00408,536,False,True,54
+Unassigned,lean manufacturing,Engineering,3.0,0.00408,0.0,0.0,0.00408,536,False,True,55
+Unassigned,nursing,Health,3.0,0.00408,0.0,0.0,0.00408,536,False,True,56
+Unassigned,operate forklift,Logistics,3.0,0.00408,0.0,0.0,0.00408,536,False,True,57
+Unassigned,payroll,Finance,3.0,0.00408,0.0,0.0,0.00408,536,False,True,58
+Unassigned,read engineering drawings,Construction,3.0,0.00408,0.0,0.0,0.00408,536,False,True,59
+Unassigned,serve food and drinks,Hospitality,3.0,0.00408,0.0,0.0,0.00408,536,False,True,60
+Unassigned,support people with disabilities,Social care,3.0,0.00408,0.0,0.0,0.00408,536,False,True,61
+Unassigned,teamwork,Transversal,3.0,0.00408,0.0,0.0,0.00408,536,False,True,62
+Unassigned,warehouse operations,Logistics,3.0,0.00408,0.0,0.0,0.00408,536,False,True,63
+Unassigned,written communication,Transversal,3.0,0.00408,0.0,0.0,0.00408,536,False,True,64
+Unassigned,PLC programming,Engineering,2.0,0.00272,0.0,0.0,0.00272,536,False,True,65
+Unassigned,additional support needs,Education,2.0,0.00272,0.0,0.0,0.00272,536,False,True,66
+Unassigned,attention to detail,Transversal,2.0,0.00272,0.0,0.0,0.00272,536,False,True,67
+Unassigned,bricklaying,Construction,2.0,0.00272,0.0,0.0,0.00272,536,False,True,68
+Unassigned,childcare,Education,2.0,0.00272,0.0,0.0,0.00272,536,False,True,69
+Unassigned,critical thinking,Transversal,2.0,0.00272,0.0,0.0,0.00272,536,False,True,70
+Unassigned,cyber security,Digital,2.0,0.00272,0.0,0.0,0.00272,536,False,True,71
+Unassigned,food hygiene,Hospitality,2.0,0.00272,0.0,0.0,0.00272,536,False,True,72
+Unassigned,legal advice,Legal,2.0,0.00272,0.0,0.0,0.00272,536,False,True,73
+Unassigned,manage ICT network,Digital,2.0,0.00272,0.0,0.0,0.00272,536,False,True,74
+Unassigned,mental health,Health,2.0,0.00272,0.0,0.0,0.00272,536,False,True,75
+Unassigned,provide ICT support,Digital,2.0,0.00272,0.0,0.0,0.00272,536,False,True,76
+Unassigned,scientific method,Science,2.0,0.00272,0.0,0.0,0.00272,536,False,True,77
+Unassigned,social work,Social care,2.0,0.00272,0.0,0.0,0.00272,536,False,True,78
+Unassigned,time management,Transversal,2.0,0.00272,0.0,0.0,0.00272,536,False,True,79
+Unassigned,welding,Engineering,2.0,0.00272,0.0,0.0,0.00272,536,False,True,80
+Unassigned,ACCA or CIMA qualification,Finance,1.0,0.00136,0.0,0.0,0.00136,536,False,True,81
+Unassigned,C#,Digital,1.0,0.00136,0.0,0.0,0.00136,536,False,True,82
+Unassigned,C++,Digital,1.0,0.00136,0.0,0.0,0.00136,536,False,True,83
+Unassigned,ICT system administration,Digital,1.0,0.00136,0.0,0.0,0.00136,536,False,True,84
+Unassigned,Java (computer programming),Digital,1.0,0.00136,0.0,0.0,0.00136,536,False,True,85
+Unassigned,JavaScript,Digital,1.0,0.00136,0.0,0.0,0.00136,536,False,True,86
+Unassigned,SQL,Digital,1.0,0.00136,0.0,0.0,0.00136,536,False,True,87
+Unassigned,Sage accounting software,Finance,1.0,0.00136,0.0,0.0,0.00136,536,False,True,88
+Unassigned,cloud technologies,Digital,1.0,0.00136,0.0,0.0,0.00136,536,False,True,89
+Unassigned,financial analysis,Finance,1.0,0.00136,0.0,0.0,0.00136,536,False,True,90
+Unassigned,marketing,Sales,1.0,0.00136,0.0,0.0,0.00136,536,False,True,91
+Unassigned,mechanical engineering,Engineering,1.0,0.00136,0.0,0.0,0.00136,536,False,True,92
+Unassigned,medication administration,Health,1.0,0.00136,0.0,0.0,0.00136,536,False,True,93
+Unassigned,negotiation,Transversal,1.0,0.00136,0.0,0.0,0.00136,536,False,True,94
+Unassigned,operate cash register,Sales,1.0,0.00136,0.0,0.0,0.00136,536,False,True,95
+Unassigned,safeguarding,Social care,1.0,0.00136,0.0,0.0,0.00136,536,False,True,96
+Unassigned,software development,Digital,1.0,0.00136,0.0,0.0,0.00136,536,False,True,97
+Unassigned,taxation,Finance,1.0,0.00136,0.0,0.0,0.00136,536,False,True,98

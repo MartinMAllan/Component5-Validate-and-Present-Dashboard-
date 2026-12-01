@@ -1,0 +1,311 @@
+rsa_region,year,skill,skill_group,postings,demand_share,supply_year,supply_share,gap
+Aberdeen City and Shire,2026,HGV driving,Logistics,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,accounting,Finance,2,0.031746031746031744,2026,0.0,0.03175
+Aberdeen City and Shire,2026,adaptability,Transversal,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,attention to detail,Transversal,2,0.031746031746031744,2026,0.01204,0.01971
+Aberdeen City and Shire,2026,bookkeeping,Finance,1,0.015873015873015872,2026,0.01204,0.00383
+Aberdeen City and Shire,2026,budgeting,Finance,3,0.047619047619047616,2026,0.0281,0.01952
+Aberdeen City and Shire,2026,carpentry,Construction,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,civil engineering,Engineering,3,0.047619047619047616,2026,0.0,0.04762
+Aberdeen City and Shire,2026,clinical assessment,Health,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,construction,Construction,6,0.09523809523809523,2026,0.01182,0.08342
+Aberdeen City and Shire,2026,cook,Hospitality,1,0.015873015873015872,2026,0.03178,-0.01591
+Aberdeen City and Shire,2026,customer service,Transversal,7,0.1111111111111111,2026,0.02978,0.08133
+Aberdeen City and Shire,2026,data analytics,Digital,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,drive vehicles,Logistics,3,0.047619047619047616,2026,0.0,0.04762
+Aberdeen City and Shire,2026,financial reporting,Finance,2,0.031746031746031744,2026,0.0281,0.00365
+Aberdeen City and Shire,2026,health and safety regulations,Transversal,2,0.031746031746031744,2026,0.0,0.03175
+Aberdeen City and Shire,2026,hotel management,Hospitality,1,0.015873015873015872,2026,0.02944,-0.01357
+Aberdeen City and Shire,2026,leadership,Management,3,0.047619047619047616,2026,0.03368,0.01394
+Aberdeen City and Shire,2026,oil and gas,Engineering,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,operations management,Management,4,0.06349206349206349,2026,0.02944,0.03405
+Aberdeen City and Shire,2026,patient care,Health,1,0.015873015873015872,2026,0.07226,-0.05639
+Aberdeen City and Shire,2026,personal care,Health,2,0.031746031746031744,2026,0.0,0.03175
+Aberdeen City and Shire,2026,presentation skills,Transversal,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,project management,Management,2,0.031746031746031744,2026,0.0,0.03175
+Aberdeen City and Shire,2026,retail sales,Sales,2,0.031746031746031744,2026,0.0,0.03175
+Aberdeen City and Shire,2026,risk management,Finance,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,sales techniques,Sales,3,0.047619047619047616,2026,0.01506,0.03256
+Aberdeen City and Shire,2026,site management,Construction,1,0.015873015873015872,2026,0.02364,-0.00777
+Aberdeen City and Shire,2026,stakeholder management,Management,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,strategic planning,Management,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,time management,Transversal,1,0.015873015873015872,2026,0.0,0.01587
+Aberdeen City and Shire,2026,welding,Engineering,1,0.015873015873015872,2026,0.0,0.01587
+Ayrshire,2026,CSCS card,Construction,2,0.05555555555555555,2026,0.0,0.05556
+Ayrshire,2026,administration,Transversal,1,0.027777777777777776,2026,0.0,0.02778
+Ayrshire,2026,childcare,Education,1,0.027777777777777776,2026,0.07438,-0.0466
+Ayrshire,2026,cleaning,Hospitality,1,0.027777777777777776,2026,0.0,0.02778
+Ayrshire,2026,computer-aided design,Engineering,1,0.027777777777777776,2026,0.02922,-0.00144
+Ayrshire,2026,customer service,Transversal,3,0.08333333333333333,2026,0.0062,0.07713
+Ayrshire,2026,drive vehicles,Logistics,3,0.08333333333333333,2026,0.0,0.08333
+Ayrshire,2026,food hygiene,Hospitality,1,0.027777777777777776,2026,0.01328,0.0145
+Ayrshire,2026,human resources,Management,4,0.1111111111111111,2026,0.0,0.11111
+Ayrshire,2026,leadership,Management,1,0.027777777777777776,2026,0.00925,0.01853
+Ayrshire,2026,manufacturing operations,Engineering,2,0.05555555555555555,2026,0.0,0.05556
+Ayrshire,2026,mental health,Health,3,0.08333333333333333,2026,0.0,0.08333
+Ayrshire,2026,nursing,Health,3,0.08333333333333333,2026,0.0,0.08333
+Ayrshire,2026,problem solving,Transversal,1,0.027777777777777776,2026,0.03011,-0.00233
+Ayrshire,2026,read engineering drawings,Construction,1,0.027777777777777776,2026,0.04383,-0.01605
+Ayrshire,2026,retail sales,Sales,1,0.027777777777777776,2026,0.0,0.02778
+Ayrshire,2026,security guard duties,Transversal,1,0.027777777777777776,2026,0.0,0.02778
+Ayrshire,2026,teaching,Education,3,0.08333333333333333,2026,0.0,0.08333
+Ayrshire,2026,time management,Transversal,1,0.027777777777777776,2026,0.0,0.02778
+Ayrshire,2026,travel services,Hospitality,1,0.027777777777777776,2026,0.0,0.02778
+Ayrshire,2026,welding,Engineering,1,0.027777777777777776,2026,0.0,0.02778
+Edinburgh and South East Scotland,2026,CRM software,Sales,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,DevOps,Digital,2,0.009708737864077669,2026,0.0,0.00971
+Edinburgh and South East Scotland,2026,GTCS registration,Education,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,HGV driving,Logistics,3,0.014563106796116505,2026,0.0,0.01456
+Edinburgh and South East Scotland,2026,Java (computer programming),Digital,2,0.009708737864077669,2026,0.0,0.00971
+Edinburgh and South East Scotland,2026,JavaScript,Digital,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,PLC programming,Engineering,1,0.0048543689320388345,2026,0.01859,-0.01374
+Edinburgh and South East Scotland,2026,account management,Sales,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,accounting,Finance,2,0.009708737864077669,2026,0.0,0.00971
+Edinburgh and South East Scotland,2026,additional support needs,Education,1,0.0048543689320388345,2026,0.0219,-0.01705
+Edinburgh and South East Scotland,2026,administration,Transversal,3,0.014563106796116505,2026,0.0,0.01456
+Edinburgh and South East Scotland,2026,attention to detail,Transversal,2,0.009708737864077669,2026,0.00236,0.00735
+Edinburgh and South East Scotland,2026,audit,Finance,1,0.0048543689320388345,2026,0.00504,-0.00019
+Edinburgh and South East Scotland,2026,building surveying,Construction,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,change management,Management,8,0.038834951456310676,2026,0.0,0.03883
+Edinburgh and South East Scotland,2026,charity fundraising,Social care,3,0.014563106796116505,2026,0.0,0.01456
+Edinburgh and South East Scotland,2026,childcare,Education,7,0.03398058252427184,2026,0.0438,-0.00982
+Edinburgh and South East Scotland,2026,cleaning,Hospitality,2,0.009708737864077669,2026,0.0,0.00971
+Edinburgh and South East Scotland,2026,clinical assessment,Health,3,0.014563106796116505,2026,0.0,0.01456
+Edinburgh and South East Scotland,2026,cloud technologies,Digital,2,0.009708737864077669,2026,0.0,0.00971
+Edinburgh and South East Scotland,2026,communication,Transversal,1,0.0048543689320388345,2026,0.02852,-0.02367
+Edinburgh and South East Scotland,2026,construction,Construction,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,contract management,Legal,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,cook,Hospitality,5,0.024271844660194174,2026,0.01324,0.01103
+Edinburgh and South East Scotland,2026,critical thinking,Transversal,1,0.0048543689320388345,2026,0.03167,-0.02682
+Edinburgh and South East Scotland,2026,customer service,Transversal,13,0.06310679611650485,2026,0.0078,0.05531
+Edinburgh and South East Scotland,2026,drive vehicles,Logistics,14,0.06796116504854369,2026,0.0,0.06796
+Edinburgh and South East Scotland,2026,electrical engineering,Engineering,1,0.0048543689320388345,2026,0.03466,-0.02981
+Edinburgh and South East Scotland,2026,environmental management,Science,5,0.024271844660194174,2026,0.00733,0.01694
+Edinburgh and South East Scotland,2026,financial reporting,Finance,2,0.009708737864077669,2026,0.04262,-0.03291
+Edinburgh and South East Scotland,2026,human resources,Management,6,0.02912621359223301,2026,0.0,0.02913
+Edinburgh and South East Scotland,2026,laboratory techniques,Science,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,leadership,Management,5,0.024271844660194174,2026,0.00473,0.01954
+Edinburgh and South East Scotland,2026,lean manufacturing,Engineering,1,0.0048543689320388345,2026,0.01859,-0.01374
+Edinburgh and South East Scotland,2026,legal advice,Legal,2,0.009708737864077669,2026,0.0,0.00971
+Edinburgh and South East Scotland,2026,maintain electrical equipment,Engineering,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,manage staff,Management,4,0.019417475728155338,2026,0.02789,-0.00847
+Edinburgh and South East Scotland,2026,manufacturing operations,Engineering,5,0.024271844660194174,2026,0.0,0.02427
+Edinburgh and South East Scotland,2026,mental health,Health,1,0.0048543689320388345,2026,0.00945,-0.0046
+Edinburgh and South East Scotland,2026,nursing,Health,4,0.019417475728155338,2026,0.00473,0.01469
+Edinburgh and South East Scotland,2026,operate cash register,Sales,1,0.0048543689320388345,2026,0.0078,-0.00295
+Edinburgh and South East Scotland,2026,operate forklift,Logistics,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,operations management,Management,4,0.019417475728155338,2026,0.01394,0.00548
+Edinburgh and South East Scotland,2026,patient care,Health,2,0.009708737864077669,2026,0.06949,-0.05978
+Edinburgh and South East Scotland,2026,payroll,Finance,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,personal care,Health,9,0.043689320388349516,2026,0.0,0.04369
+Edinburgh and South East Scotland,2026,plumbing,Construction,2,0.009708737864077669,2026,0.0,0.00971
+Edinburgh and South East Scotland,2026,project management,Management,5,0.024271844660194174,2026,0.0,0.02427
+Edinburgh and South East Scotland,2026,quality assurance,Engineering,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,retail sales,Sales,12,0.05825242718446602,2026,0.0,0.05825
+Edinburgh and South East Scotland,2026,risk management,Finance,4,0.019417475728155338,2026,0.01008,0.00934
+Edinburgh and South East Scotland,2026,sales techniques,Sales,4,0.019417475728155338,2026,0.02167,-0.00225
+Edinburgh and South East Scotland,2026,security guard duties,Transversal,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,serve food and drinks,Hospitality,7,0.03398058252427184,2026,0.0078,0.02618
+Edinburgh and South East Scotland,2026,software development,Digital,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,strategic planning,Management,1,0.0048543689320388345,2026,0.0,0.00485
+Edinburgh and South East Scotland,2026,supply chain management,Logistics,3,0.014563106796116505,2026,0.0,0.01456
+Edinburgh and South East Scotland,2026,support people with disabilities,Social care,2,0.009708737864077669,2026,0.0,0.00971
+Edinburgh and South East Scotland,2026,taxation,Finance,1,0.0048543689320388345,2026,0.00504,-0.00019
+Edinburgh and South East Scotland,2026,teaching,Education,5,0.024271844660194174,2026,0.0,0.02427
+Edinburgh and South East Scotland,2026,teamwork,Transversal,2,0.009708737864077669,2026,0.0,0.00971
+Edinburgh and South East Scotland,2026,time management,Transversal,6,0.02912621359223301,2026,0.0,0.02913
+Edinburgh and South East Scotland,2026,travel services,Hospitality,8,0.038834951456310676,2026,0.0,0.03883
+Edinburgh and South East Scotland,2026,warehouse operations,Logistics,2,0.009708737864077669,2026,0.0,0.00971
+Forth Valley,2026,accounting,Finance,1,0.027777777777777776,2026,0.0,0.02778
+Forth Valley,2026,childcare,Education,1,0.027777777777777776,2026,0.0,0.02778
+Forth Valley,2026,cook,Hospitality,2,0.05555555555555555,2026,0.0,0.05556
+Forth Valley,2026,customer service,Transversal,6,0.16666666666666666,2026,0.0,0.16667
+Forth Valley,2026,first aid,Health,1,0.027777777777777776,2026,0.0126,0.01518
+Forth Valley,2026,lean manufacturing,Engineering,1,0.027777777777777776,2026,0.03351,-0.00573
+Forth Valley,2026,manage diary,Transversal,1,0.027777777777777776,2026,0.0,0.02778
+Forth Valley,2026,manage staff,Management,1,0.027777777777777776,2026,0.0189,0.00888
+Forth Valley,2026,medication administration,Health,1,0.027777777777777776,2026,0.0,0.02778
+Forth Valley,2026,nursing,Health,1,0.027777777777777776,2026,0.0,0.02778
+Forth Valley,2026,operations management,Management,3,0.08333333333333333,2026,0.00945,0.07388
+Forth Valley,2026,patient care,Health,1,0.027777777777777776,2026,0.04067,-0.01289
+Forth Valley,2026,personal care,Health,3,0.08333333333333333,2026,0.0,0.08333
+Forth Valley,2026,retail sales,Sales,2,0.05555555555555555,2026,0.0,0.05556
+Forth Valley,2026,risk management,Finance,1,0.027777777777777776,2026,0.0,0.02778
+Forth Valley,2026,sales techniques,Sales,3,0.08333333333333333,2026,0.01241,0.07092
+Forth Valley,2026,strategic planning,Management,1,0.027777777777777776,2026,0.0,0.02778
+Forth Valley,2026,supply chain management,Logistics,1,0.027777777777777776,2026,0.0,0.02778
+Forth Valley,2026,time management,Transversal,1,0.027777777777777776,2026,0.0,0.02778
+Forth Valley,2026,travel services,Hospitality,2,0.05555555555555555,2026,0.0,0.05556
+Forth Valley,2026,warehouse operations,Logistics,2,0.05555555555555555,2026,0.0,0.05556
+Glasgow City Region,2026,CRM software,Sales,2,0.006230529595015576,2026,0.0,0.00623
+Glasgow City Region,2026,DevOps,Digital,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,HGV driving,Logistics,10,0.03115264797507788,2026,0.0,0.03115
+Glasgow City Region,2026,HVAC systems,Engineering,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,JavaScript,Digital,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,Sage accounting software,Finance,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,accounting,Finance,5,0.01557632398753894,2026,0.0,0.01558
+Glasgow City Region,2026,adaptability,Transversal,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,additional support needs,Education,1,0.003115264797507788,2026,0.07735,-0.07423
+Glasgow City Region,2026,administration,Transversal,2,0.006230529595015576,2026,0.0,0.00623
+Glasgow City Region,2026,agile project management,Digital,9,0.028037383177570093,2026,0.0,0.02804
+Glasgow City Region,2026,bookkeeping,Finance,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,budgeting,Finance,4,0.012461059190031152,2026,0.0,0.01246
+Glasgow City Region,2026,building surveying,Construction,2,0.006230529595015576,2026,0.03279,-0.02656
+Glasgow City Region,2026,business intelligence,Digital,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,change management,Management,8,0.024922118380062305,2026,0.0,0.02492
+Glasgow City Region,2026,charity fundraising,Social care,2,0.006230529595015576,2026,0.0,0.00623
+Glasgow City Region,2026,childcare,Education,10,0.03115264797507788,2026,0.0941,-0.06295
+Glasgow City Region,2026,civil engineering,Engineering,5,0.01557632398753894,2026,0.0,0.01558
+Glasgow City Region,2026,clinical assessment,Health,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,cloud technologies,Digital,9,0.028037383177570093,2026,0.0,0.02804
+Glasgow City Region,2026,communication,Transversal,4,0.012461059190031152,2026,0.01604,-0.00358
+Glasgow City Region,2026,construction,Construction,2,0.006230529595015576,2026,0.0164,-0.01017
+Glasgow City Region,2026,contract management,Legal,2,0.006230529595015576,2026,0.0,0.00623
+Glasgow City Region,2026,cook,Hospitality,5,0.01557632398753894,2026,0.0,0.01558
+Glasgow City Region,2026,critical thinking,Transversal,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,customer service,Transversal,23,0.07165109034267912,2026,0.0,0.07165
+Glasgow City Region,2026,data analytics,Digital,5,0.01557632398753894,2026,0.0,0.01558
+Glasgow City Region,2026,drive vehicles,Logistics,16,0.04984423676012461,2026,0.0,0.04984
+Glasgow City Region,2026,environmental management,Science,3,0.009345794392523364,2026,0.02852,-0.01917
+Glasgow City Region,2026,financial analysis,Finance,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,financial reporting,Finance,2,0.006230529595015576,2026,0.0,0.00623
+Glasgow City Region,2026,food hygiene,Hospitality,5,0.01557632398753894,2026,0.0,0.01558
+Glasgow City Region,2026,health and safety regulations,Transversal,3,0.009345794392523364,2026,0.04242,-0.03307
+Glasgow City Region,2026,human resources,Management,7,0.021806853582554516,2026,0.0,0.02181
+Glasgow City Region,2026,inventory management,Logistics,1,0.003115264797507788,2026,0.01747,-0.01435
+Glasgow City Region,2026,laboratory techniques,Science,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,leadership,Management,10,0.03115264797507788,2026,0.0164,0.01475
+Glasgow City Region,2026,lean manufacturing,Engineering,1,0.003115264797507788,2026,0.02673,-0.02361
+Glasgow City Region,2026,legal advice,Legal,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,machine learning,Digital,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,maintain electrical equipment,Engineering,2,0.006230529595015576,2026,0.0,0.00623
+Glasgow City Region,2026,maintain mechanical equipment,Engineering,4,0.012461059190031152,2026,0.02673,-0.01427
+Glasgow City Region,2026,manage ICT network,Digital,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,manage staff,Management,4,0.012461059190031152,2026,0.01747,-0.00501
+Glasgow City Region,2026,manufacturing operations,Engineering,8,0.024922118380062305,2026,0.0,0.02492
+Glasgow City Region,2026,mental health,Health,2,0.006230529595015576,2026,0.0,0.00623
+Glasgow City Region,2026,merchandising,Sales,2,0.006230529595015576,2026,0.0,0.00623
+Glasgow City Region,2026,negotiation,Transversal,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,nursing,Health,8,0.024922118380062305,2026,0.0,0.02492
+Glasgow City Region,2026,operations management,Management,5,0.01557632398753894,2026,0.00873,0.00685
+Glasgow City Region,2026,patient care,Health,3,0.009345794392523364,2026,0.04812,-0.03877
+Glasgow City Region,2026,personal care,Health,3,0.009345794392523364,2026,0.03769,-0.02834
+Glasgow City Region,2026,problem solving,Transversal,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,project management,Management,2,0.006230529595015576,2026,0.02852,-0.02229
+Glasgow City Region,2026,provide ICT support,Digital,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,read engineering drawings,Construction,1,0.003115264797507788,2026,0.04242,-0.0393
+Glasgow City Region,2026,renewable energy technologies,Engineering,1,0.003115264797507788,2026,0.02852,-0.0254
+Glasgow City Region,2026,research,Science,4,0.012461059190031152,2026,0.0,0.01246
+Glasgow City Region,2026,retail sales,Sales,15,0.04672897196261682,2026,0.0,0.04673
+Glasgow City Region,2026,risk management,Finance,9,0.028037383177570093,2026,0.0,0.02804
+Glasgow City Region,2026,sales techniques,Sales,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,scientific method,Science,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,security guard duties,Transversal,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,serve food and drinks,Hospitality,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,social work,Social care,2,0.006230529595015576,2026,0.0,0.00623
+Glasgow City Region,2026,software development,Digital,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,stakeholder management,Management,7,0.021806853582554516,2026,0.0,0.02181
+Glasgow City Region,2026,statistics,Science,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,strategic planning,Management,8,0.024922118380062305,2026,0.0,0.02492
+Glasgow City Region,2026,supply chain management,Logistics,3,0.009345794392523364,2026,0.0,0.00935
+Glasgow City Region,2026,support people with disabilities,Social care,1,0.003115264797507788,2026,0.03769,-0.03457
+Glasgow City Region,2026,taxation,Finance,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,teaching,Education,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,teamwork,Transversal,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,time management,Transversal,4,0.012461059190031152,2026,0.0,0.01246
+Glasgow City Region,2026,travel services,Hospitality,4,0.012461059190031152,2026,0.0,0.01246
+Glasgow City Region,2026,use Microsoft Office,Digital,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,use spreadsheets software,Digital,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,warehouse operations,Logistics,7,0.021806853582554516,2026,0.0,0.02181
+Glasgow City Region,2026,web development,Digital,1,0.003115264797507788,2026,0.0,0.00312
+Glasgow City Region,2026,welding,Engineering,2,0.006230529595015576,2026,0.0,0.00623
+Glasgow City Region,2026,work independently,Transversal,3,0.009345794392523364,2026,0.0,0.00935
+Highlands and Islands,2026,CSCS card,Construction,1,0.017543859649122806,2026,0.0,0.01754
+Highlands and Islands,2026,PLC programming,Engineering,1,0.017543859649122806,2026,0.00599,0.01155
+Highlands and Islands,2026,administration,Transversal,1,0.017543859649122806,2026,0.0,0.01754
+Highlands and Islands,2026,bookkeeping,Finance,1,0.017543859649122806,2026,0.07376,-0.05622
+Highlands and Islands,2026,charity fundraising,Social care,1,0.017543859649122806,2026,0.0,0.01754
+Highlands and Islands,2026,childcare,Education,3,0.05263157894736842,2026,0.0,0.05263
+Highlands and Islands,2026,civil engineering,Engineering,1,0.017543859649122806,2026,0.0,0.01754
+Highlands and Islands,2026,construction,Construction,2,0.03508771929824561,2026,0.01024,0.02485
+Highlands and Islands,2026,cook,Hospitality,3,0.05263157894736842,2026,0.0,0.05263
+Highlands and Islands,2026,curriculum design,Education,1,0.017543859649122806,2026,0.0,0.01754
+Highlands and Islands,2026,customer service,Transversal,2,0.03508771929824561,2026,0.0,0.03509
+Highlands and Islands,2026,drive vehicles,Logistics,6,0.10526315789473684,2026,0.0,0.10526
+Highlands and Islands,2026,environmental management,Science,3,0.05263157894736842,2026,0.0435,0.00913
+Highlands and Islands,2026,health and safety regulations,Transversal,1,0.017543859649122806,2026,0.0145,0.00304
+Highlands and Islands,2026,hotel management,Hospitality,1,0.017543859649122806,2026,0.0,0.01754
+Highlands and Islands,2026,human resources,Management,2,0.03508771929824561,2026,0.0,0.03509
+Highlands and Islands,2026,leadership,Management,1,0.017543859649122806,2026,0.01024,0.0073
+Highlands and Islands,2026,manage staff,Management,2,0.03508771929824561,2026,0.0,0.03509
+Highlands and Islands,2026,operate cash register,Sales,1,0.017543859649122806,2026,0.0,0.01754
+Highlands and Islands,2026,operations management,Management,2,0.03508771929824561,2026,0.0,0.03509
+Highlands and Islands,2026,patient care,Health,1,0.017543859649122806,2026,0.0,0.01754
+Highlands and Islands,2026,project management,Management,1,0.017543859649122806,2026,0.0435,-0.02596
+Highlands and Islands,2026,renewable energy technologies,Engineering,1,0.017543859649122806,2026,0.0435,-0.02596
+Highlands and Islands,2026,retail sales,Sales,4,0.07017543859649122,2026,0.0,0.07018
+Highlands and Islands,2026,risk management,Finance,2,0.03508771929824561,2026,0.01481,0.02028
+Highlands and Islands,2026,sales techniques,Sales,2,0.03508771929824561,2026,0.03034,0.00475
+Highlands and Islands,2026,serve food and drinks,Hospitality,2,0.03508771929824561,2026,0.0,0.03509
+Highlands and Islands,2026,site management,Construction,2,0.03508771929824561,2026,0.02876,0.00633
+Highlands and Islands,2026,strategic planning,Management,1,0.017543859649122806,2026,0.0,0.01754
+Highlands and Islands,2026,teaching,Education,3,0.05263157894736842,2026,0.0,0.05263
+Highlands and Islands,2026,time management,Transversal,1,0.017543859649122806,2026,0.0,0.01754
+Highlands and Islands,2026,travel services,Hospitality,1,0.017543859649122806,2026,0.0,0.01754
+South of Scotland,2026,SSSC registration,Social care,1,0.03571428571428571,2026,0.0,0.03571
+South of Scotland,2026,administration,Transversal,1,0.03571428571428571,2026,0.0,0.03571
+South of Scotland,2026,childcare,Education,1,0.03571428571428571,2026,0.16256,-0.12685
+South of Scotland,2026,communication,Transversal,1,0.03571428571428571,2026,0.0,0.03571
+South of Scotland,2026,customer service,Transversal,4,0.14285714285714285,2026,0.0,0.14286
+South of Scotland,2026,cyber security,Digital,1,0.03571428571428571,2026,0.0,0.03571
+South of Scotland,2026,drive vehicles,Logistics,1,0.03571428571428571,2026,0.0,0.03571
+South of Scotland,2026,human resources,Management,1,0.03571428571428571,2026,0.0,0.03571
+South of Scotland,2026,maintain mechanical equipment,Engineering,1,0.03571428571428571,2026,0.0,0.03571
+South of Scotland,2026,manage staff,Management,1,0.03571428571428571,2026,0.0294,0.00631
+South of Scotland,2026,operate cash register,Sales,2,0.07142857142857142,2026,0.0,0.07143
+South of Scotland,2026,patient care,Health,1,0.03571428571428571,2026,0.0,0.03571
+South of Scotland,2026,personal care,Health,3,0.10714285714285714,2026,0.0,0.10714
+South of Scotland,2026,retail sales,Sales,5,0.17857142857142858,2026,0.0,0.17857
+South of Scotland,2026,serve food and drinks,Hospitality,1,0.03571428571428571,2026,0.0,0.03571
+South of Scotland,2026,social work,Social care,1,0.03571428571428571,2026,0.09166,-0.05595
+South of Scotland,2026,teaching,Education,1,0.03571428571428571,2026,0.0,0.03571
+South of Scotland,2026,travel services,Hospitality,1,0.03571428571428571,2026,0.0,0.03571
+Tayside,2026,CSCS card,Construction,2,0.03389830508474576,2026,0.0,0.0339
+Tayside,2026,DevOps,Digital,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,accounting,Finance,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,carpentry,Construction,1,0.01694915254237288,2026,0.00478,0.01217
+Tayside,2026,childcare,Education,1,0.01694915254237288,2026,0.01249,0.00446
+Tayside,2026,cleaning,Hospitality,3,0.05084745762711865,2026,0.0,0.05085
+Tayside,2026,clinical assessment,Health,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,cloud technologies,Digital,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,communication,Transversal,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,computer-aided design,Engineering,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,construction,Construction,1,0.01694915254237288,2026,0.01673,0.00022
+Tayside,2026,customer service,Transversal,7,0.11864406779661017,2026,0.0,0.11864
+Tayside,2026,drive vehicles,Logistics,5,0.0847457627118644,2026,0.0,0.08475
+Tayside,2026,first aid,Health,1,0.01694915254237288,2026,0.03571,-0.01876
+Tayside,2026,hotel management,Hospitality,1,0.01694915254237288,2026,0.01442,0.00253
+Tayside,2026,leadership,Management,2,0.03389830508474576,2026,0.03459,-0.00069
+Tayside,2026,manage staff,Management,1,0.01694915254237288,2026,0.02884,-0.01189
+Tayside,2026,manufacturing operations,Engineering,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,marketing,Sales,1,0.01694915254237288,2026,0.03596,-0.01901
+Tayside,2026,nursing,Health,1,0.01694915254237288,2026,0.01786,-0.00091
+Tayside,2026,operate forklift,Logistics,2,0.03389830508474576,2026,0.0,0.0339
+Tayside,2026,operations management,Management,1,0.01694915254237288,2026,0.01442,0.00253
+Tayside,2026,patient care,Health,2,0.03389830508474576,2026,0.05357,-0.01967
+Tayside,2026,personal care,Health,3,0.05084745762711865,2026,0.0,0.05085
+Tayside,2026,retail sales,Sales,5,0.0847457627118644,2026,0.0,0.08475
+Tayside,2026,sales techniques,Sales,1,0.01694915254237288,2026,0.01798,-0.00103
+Tayside,2026,serve food and drinks,Hospitality,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,site management,Construction,1,0.01694915254237288,2026,0.07579,-0.05884
+Tayside,2026,social work,Social care,2,0.03389830508474576,2026,0.00599,0.02791
+Tayside,2026,support people with disabilities,Social care,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,time management,Transversal,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,travel services,Hospitality,1,0.01694915254237288,2026,0.0,0.01695
+Tayside,2026,warehouse operations,Logistics,4,0.06779661016949153,2026,0.0,0.0678
+Unassigned,2026,HGV driving,Logistics,1,0.16666666666666666,2026,0.0,0.16667
+Unassigned,2026,drive vehicles,Logistics,1,0.16666666666666666,2026,0.0,0.16667
+Unassigned,2026,human resources,Management,1,0.16666666666666666,2026,0.0,0.16667
+Unassigned,2026,operations management,Management,1,0.16666666666666666,2026,0.0,0.16667
+Unassigned,2026,recruitment,Management,1,0.16666666666666666,2026,0.0,0.16667
+Unassigned,2026,stakeholder management,Management,1,0.16666666666666666,2026,0.0,0.16667

@@ -1,0 +1,14 @@
+rsa_region,skill_group,postings,demand_share,weighted_hours,supply_share,gap,region_postings,has_supply_data,small_cell,rank_in_region,benchmark_score,source
+All Scotland,Hospitality,5354,0.11064,476.67,0.00716,0.10348,32037,True,False,1,0.22,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Logistics,4852,0.10027,216.67000000000002,0.00326,0.09702,32037,True,False,2,0.15,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Management,6173,0.12757,2262.5,0.03399,0.09358,32037,True,False,3,0.07,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Engineering,4170,0.08618,811.39,0.01219,0.07399,32037,True,False,4,0.2,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Sales,4673,0.09657,2274.19,0.03417,0.0624,32037,True,False,5,0.1,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Construction,2837,0.05863,623.34,0.00937,0.04926,32037,True,False,6,0.25,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Finance,2458,0.0508,2993.36,0.04497,0.00582,32037,True,False,7,0.08,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Social care,704,0.01455,1506.68,0.02264,-0.00809,32037,True,False,9,0.27,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Education,1589,0.03284,3195.03,0.048,-0.01516,32037,True,False,10,0.06,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Digital,1618,0.03344,3541.09,0.0532,-0.01976,32037,True,False,12,0.18,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Health,3063,0.0633,6641.969999999999,0.09979,-0.03649,32037,True,False,13,0.3,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Transversal,8643,0.17861,17732.58,0.26641,-0.0878,32037,True,False,14,0.12,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures
+All Scotland,Science,1299,0.02684,21730.35,0.32648,-0.29963,32037,True,False,15,0.05,ILLUSTRATIVE placeholder - replace with Employer Skills Survey 2024 figures

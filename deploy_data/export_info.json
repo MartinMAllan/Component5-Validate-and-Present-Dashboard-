@@ -1,0 +1,16 @@
+{
+  "exported_at": "29 Nov 2026 16:18",
+  "files": [
+    "gap/gap_index.csv",
+    "gap/gap_index_by_group.csv",
+    "gap/trends.csv",
+    "gap/monthly_demand.csv",
+    "gap/forecasts.csv",
+    "gap/forecast_metrics.csv",
+    "validation.csv",
+    "quality_gate.csv",
+    "risk_register_scored.csv"
+  ],
+  "benchmark_placeholder": true,
+  "contains_advert_text": false
+}

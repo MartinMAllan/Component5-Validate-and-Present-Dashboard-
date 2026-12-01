@@ -1,0 +1,48 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.17, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Admin\Downloads\GroupProject_Artefact\Dashboard\.venv\Scripts\python.exe
+rootdir: C:\Users\Admin\Downloads\GroupProject_Artefact\Dashboard
+plugins: anyio-4.16.0
+collecting ... collected 13 items
+
+desktop/tests/test_desktop.py::test_background_and_card_shapes PASSED    [  7%]
+desktop/tests/test_desktop.py::test_text_contrast_on_glass PASSED        [ 15%]
+desktop/tests/test_desktop.py::test_text_contrast_on_highlight_cards PASSED [ 23%]
+desktop/tests/test_desktop.py::test_gauges_render_at_requested_size PASSED [ 30%]
+desktop/tests/test_desktop.py::test_line_chart_is_transparent PASSED     [ 38%]
+desktop/tests/test_desktop.py::test_scaling PASSED                       [ 46%]
+desktop/tests/test_desktop.py::test_app_renders_every_screen SKIPPED     [ 53%]
+tests/test_dashboard.py::test_spearman_perfect_agreement PASSED          [ 61%]
+tests/test_dashboard.py::test_quality_gate PASSED                        [ 69%]
+tests/test_dashboard.py::test_risk_scoring PASSED                        [ 76%]
+tests/test_dashboard.py::test_run_validation_on_sample PASSED            [ 84%]
+tests/test_dashboard.py::test_dashboard_renders PASSED                   [ 92%]
+tests/test_dashboard.py::test_dashboard_uses_deploy_data_when_outputs_missing PASSED [100%]
+
+=================================== PASSES ====================================
+________________________ test_run_validation_on_sample ________________________
+---------------------------- Captured stdout call -----------------------------
+No input/benchmark.csv found: validating against ILLUSTRATIVE placeholder values.
+Data-Integration quality report not found, using sample_data instead.
+  rsa_region  pairs  spearman_rho  p_value              verdict             benchmark_file
+All Scotland     13         0.148   0.6286 weak or no agreement benchmark_ILLUSTRATIVE.csv
+Definition of Done: 5 of 5 checks passed
+High risks: 3
+Wrote C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\pytest-46\test_run_validation_on_sample0\validation.csv
+___________________________ test_dashboard_renders ____________________________
+---------------------------- Captured stderr call -----------------------------
+2026-11-29 16:18:16.264 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+=========================== short test summary info ===========================
+PASSED desktop/tests/test_desktop.py::test_background_and_card_shapes
+PASSED desktop/tests/test_desktop.py::test_text_contrast_on_glass
+PASSED desktop/tests/test_desktop.py::test_text_contrast_on_highlight_cards
+PASSED desktop/tests/test_desktop.py::test_gauges_render_at_requested_size
+PASSED desktop/tests/test_desktop.py::test_line_chart_is_transparent
+PASSED desktop/tests/test_desktop.py::test_scaling
+PASSED tests/test_dashboard.py::test_spearman_perfect_agreement
+PASSED tests/test_dashboard.py::test_quality_gate
+PASSED tests/test_dashboard.py::test_risk_scoring
+PASSED tests/test_dashboard.py::test_run_validation_on_sample
+PASSED tests/test_dashboard.py::test_dashboard_renders
+PASSED tests/test_dashboard.py::test_dashboard_uses_deploy_data_when_outputs_missing
+SKIPPED [1] desktop\tests\test_desktop.py:57: needs a display
+======================== 12 passed, 1 skipped in 9.33s ========================

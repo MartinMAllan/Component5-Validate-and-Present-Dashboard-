@@ -1,0 +1,2 @@
+rsa_region,pairs,spearman_rho,p_value,verdict,benchmark_file
+All Scotland,13,0.148,0.6286,weak or no agreement,benchmark_ILLUSTRATIVE.csv

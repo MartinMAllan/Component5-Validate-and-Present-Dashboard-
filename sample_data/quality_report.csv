@@ -1,0 +1,4 @@
+snapshot,stage,rows,duplicate_job_id_rate,exact_duplicate_text_rate,near_duplicate_rate,missing_employer,missing_actual_salary,missing_contract_time,missing_contract_type,missing_local_authority,unassigned_region,missing_lat_lon,stale_share,outside_scotland
+2026-10-21,raw,600,0.0,0.0133,,0.005,0.43,0.4583,0.4833,0.0083,0.0083,0.0333,0.0,0
+2026-10-21,clean,592,0.0,0.0,0.0591,0.0051,0.4257,0.4527,0.4848,0.0084,0.0084,0.0338,0.0,0
+2026-10-21,clean_excluding_near_dups,557,0.0,0.0,0.0,0.0054,0.4255,0.4524,0.4919,0.009,0.009,0.0323,0.0,0

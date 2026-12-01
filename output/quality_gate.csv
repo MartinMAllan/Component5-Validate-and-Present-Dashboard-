@@ -1,0 +1,16 @@
+snapshot,check,value,limit,result
+2026-10-21,duplicate_job_id_rate,0.0,0.0,PASS
+2026-10-21,exact_duplicate_text_rate,0.0,0.0,PASS
+2026-10-21,outside_scotland,0.0,0.0,PASS
+2026-10-21,unassigned_region,0.0166,0.05,PASS
+2026-10-21,missing_employer,0.0029,0.05,PASS
+2026-10-28,duplicate_job_id_rate,0.0,0.0,PASS
+2026-10-28,exact_duplicate_text_rate,0.0,0.0,PASS
+2026-10-28,outside_scotland,0.0,0.0,PASS
+2026-10-28,unassigned_region,0.0159,0.05,PASS
+2026-10-28,missing_employer,0.0025,0.05,PASS
+2026-11-06,duplicate_job_id_rate,0.0,0.0,PASS
+2026-11-06,exact_duplicate_text_rate,0.0,0.0,PASS
+2026-11-06,outside_scotland,0.0,0.0,PASS
+2026-11-06,unassigned_region,0.0148,0.05,PASS
+2026-11-06,missing_employer,0.0031,0.05,PASS

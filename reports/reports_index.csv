@@ -1,0 +1,12 @@
+file,type,title,description,data
+01_validation_scatter.png,figure,Validation scatter,Gap per skill group against the benchmark score,sample/placeholder
+02_validation_by_region.png,figure,Validation by region,Spearman correlation per region with its verdict,sample/placeholder
+03_quality_gate.png,figure,Definition of Done,Each data-quality check against its threshold,real
+04_risk_matrix.png,figure,Risk matrix,Each risk placed by likelihood and impact,real
+05_raci_roles.png,figure,RACI roles,"Count of responsible, accountable, consulted and informed roles per person",real
+validation.csv,table,Validation results,Spearman correlation per region,sample/placeholder
+quality_gate.csv,table,Quality gate,Definition of Done checks,real
+risk_register_scored.csv,table,Risk register,Risks with score and rating,real
+test_results.txt,tests,Full pytest output,Every test with its result,real
+test_cases.csv,tests,Test cases,One row per test,real
+test_summary.csv,tests,Test summary,"Passed, failed and skipped counts",real

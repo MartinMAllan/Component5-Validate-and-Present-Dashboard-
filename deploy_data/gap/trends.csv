@@ -1,0 +1,1341 @@
+rsa_region,skill,n_months,tau,p_value,trend,first_share,last_share,trajectory_cluster
+Aberdeen City and Shire,ACCA or CIMA qualification,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,C#,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,C++,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,CRM software,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,CSCS card,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,DevOps,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,GMP compliance,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,GTCS registration,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,Gaelic language,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,HGV driving,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,HVAC systems,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,ICT system administration,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,Java (computer programming),3,,,insufficient data,,,3.0
+Aberdeen City and Shire,JavaScript,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,PLC programming,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,Python (computer programming),3,,,insufficient data,,,1.0
+Aberdeen City and Shire,R (computer programming),3,,,insufficient data,,,
+Aberdeen City and Shire,SQL,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,SSSC registration,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,Sage accounting software,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,account management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,accounting,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,adaptability,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,additional support needs,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,administration,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,agile project management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,attention to detail,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,audit,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,bookkeeping,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,bricklaying,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,budgeting,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,building surveying,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,business intelligence,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,call centre operations,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,carpentry,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,change management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,charity fundraising,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,childcare,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,civil engineering,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,cleaning,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,clinical assessment,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,cloud technologies,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,communication,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,computer-aided design,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,construction,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,content creation,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,contract management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,cook,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,critical thinking,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,curriculum design,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,customer service,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,cyber security,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,data analytics,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,data entry,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,database management systems,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,drive vehicles,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,electrical engineering,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,environmental management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,financial analysis,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,financial reporting,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,first aid,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,food hygiene,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,graphic design,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,health and safety regulations,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,hotel management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,housekeeping,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,human resources,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,infection control,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,interpersonal skills,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,inventory management,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,laboratory techniques,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,leadership,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,lean manufacturing,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,legal advice,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,machine learning,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,maintain electrical equipment,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,maintain mechanical equipment,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,manage ICT network,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,manage diary,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,manage staff,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,manufacturing operations,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,marketing,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,mechanical engineering,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,medication administration,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,mental health,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,merchandising,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,negotiation,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,nursing,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,oil and gas,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,operate cash register,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,operate forklift,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,operations management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,painting and decorating,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,patient care,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,payroll,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,personal care,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,plumbing,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,presentation skills,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,problem solving,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,project management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,property management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,provide ICT support,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,quality assurance,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,read engineering drawings,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,recruitment,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,renewable energy technologies,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,research,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,retail sales,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,risk management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,safeguarding,3,,,insufficient data,,,3.0
+Aberdeen City and Shire,sales techniques,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,scientific method,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,security guard duties,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,serve food and drinks,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,site management,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,social work,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,software development,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,stakeholder management,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,statistics,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,strategic planning,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,supply chain management,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,support people with disabilities,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,taxation,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,teaching,3,,,insufficient data,,,2.0
+Aberdeen City and Shire,teamwork,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,time management,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,travel services,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,use Microsoft Office,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,use spreadsheets software,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,warehouse operations,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,web development,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,welding,3,,,insufficient data,,,1.0
+Aberdeen City and Shire,work independently,3,,,insufficient data,,,0.0
+Aberdeen City and Shire,written communication,3,,,insufficient data,,,0.0
+All Scotland,ACCA or CIMA qualification,10,0.4,0.1092,stable,0.0,0.00093,1.0
+All Scotland,C#,10,0.5778,0.011,emerging,0.0,0.00053,0.0
+All Scotland,C++,10,0.4444,0.0633,stable,0.0,0.00019,1.0
+All Scotland,CRM software,10,0.2222,0.419,stable,0.0,0.00135,1.0
+All Scotland,CSCS card,10,0.6667,0.0032,emerging,0.0,0.00679,0.0
+All Scotland,DevOps,10,0.2444,0.362,stable,0.0,0.00136,1.0
+All Scotland,GMP compliance,10,0.4889,0.0427,emerging,0.0,0.00051,1.0
+All Scotland,GTCS registration,10,0.5333,0.0104,emerging,0.0,0.00032,0.0
+All Scotland,Gaelic language,10,0.5333,0.0104,emerging,0.0,0.00089,0.0
+All Scotland,HGV driving,10,0.5333,0.0389,emerging,0.0,0.0273,1.0
+All Scotland,HVAC systems,10,0.2889,0.2793,stable,0.0,0.00298,3.0
+All Scotland,ICT system administration,10,0.0444,0.9221,stable,0.0,0.00051,3.0
+All Scotland,Java (computer programming),10,0.0222,1.0,stable,0.0,0.00247,3.0
+All Scotland,JavaScript,10,0.2667,0.3232,stable,0.0,0.00138,1.0
+All Scotland,PLC programming,10,0.6889,0.0039,emerging,0.0,0.00266,0.0
+All Scotland,Python (computer programming),10,0.5111,0.0414,emerging,0.0,0.00227,1.0
+All Scotland,R (computer programming),10,,,insufficient data,,,
+All Scotland,SQL,10,0.5778,0.011,emerging,0.0,0.00098,0.0
+All Scotland,SSSC registration,10,0.6667,0.0032,emerging,0.0,0.00172,0.0
+All Scotland,Sage accounting software,10,0.5333,0.0104,emerging,0.0,0.00033,0.0
+All Scotland,account management,10,0.4444,0.088,stable,0.0,0.00477,1.0
+All Scotland,accounting,10,0.3556,0.178,stable,0.0,0.01399,1.0
+All Scotland,adaptability,10,0.4444,0.082,stable,0.0,0.00221,3.0
+All Scotland,additional support needs,10,0.6667,0.0069,emerging,0.0,0.00337,1.0
+All Scotland,administration,10,0.5111,0.0491,emerging,0.0,0.02508,3.0
+All Scotland,agile project management,10,0.3556,0.178,stable,0.0,0.00371,1.0
+All Scotland,attention to detail,10,0.5556,0.0318,emerging,0.00426,0.00786,0.0
+All Scotland,audit,10,0.4,0.1268,stable,0.0,0.00627,1.0
+All Scotland,bookkeeping,10,0.4889,0.0566,stable,0.0,0.003,1.0
+All Scotland,bricklaying,10,0.5333,0.0104,emerging,0.0,0.00434,0.0
+All Scotland,budgeting,10,0.8667,0.0007,emerging,0.0,0.00722,1.0
+All Scotland,building surveying,10,0.4889,0.0593,stable,0.0,0.01198,1.0
+All Scotland,business intelligence,10,0.0444,0.9262,stable,0.0,0.00086,3.0
+All Scotland,call centre operations,10,0.0222,1.0,stable,0.0,0.00237,2.0
+All Scotland,carpentry,10,0.7333,0.0032,emerging,0.0,0.01217,0.0
+All Scotland,change management,10,0.7556,0.003,emerging,0.0,0.01217,1.0
+All Scotland,charity fundraising,10,0.7333,0.0039,emerging,0.0,0.00793,0.0
+All Scotland,childcare,10,0.6444,0.0123,emerging,0.0,0.02572,1.0
+All Scotland,civil engineering,10,-0.4667,0.0736,stable,0.0,0.01556,3.0
+All Scotland,cleaning,10,-0.0667,0.858,stable,0.12766,0.04369,2.0
+All Scotland,clinical assessment,10,0.2889,0.2831,stable,0.00426,0.0133,1.0
+All Scotland,cloud technologies,10,0.2,0.4743,stable,0.0,0.00639,1.0
+All Scotland,communication,10,0.6,0.02,emerging,0.0,0.01883,1.0
+All Scotland,computer-aided design,10,0.3778,0.138,stable,0.0,0.00164,1.0
+All Scotland,construction,10,0.3778,0.1524,stable,0.0,0.03087,1.0
+All Scotland,content creation,10,0.5111,0.0137,emerging,0.0,7e-05,0.0
+All Scotland,contract management,10,0.7556,0.003,emerging,0.0,0.01674,1.0
+All Scotland,cook,10,0.8222,0.0013,emerging,0.0,0.04038,1.0
+All Scotland,critical thinking,10,0.3778,0.1524,stable,0.0,0.00234,1.0
+All Scotland,curriculum design,10,0.5333,0.0104,emerging,0.0,0.00199,0.0
+All Scotland,customer service,10,-0.2444,0.3711,stable,0.25532,0.1274,2.0
+All Scotland,cyber security,10,0.2667,0.318,stable,0.0,0.00312,1.0
+All Scotland,data analytics,10,0.4444,0.0845,stable,0.0,0.00367,1.0
+All Scotland,data entry,10,-0.1778,0.5262,stable,0.0,0.00075,2.0
+All Scotland,database management systems,10,0.0,1.0,stable,0.0,0.00084,1.0
+All Scotland,drive vehicles,10,-0.5111,0.0491,declining,0.34894,0.08213,2.0
+All Scotland,electrical engineering,10,0.4889,0.0593,stable,0.0,0.00724,1.0
+All Scotland,environmental management,10,0.3333,0.2105,stable,0.0,0.02174,1.0
+All Scotland,financial analysis,10,0.5333,0.0104,emerging,0.0,0.0009,0.0
+All Scotland,financial reporting,10,0.2667,0.3232,stable,0.0,0.00229,1.0
+All Scotland,first aid,10,0.5333,0.0104,emerging,0.0,0.00064,0.0
+All Scotland,food hygiene,10,0.2667,0.3232,stable,0.0,0.00399,3.0
+All Scotland,graphic design,10,0.4,0.1092,stable,0.0,0.00024,1.0
+All Scotland,health and safety regulations,10,0.2667,0.3232,stable,0.0,0.00891,3.0
+All Scotland,hotel management,10,0.9333,0.0002,emerging,0.0,0.03003,1.0
+All Scotland,housekeeping,10,-0.1556,0.5915,stable,0.1234,0.01304,2.0
+All Scotland,human resources,10,0.5556,0.0318,emerging,0.0,0.03732,1.0
+All Scotland,infection control,10,0.5111,0.0137,emerging,0.0,0.00028,0.0
+All Scotland,interpersonal skills,10,0.6667,0.0032,emerging,0.0,0.00179,0.0
+All Scotland,inventory management,10,0.2,0.4608,stable,0.0,0.00257,3.0
+All Scotland,laboratory techniques,10,-0.1111,0.7205,stable,0.00426,0.00398,2.0
+All Scotland,leadership,10,0.7333,0.0042,emerging,0.0,0.02766,1.0
+All Scotland,lean manufacturing,10,0.3556,0.178,stable,0.0,0.0077,1.0
+All Scotland,legal advice,10,0.6889,0.0073,emerging,0.0,0.01227,1.0
+All Scotland,machine learning,10,-0.2889,0.2831,stable,0.00851,0.00093,1.0
+All Scotland,maintain electrical equipment,10,0.8889,0.0004,emerging,0.0,0.01682,0.0
+All Scotland,maintain mechanical equipment,10,0.8667,0.0005,emerging,0.0,0.00944,0.0
+All Scotland,manage ICT network,10,0.6222,0.006,emerging,0.0,0.00223,0.0
+All Scotland,manage diary,10,0.0889,0.7876,stable,0.0,0.00785,2.0
+All Scotland,manage staff,10,0.7778,0.0024,emerging,0.0,0.03436,0.0
+All Scotland,manufacturing operations,10,0.6444,0.0123,emerging,0.0,0.0311,1.0
+All Scotland,marketing,10,0.4,0.1228,stable,0.0,0.00603,1.0
+All Scotland,mechanical engineering,10,0.1111,0.7205,stable,0.0,0.00336,3.0
+All Scotland,medication administration,10,0.2444,0.3672,stable,0.0,0.002,3.0
+All Scotland,mental health,10,0.6,0.0159,emerging,0.0,0.00292,1.0
+All Scotland,merchandising,10,0.3556,0.1745,stable,0.0,0.00312,0.0
+All Scotland,negotiation,10,0.3556,0.1697,stable,0.0,0.00171,3.0
+All Scotland,nursing,10,0.6667,0.0092,emerging,0.0,0.0279,0.0
+All Scotland,oil and gas,10,0.3333,0.2105,stable,0.0,0.00881,1.0
+All Scotland,operate cash register,10,0.6,0.0165,emerging,0.0,0.00398,0.0
+All Scotland,operate forklift,10,0.5556,0.0211,emerging,0.0,0.00524,0.0
+All Scotland,operations management,10,0.6889,0.0073,emerging,0.0,0.03469,1.0
+All Scotland,painting and decorating,10,0.7778,0.0011,emerging,0.0,0.01152,0.0
+All Scotland,patient care,10,0.6,0.02,emerging,0.0,0.01103,1.0
+All Scotland,payroll,10,0.5111,0.0345,emerging,0.0,0.00305,1.0
+All Scotland,personal care,10,-0.8222,0.0013,declining,0.1234,0.04057,2.0
+All Scotland,plumbing,10,0.8222,0.0008,emerging,0.0,0.00785,0.0
+All Scotland,presentation skills,10,-0.1111,0.7183,stable,0.0,0.00129,1.0
+All Scotland,problem solving,10,0.6,0.0191,emerging,0.0,0.00363,1.0
+All Scotland,project management,10,0.7778,0.0024,emerging,0.0,0.01418,1.0
+All Scotland,property management,10,0.0889,0.7876,stable,0.00426,0.00275,1.0
+All Scotland,provide ICT support,10,0.7333,0.0021,emerging,0.0,0.00604,0.0
+All Scotland,quality assurance,10,0.4667,0.0637,stable,0.0,0.00496,1.0
+All Scotland,read engineering drawings,10,0.3778,0.138,stable,0.0,0.00203,1.0
+All Scotland,recruitment,10,0.0889,0.7876,stable,0.0,0.00239,3.0
+All Scotland,renewable energy technologies,10,0.3778,0.1524,stable,0.0,0.01169,1.0
+All Scotland,research,10,-0.2444,0.3711,stable,0.0,0.00605,2.0
+All Scotland,retail sales,10,0.7778,0.0024,emerging,0.0,0.06506,0.0
+All Scotland,risk management,10,0.8222,0.0013,emerging,0.0,0.02549,1.0
+All Scotland,safeguarding,10,0.0222,1.0,stable,0.0,0.00175,3.0
+All Scotland,sales techniques,10,0.7333,0.0042,emerging,0.0,0.05191,1.0
+All Scotland,scientific method,10,0.7333,0.003,emerging,0.0,0.00362,0.0
+All Scotland,security guard duties,10,0.6667,0.0092,emerging,0.0,0.00671,0.0
+All Scotland,serve food and drinks,10,0.7556,0.003,emerging,0.0,0.01358,0.0
+All Scotland,site management,10,0.9111,0.0003,emerging,0.0,0.00863,0.0
+All Scotland,social work,10,0.6667,0.0032,emerging,0.0,0.00358,0.0
+All Scotland,software development,10,0.3556,0.178,stable,0.0,0.00382,1.0
+All Scotland,stakeholder management,10,0.4,0.1268,stable,0.0,0.00992,1.0
+All Scotland,statistics,10,0.3778,0.138,stable,0.0,0.00065,1.0
+All Scotland,strategic planning,10,0.5333,0.0389,emerging,0.0,0.0084,1.0
+All Scotland,supply chain management,10,0.8444,0.0008,emerging,0.0,0.00878,0.0
+All Scotland,support people with disabilities,10,0.6,0.0191,emerging,0.0,0.00481,0.0
+All Scotland,taxation,10,0.4444,0.0845,stable,0.0,0.00745,1.0
+All Scotland,teaching,10,-0.4222,0.1074,stable,0.0,0.01293,2.0
+All Scotland,teamwork,10,0.6,0.02,emerging,0.00426,0.01234,1.0
+All Scotland,time management,10,0.9111,0.0003,emerging,0.0,0.02081,0.0
+All Scotland,travel services,10,0.7778,0.0024,emerging,0.0,0.02567,1.0
+All Scotland,use Microsoft Office,10,0.5333,0.0193,emerging,0.0,0.00077,0.0
+All Scotland,use spreadsheets software,10,0.6222,0.0119,emerging,0.0,0.00174,1.0
+All Scotland,warehouse operations,10,0.9778,0.0001,emerging,0.0,0.02599,0.0
+All Scotland,web development,10,0.4,0.1134,stable,0.0,0.00111,1.0
+All Scotland,welding,10,0.5556,0.0287,emerging,0.0,0.00304,1.0
+All Scotland,work independently,10,0.6667,0.0092,emerging,0.0,0.01277,0.0
+All Scotland,written communication,10,0.5111,0.0137,emerging,0.0,0.00027,0.0
+Ayrshire,ACCA or CIMA qualification,3,,,insufficient data,,,1.0
+Ayrshire,C#,3,,,insufficient data,,,0.0
+Ayrshire,C++,3,,,insufficient data,,,1.0
+Ayrshire,CRM software,3,,,insufficient data,,,1.0
+Ayrshire,CSCS card,3,,,insufficient data,,,0.0
+Ayrshire,DevOps,3,,,insufficient data,,,1.0
+Ayrshire,GMP compliance,3,,,insufficient data,,,1.0
+Ayrshire,GTCS registration,3,,,insufficient data,,,0.0
+Ayrshire,Gaelic language,3,,,insufficient data,,,0.0
+Ayrshire,HGV driving,3,,,insufficient data,,,1.0
+Ayrshire,HVAC systems,3,,,insufficient data,,,3.0
+Ayrshire,ICT system administration,3,,,insufficient data,,,3.0
+Ayrshire,Java (computer programming),3,,,insufficient data,,,3.0
+Ayrshire,JavaScript,3,,,insufficient data,,,1.0
+Ayrshire,PLC programming,3,,,insufficient data,,,0.0
+Ayrshire,Python (computer programming),3,,,insufficient data,,,1.0
+Ayrshire,R (computer programming),3,,,insufficient data,,,
+Ayrshire,SQL,3,,,insufficient data,,,0.0
+Ayrshire,SSSC registration,3,,,insufficient data,,,0.0
+Ayrshire,Sage accounting software,3,,,insufficient data,,,0.0
+Ayrshire,account management,3,,,insufficient data,,,1.0
+Ayrshire,accounting,3,,,insufficient data,,,1.0
+Ayrshire,adaptability,3,,,insufficient data,,,3.0
+Ayrshire,additional support needs,3,,,insufficient data,,,1.0
+Ayrshire,administration,3,,,insufficient data,,,3.0
+Ayrshire,agile project management,3,,,insufficient data,,,1.0
+Ayrshire,attention to detail,3,,,insufficient data,,,0.0
+Ayrshire,audit,3,,,insufficient data,,,1.0
+Ayrshire,bookkeeping,3,,,insufficient data,,,1.0
+Ayrshire,bricklaying,3,,,insufficient data,,,0.0
+Ayrshire,budgeting,3,,,insufficient data,,,1.0
+Ayrshire,building surveying,3,,,insufficient data,,,1.0
+Ayrshire,business intelligence,3,,,insufficient data,,,3.0
+Ayrshire,call centre operations,3,,,insufficient data,,,2.0
+Ayrshire,carpentry,3,,,insufficient data,,,0.0
+Ayrshire,change management,3,,,insufficient data,,,1.0
+Ayrshire,charity fundraising,3,,,insufficient data,,,0.0
+Ayrshire,childcare,3,,,insufficient data,,,1.0
+Ayrshire,civil engineering,3,,,insufficient data,,,3.0
+Ayrshire,cleaning,3,,,insufficient data,,,2.0
+Ayrshire,clinical assessment,3,,,insufficient data,,,1.0
+Ayrshire,cloud technologies,3,,,insufficient data,,,1.0
+Ayrshire,communication,3,,,insufficient data,,,1.0
+Ayrshire,computer-aided design,3,,,insufficient data,,,1.0
+Ayrshire,construction,3,,,insufficient data,,,1.0
+Ayrshire,content creation,3,,,insufficient data,,,0.0
+Ayrshire,contract management,3,,,insufficient data,,,1.0
+Ayrshire,cook,3,,,insufficient data,,,1.0
+Ayrshire,critical thinking,3,,,insufficient data,,,1.0
+Ayrshire,curriculum design,3,,,insufficient data,,,0.0
+Ayrshire,customer service,3,,,insufficient data,,,2.0
+Ayrshire,cyber security,3,,,insufficient data,,,1.0
+Ayrshire,data analytics,3,,,insufficient data,,,1.0
+Ayrshire,data entry,3,,,insufficient data,,,2.0
+Ayrshire,database management systems,3,,,insufficient data,,,1.0
+Ayrshire,drive vehicles,3,,,insufficient data,,,2.0
+Ayrshire,electrical engineering,3,,,insufficient data,,,1.0
+Ayrshire,environmental management,3,,,insufficient data,,,1.0
+Ayrshire,financial analysis,3,,,insufficient data,,,0.0
+Ayrshire,financial reporting,3,,,insufficient data,,,1.0
+Ayrshire,first aid,3,,,insufficient data,,,0.0
+Ayrshire,food hygiene,3,,,insufficient data,,,3.0
+Ayrshire,graphic design,3,,,insufficient data,,,1.0
+Ayrshire,health and safety regulations,3,,,insufficient data,,,3.0
+Ayrshire,hotel management,3,,,insufficient data,,,1.0
+Ayrshire,housekeeping,3,,,insufficient data,,,2.0
+Ayrshire,human resources,3,,,insufficient data,,,1.0
+Ayrshire,infection control,3,,,insufficient data,,,0.0
+Ayrshire,interpersonal skills,3,,,insufficient data,,,0.0
+Ayrshire,inventory management,3,,,insufficient data,,,3.0
+Ayrshire,laboratory techniques,3,,,insufficient data,,,2.0
+Ayrshire,leadership,3,,,insufficient data,,,1.0
+Ayrshire,lean manufacturing,3,,,insufficient data,,,1.0
+Ayrshire,legal advice,3,,,insufficient data,,,1.0
+Ayrshire,machine learning,3,,,insufficient data,,,1.0
+Ayrshire,maintain electrical equipment,3,,,insufficient data,,,0.0
+Ayrshire,maintain mechanical equipment,3,,,insufficient data,,,0.0
+Ayrshire,manage ICT network,3,,,insufficient data,,,0.0
+Ayrshire,manage diary,3,,,insufficient data,,,2.0
+Ayrshire,manage staff,3,,,insufficient data,,,0.0
+Ayrshire,manufacturing operations,3,,,insufficient data,,,1.0
+Ayrshire,marketing,3,,,insufficient data,,,1.0
+Ayrshire,mechanical engineering,3,,,insufficient data,,,3.0
+Ayrshire,medication administration,3,,,insufficient data,,,3.0
+Ayrshire,mental health,3,,,insufficient data,,,1.0
+Ayrshire,merchandising,3,,,insufficient data,,,0.0
+Ayrshire,negotiation,3,,,insufficient data,,,3.0
+Ayrshire,nursing,3,,,insufficient data,,,0.0
+Ayrshire,oil and gas,3,,,insufficient data,,,1.0
+Ayrshire,operate cash register,3,,,insufficient data,,,0.0
+Ayrshire,operate forklift,3,,,insufficient data,,,0.0
+Ayrshire,operations management,3,,,insufficient data,,,1.0
+Ayrshire,painting and decorating,3,,,insufficient data,,,0.0
+Ayrshire,patient care,3,,,insufficient data,,,1.0
+Ayrshire,payroll,3,,,insufficient data,,,1.0
+Ayrshire,personal care,3,,,insufficient data,,,2.0
+Ayrshire,plumbing,3,,,insufficient data,,,0.0
+Ayrshire,presentation skills,3,,,insufficient data,,,1.0
+Ayrshire,problem solving,3,,,insufficient data,,,1.0
+Ayrshire,project management,3,,,insufficient data,,,1.0
+Ayrshire,property management,3,,,insufficient data,,,1.0
+Ayrshire,provide ICT support,3,,,insufficient data,,,0.0
+Ayrshire,quality assurance,3,,,insufficient data,,,1.0
+Ayrshire,read engineering drawings,3,,,insufficient data,,,1.0
+Ayrshire,recruitment,3,,,insufficient data,,,3.0
+Ayrshire,renewable energy technologies,3,,,insufficient data,,,1.0
+Ayrshire,research,3,,,insufficient data,,,2.0
+Ayrshire,retail sales,3,,,insufficient data,,,0.0
+Ayrshire,risk management,3,,,insufficient data,,,1.0
+Ayrshire,safeguarding,3,,,insufficient data,,,3.0
+Ayrshire,sales techniques,3,,,insufficient data,,,1.0
+Ayrshire,scientific method,3,,,insufficient data,,,0.0
+Ayrshire,security guard duties,3,,,insufficient data,,,0.0
+Ayrshire,serve food and drinks,3,,,insufficient data,,,0.0
+Ayrshire,site management,3,,,insufficient data,,,0.0
+Ayrshire,social work,3,,,insufficient data,,,0.0
+Ayrshire,software development,3,,,insufficient data,,,1.0
+Ayrshire,stakeholder management,3,,,insufficient data,,,1.0
+Ayrshire,statistics,3,,,insufficient data,,,1.0
+Ayrshire,strategic planning,3,,,insufficient data,,,1.0
+Ayrshire,supply chain management,3,,,insufficient data,,,0.0
+Ayrshire,support people with disabilities,3,,,insufficient data,,,0.0
+Ayrshire,taxation,3,,,insufficient data,,,1.0
+Ayrshire,teaching,3,,,insufficient data,,,2.0
+Ayrshire,teamwork,3,,,insufficient data,,,1.0
+Ayrshire,time management,3,,,insufficient data,,,0.0
+Ayrshire,travel services,3,,,insufficient data,,,1.0
+Ayrshire,use Microsoft Office,3,,,insufficient data,,,0.0
+Ayrshire,use spreadsheets software,3,,,insufficient data,,,1.0
+Ayrshire,warehouse operations,3,,,insufficient data,,,0.0
+Ayrshire,web development,3,,,insufficient data,,,1.0
+Ayrshire,welding,3,,,insufficient data,,,1.0
+Ayrshire,work independently,3,,,insufficient data,,,0.0
+Ayrshire,written communication,3,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,ACCA or CIMA qualification,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,C#,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,C++,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,CRM software,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,CSCS card,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,DevOps,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,GMP compliance,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,GTCS registration,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,Gaelic language,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,HGV driving,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,HVAC systems,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,ICT system administration,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,Java (computer programming),5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,JavaScript,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,PLC programming,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,Python (computer programming),5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,R (computer programming),5,,,insufficient data,,,
+Edinburgh and South East Scotland,SQL,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,SSSC registration,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,Sage accounting software,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,account management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,accounting,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,adaptability,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,additional support needs,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,administration,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,agile project management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,attention to detail,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,audit,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,bookkeeping,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,bricklaying,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,budgeting,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,building surveying,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,business intelligence,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,call centre operations,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,carpentry,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,change management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,charity fundraising,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,childcare,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,civil engineering,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,cleaning,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,clinical assessment,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,cloud technologies,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,communication,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,computer-aided design,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,construction,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,content creation,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,contract management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,cook,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,critical thinking,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,curriculum design,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,customer service,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,cyber security,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,data analytics,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,data entry,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,database management systems,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,drive vehicles,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,electrical engineering,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,environmental management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,financial analysis,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,financial reporting,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,first aid,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,food hygiene,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,graphic design,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,health and safety regulations,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,hotel management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,housekeeping,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,human resources,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,infection control,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,interpersonal skills,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,inventory management,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,laboratory techniques,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,leadership,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,lean manufacturing,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,legal advice,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,machine learning,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,maintain electrical equipment,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,maintain mechanical equipment,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,manage ICT network,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,manage diary,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,manage staff,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,manufacturing operations,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,marketing,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,mechanical engineering,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,medication administration,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,mental health,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,merchandising,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,negotiation,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,nursing,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,oil and gas,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,operate cash register,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,operate forklift,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,operations management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,painting and decorating,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,patient care,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,payroll,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,personal care,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,plumbing,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,presentation skills,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,problem solving,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,project management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,property management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,provide ICT support,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,quality assurance,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,read engineering drawings,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,recruitment,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,renewable energy technologies,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,research,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,retail sales,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,risk management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,safeguarding,5,,,insufficient data,,,3.0
+Edinburgh and South East Scotland,sales techniques,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,scientific method,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,security guard duties,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,serve food and drinks,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,site management,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,social work,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,software development,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,stakeholder management,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,statistics,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,strategic planning,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,supply chain management,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,support people with disabilities,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,taxation,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,teaching,5,,,insufficient data,,,2.0
+Edinburgh and South East Scotland,teamwork,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,time management,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,travel services,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,use Microsoft Office,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,use spreadsheets software,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,warehouse operations,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,web development,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,welding,5,,,insufficient data,,,1.0
+Edinburgh and South East Scotland,work independently,5,,,insufficient data,,,0.0
+Edinburgh and South East Scotland,written communication,5,,,insufficient data,,,0.0
+Forth Valley,ACCA or CIMA qualification,3,,,insufficient data,,,1.0
+Forth Valley,C#,3,,,insufficient data,,,0.0
+Forth Valley,C++,3,,,insufficient data,,,1.0
+Forth Valley,CRM software,3,,,insufficient data,,,1.0
+Forth Valley,CSCS card,3,,,insufficient data,,,0.0
+Forth Valley,DevOps,3,,,insufficient data,,,1.0
+Forth Valley,GMP compliance,3,,,insufficient data,,,1.0
+Forth Valley,GTCS registration,3,,,insufficient data,,,0.0
+Forth Valley,Gaelic language,3,,,insufficient data,,,0.0
+Forth Valley,HGV driving,3,,,insufficient data,,,1.0
+Forth Valley,HVAC systems,3,,,insufficient data,,,3.0
+Forth Valley,ICT system administration,3,,,insufficient data,,,3.0
+Forth Valley,Java (computer programming),3,,,insufficient data,,,3.0
+Forth Valley,JavaScript,3,,,insufficient data,,,1.0
+Forth Valley,PLC programming,3,,,insufficient data,,,0.0
+Forth Valley,Python (computer programming),3,,,insufficient data,,,1.0
+Forth Valley,R (computer programming),3,,,insufficient data,,,
+Forth Valley,SQL,3,,,insufficient data,,,0.0
+Forth Valley,SSSC registration,3,,,insufficient data,,,0.0
+Forth Valley,Sage accounting software,3,,,insufficient data,,,0.0
+Forth Valley,account management,3,,,insufficient data,,,1.0
+Forth Valley,accounting,3,,,insufficient data,,,1.0
+Forth Valley,adaptability,3,,,insufficient data,,,3.0
+Forth Valley,additional support needs,3,,,insufficient data,,,1.0
+Forth Valley,administration,3,,,insufficient data,,,3.0
+Forth Valley,agile project management,3,,,insufficient data,,,1.0
+Forth Valley,attention to detail,3,,,insufficient data,,,0.0
+Forth Valley,audit,3,,,insufficient data,,,1.0
+Forth Valley,bookkeeping,3,,,insufficient data,,,1.0
+Forth Valley,bricklaying,3,,,insufficient data,,,0.0
+Forth Valley,budgeting,3,,,insufficient data,,,1.0
+Forth Valley,building surveying,3,,,insufficient data,,,1.0
+Forth Valley,business intelligence,3,,,insufficient data,,,3.0
+Forth Valley,call centre operations,3,,,insufficient data,,,2.0
+Forth Valley,carpentry,3,,,insufficient data,,,0.0
+Forth Valley,change management,3,,,insufficient data,,,1.0
+Forth Valley,charity fundraising,3,,,insufficient data,,,0.0
+Forth Valley,childcare,3,,,insufficient data,,,1.0
+Forth Valley,civil engineering,3,,,insufficient data,,,3.0
+Forth Valley,cleaning,3,,,insufficient data,,,2.0
+Forth Valley,clinical assessment,3,,,insufficient data,,,1.0
+Forth Valley,cloud technologies,3,,,insufficient data,,,1.0
+Forth Valley,communication,3,,,insufficient data,,,1.0
+Forth Valley,computer-aided design,3,,,insufficient data,,,1.0
+Forth Valley,construction,3,,,insufficient data,,,1.0
+Forth Valley,content creation,3,,,insufficient data,,,0.0
+Forth Valley,contract management,3,,,insufficient data,,,1.0
+Forth Valley,cook,3,,,insufficient data,,,1.0
+Forth Valley,critical thinking,3,,,insufficient data,,,1.0
+Forth Valley,curriculum design,3,,,insufficient data,,,0.0
+Forth Valley,customer service,3,,,insufficient data,,,2.0
+Forth Valley,cyber security,3,,,insufficient data,,,1.0
+Forth Valley,data analytics,3,,,insufficient data,,,1.0
+Forth Valley,data entry,3,,,insufficient data,,,2.0
+Forth Valley,database management systems,3,,,insufficient data,,,1.0
+Forth Valley,drive vehicles,3,,,insufficient data,,,2.0
+Forth Valley,electrical engineering,3,,,insufficient data,,,1.0
+Forth Valley,environmental management,3,,,insufficient data,,,1.0
+Forth Valley,financial analysis,3,,,insufficient data,,,0.0
+Forth Valley,financial reporting,3,,,insufficient data,,,1.0
+Forth Valley,first aid,3,,,insufficient data,,,0.0
+Forth Valley,food hygiene,3,,,insufficient data,,,3.0
+Forth Valley,graphic design,3,,,insufficient data,,,1.0
+Forth Valley,health and safety regulations,3,,,insufficient data,,,3.0
+Forth Valley,hotel management,3,,,insufficient data,,,1.0
+Forth Valley,housekeeping,3,,,insufficient data,,,2.0
+Forth Valley,human resources,3,,,insufficient data,,,1.0
+Forth Valley,infection control,3,,,insufficient data,,,0.0
+Forth Valley,interpersonal skills,3,,,insufficient data,,,0.0
+Forth Valley,inventory management,3,,,insufficient data,,,3.0
+Forth Valley,laboratory techniques,3,,,insufficient data,,,2.0
+Forth Valley,leadership,3,,,insufficient data,,,1.0
+Forth Valley,lean manufacturing,3,,,insufficient data,,,1.0
+Forth Valley,legal advice,3,,,insufficient data,,,1.0
+Forth Valley,machine learning,3,,,insufficient data,,,1.0
+Forth Valley,maintain electrical equipment,3,,,insufficient data,,,0.0
+Forth Valley,maintain mechanical equipment,3,,,insufficient data,,,0.0
+Forth Valley,manage ICT network,3,,,insufficient data,,,0.0
+Forth Valley,manage diary,3,,,insufficient data,,,2.0
+Forth Valley,manage staff,3,,,insufficient data,,,0.0
+Forth Valley,manufacturing operations,3,,,insufficient data,,,1.0
+Forth Valley,marketing,3,,,insufficient data,,,1.0
+Forth Valley,mechanical engineering,3,,,insufficient data,,,3.0
+Forth Valley,medication administration,3,,,insufficient data,,,3.0
+Forth Valley,mental health,3,,,insufficient data,,,1.0
+Forth Valley,merchandising,3,,,insufficient data,,,0.0
+Forth Valley,negotiation,3,,,insufficient data,,,3.0
+Forth Valley,nursing,3,,,insufficient data,,,0.0
+Forth Valley,oil and gas,3,,,insufficient data,,,1.0
+Forth Valley,operate cash register,3,,,insufficient data,,,0.0
+Forth Valley,operate forklift,3,,,insufficient data,,,0.0
+Forth Valley,operations management,3,,,insufficient data,,,1.0
+Forth Valley,painting and decorating,3,,,insufficient data,,,0.0
+Forth Valley,patient care,3,,,insufficient data,,,1.0
+Forth Valley,payroll,3,,,insufficient data,,,1.0
+Forth Valley,personal care,3,,,insufficient data,,,2.0
+Forth Valley,plumbing,3,,,insufficient data,,,0.0
+Forth Valley,presentation skills,3,,,insufficient data,,,1.0
+Forth Valley,problem solving,3,,,insufficient data,,,1.0
+Forth Valley,project management,3,,,insufficient data,,,1.0
+Forth Valley,property management,3,,,insufficient data,,,1.0
+Forth Valley,provide ICT support,3,,,insufficient data,,,0.0
+Forth Valley,quality assurance,3,,,insufficient data,,,1.0
+Forth Valley,read engineering drawings,3,,,insufficient data,,,1.0
+Forth Valley,recruitment,3,,,insufficient data,,,3.0
+Forth Valley,renewable energy technologies,3,,,insufficient data,,,1.0
+Forth Valley,research,3,,,insufficient data,,,2.0
+Forth Valley,retail sales,3,,,insufficient data,,,0.0
+Forth Valley,risk management,3,,,insufficient data,,,1.0
+Forth Valley,safeguarding,3,,,insufficient data,,,3.0
+Forth Valley,sales techniques,3,,,insufficient data,,,1.0
+Forth Valley,scientific method,3,,,insufficient data,,,0.0
+Forth Valley,security guard duties,3,,,insufficient data,,,0.0
+Forth Valley,serve food and drinks,3,,,insufficient data,,,0.0
+Forth Valley,site management,3,,,insufficient data,,,0.0
+Forth Valley,social work,3,,,insufficient data,,,0.0
+Forth Valley,software development,3,,,insufficient data,,,1.0
+Forth Valley,stakeholder management,3,,,insufficient data,,,1.0
+Forth Valley,statistics,3,,,insufficient data,,,1.0
+Forth Valley,strategic planning,3,,,insufficient data,,,1.0
+Forth Valley,supply chain management,3,,,insufficient data,,,0.0
+Forth Valley,support people with disabilities,3,,,insufficient data,,,0.0
+Forth Valley,taxation,3,,,insufficient data,,,1.0
+Forth Valley,teaching,3,,,insufficient data,,,2.0
+Forth Valley,teamwork,3,,,insufficient data,,,1.0
+Forth Valley,time management,3,,,insufficient data,,,0.0
+Forth Valley,travel services,3,,,insufficient data,,,1.0
+Forth Valley,use Microsoft Office,3,,,insufficient data,,,0.0
+Forth Valley,use spreadsheets software,3,,,insufficient data,,,1.0
+Forth Valley,warehouse operations,3,,,insufficient data,,,0.0
+Forth Valley,web development,3,,,insufficient data,,,1.0
+Forth Valley,welding,3,,,insufficient data,,,1.0
+Forth Valley,work independently,3,,,insufficient data,,,0.0
+Forth Valley,written communication,3,,,insufficient data,,,0.0
+Glasgow City Region,ACCA or CIMA qualification,6,-0.6,0.1329,stable,0.02752,0.00087,1.0
+Glasgow City Region,C#,6,0.6,0.0712,stable,0.0,0.00045,0.0
+Glasgow City Region,C++,6,0.5333,0.1052,stable,0.0,0.00015,1.0
+Glasgow City Region,CRM software,6,-0.8667,0.0242,declining,0.00917,0.00163,1.0
+Glasgow City Region,CSCS card,6,0.8,0.0268,emerging,0.0,0.00375,0.0
+Glasgow City Region,DevOps,6,-0.0667,1.0,stable,0.0,0.00211,1.0
+Glasgow City Region,GMP compliance,6,0.6,0.0712,stable,0.0,0.0007,1.0
+Glasgow City Region,GTCS registration,6,,,insufficient data,,,0.0
+Glasgow City Region,Gaelic language,6,0.6,0.0712,stable,0.0,0.0003,0.0
+Glasgow City Region,HGV driving,6,-0.3333,0.4524,stable,0.04587,0.04275,1.0
+Glasgow City Region,HVAC systems,6,-0.8667,0.0242,declining,0.00917,0.00378,3.0
+Glasgow City Region,ICT system administration,6,0.6,0.0712,stable,0.0,0.00076,3.0
+Glasgow City Region,Java (computer programming),6,0.0667,1.0,stable,0.00917,0.00599,3.0
+Glasgow City Region,JavaScript,6,-0.6,0.1329,stable,0.00917,0.00243,1.0
+Glasgow City Region,PLC programming,6,0.5333,0.1806,stable,0.0,0.00216,0.0
+Glasgow City Region,Python (computer programming),6,-0.6,0.1329,stable,0.00917,0.00555,1.0
+Glasgow City Region,R (computer programming),6,,,insufficient data,,,
+Glasgow City Region,SQL,6,0.8,0.0268,emerging,0.0,0.0022,0.0
+Glasgow City Region,SSSC registration,6,0.6,0.0712,stable,0.0,0.00035,0.0
+Glasgow City Region,Sage accounting software,6,0.8,0.0268,emerging,0.0,0.00046,0.0
+Glasgow City Region,account management,6,-0.8667,0.0242,declining,0.00917,0.0063,1.0
+Glasgow City Region,accounting,6,-0.7333,0.0603,stable,0.06422,0.01814,1.0
+Glasgow City Region,adaptability,6,-0.0667,1.0,stable,0.0,0.00182,3.0
+Glasgow City Region,additional support needs,6,0.8,0.0268,emerging,0.0,0.002,1.0
+Glasgow City Region,administration,6,0.8667,0.0242,emerging,0.01835,0.02466,3.0
+Glasgow City Region,agile project management,6,-0.6,0.1329,stable,0.01835,0.00691,1.0
+Glasgow City Region,attention to detail,6,-0.7333,0.0603,stable,0.00917,0.0076,0.0
+Glasgow City Region,audit,6,-0.6,0.1329,stable,0.01835,0.00629,1.0
+Glasgow City Region,bookkeeping,6,0.9333,0.0129,emerging,0.0,0.00434,1.0
+Glasgow City Region,bricklaying,6,0.8,0.0268,emerging,0.0,0.00341,0.0
+Glasgow City Region,budgeting,6,0.8667,0.0242,emerging,0.0,0.00876,1.0
+Glasgow City Region,building surveying,6,-1.0,0.0085,declining,0.06422,0.01794,1.0
+Glasgow City Region,business intelligence,6,-0.1333,0.8483,stable,0.0,0.0014,3.0
+Glasgow City Region,call centre operations,6,0.8,0.0268,emerging,0.0,0.00383,2.0
+Glasgow City Region,carpentry,6,0.8,0.0354,emerging,0.0,0.00976,0.0
+Glasgow City Region,change management,6,0.4667,0.2597,stable,0.0,0.01674,1.0
+Glasgow City Region,charity fundraising,6,0.2,0.7071,stable,0.00917,0.00868,0.0
+Glasgow City Region,childcare,6,0.2,0.7071,stable,0.01835,0.0206,1.0
+Glasgow City Region,civil engineering,6,-0.2,0.7071,stable,0.02752,0.0214,3.0
+Glasgow City Region,cleaning,6,0.8667,0.0242,emerging,0.01835,0.04105,2.0
+Glasgow City Region,clinical assessment,6,-0.7333,0.0603,stable,0.01835,0.01283,1.0
+Glasgow City Region,cloud technologies,6,-0.6,0.1329,stable,0.02752,0.01199,1.0
+Glasgow City Region,communication,6,-0.7333,0.0603,stable,0.05505,0.01771,1.0
+Glasgow City Region,computer-aided design,6,-0.8667,0.0242,declining,0.02752,0.00249,1.0
+Glasgow City Region,construction,6,0.7333,0.0603,stable,0.01835,0.03786,1.0
+Glasgow City Region,content creation,6,0.7333,0.0398,emerging,0.0,0.00021,0.0
+Glasgow City Region,contract management,6,-0.6,0.1329,stable,0.01835,0.01685,1.0
+Glasgow City Region,cook,6,0.8667,0.0242,emerging,0.0,0.03312,1.0
+Glasgow City Region,critical thinking,6,0.3333,0.4524,stable,0.0,0.00235,1.0
+Glasgow City Region,curriculum design,6,0.5333,0.1052,stable,0.0,0.00041,0.0
+Glasgow City Region,customer service,6,1.0,0.0085,emerging,0.07339,0.12524,2.0
+Glasgow City Region,cyber security,6,-0.8667,0.0242,declining,0.00917,0.00373,1.0
+Glasgow City Region,data analytics,6,-1.0,0.0085,declining,0.01835,0.00461,1.0
+Glasgow City Region,data entry,6,0.5333,0.1052,stable,0.0,0.00041,2.0
+Glasgow City Region,database management systems,6,-0.6667,0.0852,stable,0.00917,0.00137,1.0
+Glasgow City Region,drive vehicles,6,0.8667,0.0242,emerging,0.04587,0.0906,2.0
+Glasgow City Region,electrical engineering,6,-0.3333,0.4524,stable,0.00917,0.0075,1.0
+Glasgow City Region,environmental management,6,-1.0,0.0085,declining,0.06422,0.024,1.0
+Glasgow City Region,financial analysis,6,0.8,0.0268,emerging,0.0,0.00117,0.0
+Glasgow City Region,financial reporting,6,-0.6,0.1329,stable,0.00917,0.00284,1.0
+Glasgow City Region,first aid,6,0.5333,0.1052,stable,0.0,5e-05,0.0
+Glasgow City Region,food hygiene,6,0.7333,0.0603,stable,0.0,0.00449,3.0
+Glasgow City Region,graphic design,6,-0.6,0.1329,stable,0.00917,0.00062,1.0
+Glasgow City Region,health and safety regulations,6,0.8,0.0268,emerging,0.0,0.01083,3.0
+Glasgow City Region,hotel management,6,1.0,0.0085,emerging,0.0,0.01956,1.0
+Glasgow City Region,housekeeping,6,0.8,0.0354,emerging,0.0,0.01087,2.0
+Glasgow City Region,human resources,6,0.4667,0.2597,stable,0.01835,0.04073,1.0
+Glasgow City Region,infection control,6,0.5333,0.1052,stable,0.0,0.0001,0.0
+Glasgow City Region,interpersonal skills,6,0.8,0.0268,emerging,0.0,0.0016,0.0
+Glasgow City Region,inventory management,6,0.9333,0.0129,emerging,0.0,0.00266,3.0
+Glasgow City Region,laboratory techniques,6,0.8,0.0268,emerging,0.0,0.00328,2.0
+Glasgow City Region,leadership,6,-0.6,0.1329,stable,0.02752,0.02564,1.0
+Glasgow City Region,lean manufacturing,6,-0.6,0.1329,stable,0.02752,0.00646,1.0
+Glasgow City Region,legal advice,6,-0.0667,1.0,stable,0.01835,0.0136,1.0
+Glasgow City Region,machine learning,6,-1.0,0.0085,declining,0.01835,0.00223,1.0
+Glasgow City Region,maintain electrical equipment,6,0.9333,0.0129,emerging,0.0,0.01492,0.0
+Glasgow City Region,maintain mechanical equipment,6,0.7333,0.0603,stable,0.0,0.01015,0.0
+Glasgow City Region,manage ICT network,6,0.9333,0.0129,emerging,0.0,0.00361,0.0
+Glasgow City Region,manage diary,6,0.8,0.0354,emerging,0.0,0.00581,2.0
+Glasgow City Region,manage staff,6,1.0,0.0085,emerging,0.01835,0.03376,0.0
+Glasgow City Region,manufacturing operations,6,0.6,0.1329,stable,0.02752,0.03515,1.0
+Glasgow City Region,marketing,6,-0.3333,0.4524,stable,0.00917,0.00947,1.0
+Glasgow City Region,mechanical engineering,6,0.8,0.0354,emerging,0.0,0.00412,3.0
+Glasgow City Region,medication administration,6,0.6667,0.0852,stable,0.0,0.00187,3.0
+Glasgow City Region,mental health,6,0.8,0.0354,emerging,0.0,0.00236,1.0
+Glasgow City Region,merchandising,6,0.0667,1.0,stable,0.0,0.00202,0.0
+Glasgow City Region,negotiation,6,-0.0667,1.0,stable,0.0,0.00171,3.0
+Glasgow City Region,nursing,6,0.6,0.1329,stable,0.00917,0.03058,0.0
+Glasgow City Region,oil and gas,6,0.9333,0.0129,emerging,0.0,0.0028,1.0
+Glasgow City Region,operate cash register,6,0.8,0.0268,emerging,0.0,0.00451,0.0
+Glasgow City Region,operate forklift,6,-0.2,0.7071,stable,0.0,0.00424,0.0
+Glasgow City Region,operations management,6,-0.0667,1.0,stable,0.02752,0.03603,1.0
+Glasgow City Region,painting and decorating,6,0.8,0.0268,emerging,0.0,0.0097,0.0
+Glasgow City Region,patient care,6,-0.0667,1.0,stable,0.0,0.00867,1.0
+Glasgow City Region,payroll,6,0.4667,0.2597,stable,0.0,0.00374,1.0
+Glasgow City Region,personal care,6,-0.7333,0.0603,stable,0.07339,0.02709,2.0
+Glasgow City Region,plumbing,6,0.4667,0.2597,stable,0.0,0.00707,0.0
+Glasgow City Region,presentation skills,6,0.8,0.0268,emerging,0.0,0.00284,1.0
+Glasgow City Region,problem solving,6,0.7333,0.0603,stable,0.0,0.00362,1.0
+Glasgow City Region,project management,6,-0.3333,0.4524,stable,0.01835,0.01762,1.0
+Glasgow City Region,property management,6,-0.7333,0.0603,stable,0.01835,0.00315,1.0
+Glasgow City Region,provide ICT support,6,0.8667,0.0242,emerging,0.0,0.00639,0.0
+Glasgow City Region,quality assurance,6,0.8667,0.0242,emerging,0.0,0.005,1.0
+Glasgow City Region,read engineering drawings,6,-0.6,0.1329,stable,0.00917,0.00214,1.0
+Glasgow City Region,recruitment,6,0.5333,0.1806,stable,0.0,0.00271,3.0
+Glasgow City Region,renewable energy technologies,6,-0.0667,1.0,stable,0.0,0.01273,1.0
+Glasgow City Region,research,6,0.7333,0.0603,stable,0.0,0.00562,2.0
+Glasgow City Region,retail sales,6,0.8667,0.0242,emerging,0.01835,0.05869,0.0
+Glasgow City Region,risk management,6,0.7333,0.0603,stable,0.0,0.02812,1.0
+Glasgow City Region,safeguarding,6,0.0667,1.0,stable,0.0,0.00188,3.0
+Glasgow City Region,sales techniques,6,-0.0667,1.0,stable,0.06422,0.05941,1.0
+Glasgow City Region,scientific method,6,0.2,0.7071,stable,0.00917,0.00754,0.0
+Glasgow City Region,security guard duties,6,0.8,0.0268,emerging,0.0,0.00492,0.0
+Glasgow City Region,serve food and drinks,6,-0.1333,0.8483,stable,0.00917,0.01244,0.0
+Glasgow City Region,site management,6,-0.0667,1.0,stable,0.00917,0.00702,0.0
+Glasgow City Region,social work,6,0.8,0.0268,emerging,0.0,0.00281,0.0
+Glasgow City Region,software development,6,-0.2,0.7071,stable,0.00917,0.00742,1.0
+Glasgow City Region,stakeholder management,6,-0.6,0.1329,stable,0.0367,0.01262,1.0
+Glasgow City Region,statistics,6,-0.6,0.1329,stable,0.00917,0.00081,1.0
+Glasgow City Region,strategic planning,6,-0.8667,0.0242,declining,0.0367,0.00965,1.0
+Glasgow City Region,supply chain management,6,0.8667,0.0242,emerging,0.0,0.00968,0.0
+Glasgow City Region,support people with disabilities,6,-0.6,0.1329,stable,0.00917,0.00216,0.0
+Glasgow City Region,taxation,6,-0.8667,0.0242,declining,0.01835,0.00803,1.0
+Glasgow City Region,teaching,6,0.9333,0.0129,emerging,0.0,0.00743,2.0
+Glasgow City Region,teamwork,6,0.3333,0.4524,stable,0.0,0.01218,1.0
+Glasgow City Region,time management,6,1.0,0.0085,emerging,0.0,0.02322,0.0
+Glasgow City Region,travel services,6,1.0,0.0085,emerging,0.0,0.02599,1.0
+Glasgow City Region,use Microsoft Office,6,0.4667,0.2423,stable,0.0,0.00109,0.0
+Glasgow City Region,use spreadsheets software,6,0.8,0.0268,emerging,0.0,0.00203,1.0
+Glasgow City Region,warehouse operations,6,0.8667,0.0242,emerging,0.00917,0.0309,0.0
+Glasgow City Region,web development,6,-0.8667,0.0242,declining,0.00917,0.00138,1.0
+Glasgow City Region,welding,6,-0.0667,1.0,stable,0.0,0.00351,1.0
+Glasgow City Region,work independently,6,1.0,0.0085,emerging,0.0,0.01381,0.0
+Glasgow City Region,written communication,6,0.7333,0.0398,emerging,0.0,0.00037,0.0
+Highlands and Islands,ACCA or CIMA qualification,3,,,insufficient data,,,1.0
+Highlands and Islands,C#,3,,,insufficient data,,,0.0
+Highlands and Islands,C++,3,,,insufficient data,,,1.0
+Highlands and Islands,CRM software,3,,,insufficient data,,,1.0
+Highlands and Islands,CSCS card,3,,,insufficient data,,,0.0
+Highlands and Islands,DevOps,3,,,insufficient data,,,1.0
+Highlands and Islands,GMP compliance,3,,,insufficient data,,,1.0
+Highlands and Islands,GTCS registration,3,,,insufficient data,,,0.0
+Highlands and Islands,Gaelic language,3,,,insufficient data,,,0.0
+Highlands and Islands,HGV driving,3,,,insufficient data,,,1.0
+Highlands and Islands,HVAC systems,3,,,insufficient data,,,3.0
+Highlands and Islands,ICT system administration,3,,,insufficient data,,,3.0
+Highlands and Islands,Java (computer programming),3,,,insufficient data,,,3.0
+Highlands and Islands,JavaScript,3,,,insufficient data,,,1.0
+Highlands and Islands,PLC programming,3,,,insufficient data,,,0.0
+Highlands and Islands,Python (computer programming),3,,,insufficient data,,,1.0
+Highlands and Islands,R (computer programming),3,,,insufficient data,,,
+Highlands and Islands,SQL,3,,,insufficient data,,,0.0
+Highlands and Islands,SSSC registration,3,,,insufficient data,,,0.0
+Highlands and Islands,Sage accounting software,3,,,insufficient data,,,0.0
+Highlands and Islands,account management,3,,,insufficient data,,,1.0
+Highlands and Islands,accounting,3,,,insufficient data,,,1.0
+Highlands and Islands,adaptability,3,,,insufficient data,,,3.0
+Highlands and Islands,additional support needs,3,,,insufficient data,,,1.0
+Highlands and Islands,administration,3,,,insufficient data,,,3.0
+Highlands and Islands,agile project management,3,,,insufficient data,,,1.0
+Highlands and Islands,attention to detail,3,,,insufficient data,,,0.0
+Highlands and Islands,audit,3,,,insufficient data,,,1.0
+Highlands and Islands,bookkeeping,3,,,insufficient data,,,1.0
+Highlands and Islands,bricklaying,3,,,insufficient data,,,0.0
+Highlands and Islands,budgeting,3,,,insufficient data,,,1.0
+Highlands and Islands,building surveying,3,,,insufficient data,,,1.0
+Highlands and Islands,business intelligence,3,,,insufficient data,,,3.0
+Highlands and Islands,call centre operations,3,,,insufficient data,,,2.0
+Highlands and Islands,carpentry,3,,,insufficient data,,,0.0
+Highlands and Islands,change management,3,,,insufficient data,,,1.0
+Highlands and Islands,charity fundraising,3,,,insufficient data,,,0.0
+Highlands and Islands,childcare,3,,,insufficient data,,,1.0
+Highlands and Islands,civil engineering,3,,,insufficient data,,,3.0
+Highlands and Islands,cleaning,3,,,insufficient data,,,2.0
+Highlands and Islands,clinical assessment,3,,,insufficient data,,,1.0
+Highlands and Islands,cloud technologies,3,,,insufficient data,,,1.0
+Highlands and Islands,communication,3,,,insufficient data,,,1.0
+Highlands and Islands,computer-aided design,3,,,insufficient data,,,1.0
+Highlands and Islands,construction,3,,,insufficient data,,,1.0
+Highlands and Islands,content creation,3,,,insufficient data,,,0.0
+Highlands and Islands,contract management,3,,,insufficient data,,,1.0
+Highlands and Islands,cook,3,,,insufficient data,,,1.0
+Highlands and Islands,critical thinking,3,,,insufficient data,,,1.0
+Highlands and Islands,curriculum design,3,,,insufficient data,,,0.0
+Highlands and Islands,customer service,3,,,insufficient data,,,2.0
+Highlands and Islands,cyber security,3,,,insufficient data,,,1.0
+Highlands and Islands,data analytics,3,,,insufficient data,,,1.0
+Highlands and Islands,data entry,3,,,insufficient data,,,2.0
+Highlands and Islands,database management systems,3,,,insufficient data,,,1.0
+Highlands and Islands,drive vehicles,3,,,insufficient data,,,2.0
+Highlands and Islands,electrical engineering,3,,,insufficient data,,,1.0
+Highlands and Islands,environmental management,3,,,insufficient data,,,1.0
+Highlands and Islands,financial analysis,3,,,insufficient data,,,0.0
+Highlands and Islands,financial reporting,3,,,insufficient data,,,1.0
+Highlands and Islands,first aid,3,,,insufficient data,,,0.0
+Highlands and Islands,food hygiene,3,,,insufficient data,,,3.0
+Highlands and Islands,graphic design,3,,,insufficient data,,,1.0
+Highlands and Islands,health and safety regulations,3,,,insufficient data,,,3.0
+Highlands and Islands,hotel management,3,,,insufficient data,,,1.0
+Highlands and Islands,housekeeping,3,,,insufficient data,,,2.0
+Highlands and Islands,human resources,3,,,insufficient data,,,1.0
+Highlands and Islands,infection control,3,,,insufficient data,,,0.0
+Highlands and Islands,interpersonal skills,3,,,insufficient data,,,0.0
+Highlands and Islands,inventory management,3,,,insufficient data,,,3.0
+Highlands and Islands,laboratory techniques,3,,,insufficient data,,,2.0
+Highlands and Islands,leadership,3,,,insufficient data,,,1.0
+Highlands and Islands,lean manufacturing,3,,,insufficient data,,,1.0
+Highlands and Islands,legal advice,3,,,insufficient data,,,1.0
+Highlands and Islands,machine learning,3,,,insufficient data,,,1.0
+Highlands and Islands,maintain electrical equipment,3,,,insufficient data,,,0.0
+Highlands and Islands,maintain mechanical equipment,3,,,insufficient data,,,0.0
+Highlands and Islands,manage ICT network,3,,,insufficient data,,,0.0
+Highlands and Islands,manage diary,3,,,insufficient data,,,2.0
+Highlands and Islands,manage staff,3,,,insufficient data,,,0.0
+Highlands and Islands,manufacturing operations,3,,,insufficient data,,,1.0
+Highlands and Islands,marketing,3,,,insufficient data,,,1.0
+Highlands and Islands,mechanical engineering,3,,,insufficient data,,,3.0
+Highlands and Islands,medication administration,3,,,insufficient data,,,3.0
+Highlands and Islands,mental health,3,,,insufficient data,,,1.0
+Highlands and Islands,merchandising,3,,,insufficient data,,,0.0
+Highlands and Islands,negotiation,3,,,insufficient data,,,3.0
+Highlands and Islands,nursing,3,,,insufficient data,,,0.0
+Highlands and Islands,oil and gas,3,,,insufficient data,,,1.0
+Highlands and Islands,operate cash register,3,,,insufficient data,,,0.0
+Highlands and Islands,operate forklift,3,,,insufficient data,,,0.0
+Highlands and Islands,operations management,3,,,insufficient data,,,1.0
+Highlands and Islands,painting and decorating,3,,,insufficient data,,,0.0
+Highlands and Islands,patient care,3,,,insufficient data,,,1.0
+Highlands and Islands,payroll,3,,,insufficient data,,,1.0
+Highlands and Islands,personal care,3,,,insufficient data,,,2.0
+Highlands and Islands,plumbing,3,,,insufficient data,,,0.0
+Highlands and Islands,presentation skills,3,,,insufficient data,,,1.0
+Highlands and Islands,problem solving,3,,,insufficient data,,,1.0
+Highlands and Islands,project management,3,,,insufficient data,,,1.0
+Highlands and Islands,property management,3,,,insufficient data,,,1.0
+Highlands and Islands,provide ICT support,3,,,insufficient data,,,0.0
+Highlands and Islands,quality assurance,3,,,insufficient data,,,1.0
+Highlands and Islands,read engineering drawings,3,,,insufficient data,,,1.0
+Highlands and Islands,recruitment,3,,,insufficient data,,,3.0
+Highlands and Islands,renewable energy technologies,3,,,insufficient data,,,1.0
+Highlands and Islands,research,3,,,insufficient data,,,2.0
+Highlands and Islands,retail sales,3,,,insufficient data,,,0.0
+Highlands and Islands,risk management,3,,,insufficient data,,,1.0
+Highlands and Islands,safeguarding,3,,,insufficient data,,,3.0
+Highlands and Islands,sales techniques,3,,,insufficient data,,,1.0
+Highlands and Islands,scientific method,3,,,insufficient data,,,0.0
+Highlands and Islands,security guard duties,3,,,insufficient data,,,0.0
+Highlands and Islands,serve food and drinks,3,,,insufficient data,,,0.0
+Highlands and Islands,site management,3,,,insufficient data,,,0.0
+Highlands and Islands,social work,3,,,insufficient data,,,0.0
+Highlands and Islands,software development,3,,,insufficient data,,,1.0
+Highlands and Islands,stakeholder management,3,,,insufficient data,,,1.0
+Highlands and Islands,statistics,3,,,insufficient data,,,1.0
+Highlands and Islands,strategic planning,3,,,insufficient data,,,1.0
+Highlands and Islands,supply chain management,3,,,insufficient data,,,0.0
+Highlands and Islands,support people with disabilities,3,,,insufficient data,,,0.0
+Highlands and Islands,taxation,3,,,insufficient data,,,1.0
+Highlands and Islands,teaching,3,,,insufficient data,,,2.0
+Highlands and Islands,teamwork,3,,,insufficient data,,,1.0
+Highlands and Islands,time management,3,,,insufficient data,,,0.0
+Highlands and Islands,travel services,3,,,insufficient data,,,1.0
+Highlands and Islands,use Microsoft Office,3,,,insufficient data,,,0.0
+Highlands and Islands,use spreadsheets software,3,,,insufficient data,,,1.0
+Highlands and Islands,warehouse operations,3,,,insufficient data,,,0.0
+Highlands and Islands,web development,3,,,insufficient data,,,1.0
+Highlands and Islands,welding,3,,,insufficient data,,,1.0
+Highlands and Islands,work independently,3,,,insufficient data,,,0.0
+Highlands and Islands,written communication,3,,,insufficient data,,,0.0
+South of Scotland,ACCA or CIMA qualification,3,,,insufficient data,,,1.0
+South of Scotland,C#,3,,,insufficient data,,,0.0
+South of Scotland,C++,3,,,insufficient data,,,1.0
+South of Scotland,CRM software,3,,,insufficient data,,,1.0
+South of Scotland,CSCS card,3,,,insufficient data,,,0.0
+South of Scotland,DevOps,3,,,insufficient data,,,1.0
+South of Scotland,GMP compliance,3,,,insufficient data,,,1.0
+South of Scotland,GTCS registration,3,,,insufficient data,,,0.0
+South of Scotland,Gaelic language,3,,,insufficient data,,,0.0
+South of Scotland,HGV driving,3,,,insufficient data,,,1.0
+South of Scotland,HVAC systems,3,,,insufficient data,,,3.0
+South of Scotland,ICT system administration,3,,,insufficient data,,,3.0
+South of Scotland,Java (computer programming),3,,,insufficient data,,,3.0
+South of Scotland,JavaScript,3,,,insufficient data,,,1.0
+South of Scotland,PLC programming,3,,,insufficient data,,,0.0
+South of Scotland,Python (computer programming),3,,,insufficient data,,,1.0
+South of Scotland,R (computer programming),3,,,insufficient data,,,
+South of Scotland,SQL,3,,,insufficient data,,,0.0
+South of Scotland,SSSC registration,3,,,insufficient data,,,0.0
+South of Scotland,Sage accounting software,3,,,insufficient data,,,0.0
+South of Scotland,account management,3,,,insufficient data,,,1.0
+South of Scotland,accounting,3,,,insufficient data,,,1.0
+South of Scotland,adaptability,3,,,insufficient data,,,3.0
+South of Scotland,additional support needs,3,,,insufficient data,,,1.0
+South of Scotland,administration,3,,,insufficient data,,,3.0
+South of Scotland,agile project management,3,,,insufficient data,,,1.0
+South of Scotland,attention to detail,3,,,insufficient data,,,0.0
+South of Scotland,audit,3,,,insufficient data,,,1.0
+South of Scotland,bookkeeping,3,,,insufficient data,,,1.0
+South of Scotland,bricklaying,3,,,insufficient data,,,0.0
+South of Scotland,budgeting,3,,,insufficient data,,,1.0
+South of Scotland,building surveying,3,,,insufficient data,,,1.0
+South of Scotland,business intelligence,3,,,insufficient data,,,3.0
+South of Scotland,call centre operations,3,,,insufficient data,,,2.0
+South of Scotland,carpentry,3,,,insufficient data,,,0.0
+South of Scotland,change management,3,,,insufficient data,,,1.0
+South of Scotland,charity fundraising,3,,,insufficient data,,,0.0
+South of Scotland,childcare,3,,,insufficient data,,,1.0
+South of Scotland,civil engineering,3,,,insufficient data,,,3.0
+South of Scotland,cleaning,3,,,insufficient data,,,2.0
+South of Scotland,clinical assessment,3,,,insufficient data,,,1.0
+South of Scotland,cloud technologies,3,,,insufficient data,,,1.0
+South of Scotland,communication,3,,,insufficient data,,,1.0
+South of Scotland,computer-aided design,3,,,insufficient data,,,1.0
+South of Scotland,construction,3,,,insufficient data,,,1.0
+South of Scotland,content creation,3,,,insufficient data,,,0.0
+South of Scotland,contract management,3,,,insufficient data,,,1.0
+South of Scotland,cook,3,,,insufficient data,,,1.0
+South of Scotland,critical thinking,3,,,insufficient data,,,1.0
+South of Scotland,curriculum design,3,,,insufficient data,,,0.0
+South of Scotland,customer service,3,,,insufficient data,,,2.0
+South of Scotland,cyber security,3,,,insufficient data,,,1.0
+South of Scotland,data analytics,3,,,insufficient data,,,1.0
+South of Scotland,data entry,3,,,insufficient data,,,2.0
+South of Scotland,database management systems,3,,,insufficient data,,,1.0
+South of Scotland,drive vehicles,3,,,insufficient data,,,2.0
+South of Scotland,electrical engineering,3,,,insufficient data,,,1.0
+South of Scotland,environmental management,3,,,insufficient data,,,1.0
+South of Scotland,financial analysis,3,,,insufficient data,,,0.0
+South of Scotland,financial reporting,3,,,insufficient data,,,1.0
+South of Scotland,first aid,3,,,insufficient data,,,0.0
+South of Scotland,food hygiene,3,,,insufficient data,,,3.0
+South of Scotland,graphic design,3,,,insufficient data,,,1.0
+South of Scotland,health and safety regulations,3,,,insufficient data,,,3.0
+South of Scotland,hotel management,3,,,insufficient data,,,1.0
+South of Scotland,housekeeping,3,,,insufficient data,,,2.0
+South of Scotland,human resources,3,,,insufficient data,,,1.0
+South of Scotland,infection control,3,,,insufficient data,,,0.0
+South of Scotland,interpersonal skills,3,,,insufficient data,,,0.0
+South of Scotland,inventory management,3,,,insufficient data,,,3.0
+South of Scotland,laboratory techniques,3,,,insufficient data,,,2.0
+South of Scotland,leadership,3,,,insufficient data,,,1.0
+South of Scotland,lean manufacturing,3,,,insufficient data,,,1.0
+South of Scotland,legal advice,3,,,insufficient data,,,1.0
+South of Scotland,machine learning,3,,,insufficient data,,,1.0
+South of Scotland,maintain electrical equipment,3,,,insufficient data,,,0.0
+South of Scotland,maintain mechanical equipment,3,,,insufficient data,,,0.0
+South of Scotland,manage ICT network,3,,,insufficient data,,,0.0
+South of Scotland,manage diary,3,,,insufficient data,,,2.0
+South of Scotland,manage staff,3,,,insufficient data,,,0.0
+South of Scotland,manufacturing operations,3,,,insufficient data,,,1.0
+South of Scotland,marketing,3,,,insufficient data,,,1.0
+South of Scotland,mechanical engineering,3,,,insufficient data,,,3.0
+South of Scotland,medication administration,3,,,insufficient data,,,3.0
+South of Scotland,mental health,3,,,insufficient data,,,1.0
+South of Scotland,merchandising,3,,,insufficient data,,,0.0
+South of Scotland,negotiation,3,,,insufficient data,,,3.0
+South of Scotland,nursing,3,,,insufficient data,,,0.0
+South of Scotland,oil and gas,3,,,insufficient data,,,1.0
+South of Scotland,operate cash register,3,,,insufficient data,,,0.0
+South of Scotland,operate forklift,3,,,insufficient data,,,0.0
+South of Scotland,operations management,3,,,insufficient data,,,1.0
+South of Scotland,painting and decorating,3,,,insufficient data,,,0.0
+South of Scotland,patient care,3,,,insufficient data,,,1.0
+South of Scotland,payroll,3,,,insufficient data,,,1.0
+South of Scotland,personal care,3,,,insufficient data,,,2.0
+South of Scotland,plumbing,3,,,insufficient data,,,0.0
+South of Scotland,presentation skills,3,,,insufficient data,,,1.0
+South of Scotland,problem solving,3,,,insufficient data,,,1.0
+South of Scotland,project management,3,,,insufficient data,,,1.0
+South of Scotland,property management,3,,,insufficient data,,,1.0
+South of Scotland,provide ICT support,3,,,insufficient data,,,0.0
+South of Scotland,quality assurance,3,,,insufficient data,,,1.0
+South of Scotland,read engineering drawings,3,,,insufficient data,,,1.0
+South of Scotland,recruitment,3,,,insufficient data,,,3.0
+South of Scotland,renewable energy technologies,3,,,insufficient data,,,1.0
+South of Scotland,research,3,,,insufficient data,,,2.0
+South of Scotland,retail sales,3,,,insufficient data,,,0.0
+South of Scotland,risk management,3,,,insufficient data,,,1.0
+South of Scotland,safeguarding,3,,,insufficient data,,,3.0
+South of Scotland,sales techniques,3,,,insufficient data,,,1.0
+South of Scotland,scientific method,3,,,insufficient data,,,0.0
+South of Scotland,security guard duties,3,,,insufficient data,,,0.0
+South of Scotland,serve food and drinks,3,,,insufficient data,,,0.0
+South of Scotland,site management,3,,,insufficient data,,,0.0
+South of Scotland,social work,3,,,insufficient data,,,0.0
+South of Scotland,software development,3,,,insufficient data,,,1.0
+South of Scotland,stakeholder management,3,,,insufficient data,,,1.0
+South of Scotland,statistics,3,,,insufficient data,,,1.0
+South of Scotland,strategic planning,3,,,insufficient data,,,1.0
+South of Scotland,supply chain management,3,,,insufficient data,,,0.0
+South of Scotland,support people with disabilities,3,,,insufficient data,,,0.0
+South of Scotland,taxation,3,,,insufficient data,,,1.0
+South of Scotland,teaching,3,,,insufficient data,,,2.0
+South of Scotland,teamwork,3,,,insufficient data,,,1.0
+South of Scotland,time management,3,,,insufficient data,,,0.0
+South of Scotland,travel services,3,,,insufficient data,,,1.0
+South of Scotland,use Microsoft Office,3,,,insufficient data,,,0.0
+South of Scotland,use spreadsheets software,3,,,insufficient data,,,1.0
+South of Scotland,warehouse operations,3,,,insufficient data,,,0.0
+South of Scotland,web development,3,,,insufficient data,,,1.0
+South of Scotland,welding,3,,,insufficient data,,,1.0
+South of Scotland,work independently,3,,,insufficient data,,,0.0
+South of Scotland,written communication,3,,,insufficient data,,,0.0
+Tayside,ACCA or CIMA qualification,3,,,insufficient data,,,1.0
+Tayside,C#,3,,,insufficient data,,,0.0
+Tayside,C++,3,,,insufficient data,,,1.0
+Tayside,CRM software,3,,,insufficient data,,,1.0
+Tayside,CSCS card,3,,,insufficient data,,,0.0
+Tayside,DevOps,3,,,insufficient data,,,1.0
+Tayside,GMP compliance,3,,,insufficient data,,,1.0
+Tayside,GTCS registration,3,,,insufficient data,,,0.0
+Tayside,Gaelic language,3,,,insufficient data,,,0.0
+Tayside,HGV driving,3,,,insufficient data,,,1.0
+Tayside,HVAC systems,3,,,insufficient data,,,3.0
+Tayside,ICT system administration,3,,,insufficient data,,,3.0
+Tayside,Java (computer programming),3,,,insufficient data,,,3.0
+Tayside,JavaScript,3,,,insufficient data,,,1.0
+Tayside,PLC programming,3,,,insufficient data,,,0.0
+Tayside,Python (computer programming),3,,,insufficient data,,,1.0
+Tayside,R (computer programming),3,,,insufficient data,,,
+Tayside,SQL,3,,,insufficient data,,,0.0
+Tayside,SSSC registration,3,,,insufficient data,,,0.0
+Tayside,Sage accounting software,3,,,insufficient data,,,0.0
+Tayside,account management,3,,,insufficient data,,,1.0
+Tayside,accounting,3,,,insufficient data,,,1.0
+Tayside,adaptability,3,,,insufficient data,,,3.0
+Tayside,additional support needs,3,,,insufficient data,,,1.0
+Tayside,administration,3,,,insufficient data,,,3.0
+Tayside,agile project management,3,,,insufficient data,,,1.0
+Tayside,attention to detail,3,,,insufficient data,,,0.0
+Tayside,audit,3,,,insufficient data,,,1.0
+Tayside,bookkeeping,3,,,insufficient data,,,1.0
+Tayside,bricklaying,3,,,insufficient data,,,0.0
+Tayside,budgeting,3,,,insufficient data,,,1.0
+Tayside,building surveying,3,,,insufficient data,,,1.0
+Tayside,business intelligence,3,,,insufficient data,,,3.0
+Tayside,call centre operations,3,,,insufficient data,,,2.0
+Tayside,carpentry,3,,,insufficient data,,,0.0
+Tayside,change management,3,,,insufficient data,,,1.0
+Tayside,charity fundraising,3,,,insufficient data,,,0.0
+Tayside,childcare,3,,,insufficient data,,,1.0
+Tayside,civil engineering,3,,,insufficient data,,,3.0
+Tayside,cleaning,3,,,insufficient data,,,2.0
+Tayside,clinical assessment,3,,,insufficient data,,,1.0
+Tayside,cloud technologies,3,,,insufficient data,,,1.0
+Tayside,communication,3,,,insufficient data,,,1.0
+Tayside,computer-aided design,3,,,insufficient data,,,1.0
+Tayside,construction,3,,,insufficient data,,,1.0
+Tayside,content creation,3,,,insufficient data,,,0.0
+Tayside,contract management,3,,,insufficient data,,,1.0
+Tayside,cook,3,,,insufficient data,,,1.0
+Tayside,critical thinking,3,,,insufficient data,,,1.0
+Tayside,curriculum design,3,,,insufficient data,,,0.0
+Tayside,customer service,3,,,insufficient data,,,2.0
+Tayside,cyber security,3,,,insufficient data,,,1.0
+Tayside,data analytics,3,,,insufficient data,,,1.0
+Tayside,data entry,3,,,insufficient data,,,2.0
+Tayside,database management systems,3,,,insufficient data,,,1.0
+Tayside,drive vehicles,3,,,insufficient data,,,2.0
+Tayside,electrical engineering,3,,,insufficient data,,,1.0
+Tayside,environmental management,3,,,insufficient data,,,1.0
+Tayside,financial analysis,3,,,insufficient data,,,0.0
+Tayside,financial reporting,3,,,insufficient data,,,1.0
+Tayside,first aid,3,,,insufficient data,,,0.0
+Tayside,food hygiene,3,,,insufficient data,,,3.0
+Tayside,graphic design,3,,,insufficient data,,,1.0
+Tayside,health and safety regulations,3,,,insufficient data,,,3.0
+Tayside,hotel management,3,,,insufficient data,,,1.0
+Tayside,housekeeping,3,,,insufficient data,,,2.0
+Tayside,human resources,3,,,insufficient data,,,1.0
+Tayside,infection control,3,,,insufficient data,,,0.0
+Tayside,interpersonal skills,3,,,insufficient data,,,0.0
+Tayside,inventory management,3,,,insufficient data,,,3.0
+Tayside,laboratory techniques,3,,,insufficient data,,,2.0
+Tayside,leadership,3,,,insufficient data,,,1.0
+Tayside,lean manufacturing,3,,,insufficient data,,,1.0
+Tayside,legal advice,3,,,insufficient data,,,1.0
+Tayside,machine learning,3,,,insufficient data,,,1.0
+Tayside,maintain electrical equipment,3,,,insufficient data,,,0.0
+Tayside,maintain mechanical equipment,3,,,insufficient data,,,0.0
+Tayside,manage ICT network,3,,,insufficient data,,,0.0
+Tayside,manage diary,3,,,insufficient data,,,2.0
+Tayside,manage staff,3,,,insufficient data,,,0.0
+Tayside,manufacturing operations,3,,,insufficient data,,,1.0
+Tayside,marketing,3,,,insufficient data,,,1.0
+Tayside,mechanical engineering,3,,,insufficient data,,,3.0
+Tayside,medication administration,3,,,insufficient data,,,3.0
+Tayside,mental health,3,,,insufficient data,,,1.0
+Tayside,merchandising,3,,,insufficient data,,,0.0
+Tayside,negotiation,3,,,insufficient data,,,3.0
+Tayside,nursing,3,,,insufficient data,,,0.0
+Tayside,oil and gas,3,,,insufficient data,,,1.0
+Tayside,operate cash register,3,,,insufficient data,,,0.0
+Tayside,operate forklift,3,,,insufficient data,,,0.0
+Tayside,operations management,3,,,insufficient data,,,1.0
+Tayside,painting and decorating,3,,,insufficient data,,,0.0
+Tayside,patient care,3,,,insufficient data,,,1.0
+Tayside,payroll,3,,,insufficient data,,,1.0
+Tayside,personal care,3,,,insufficient data,,,2.0
+Tayside,plumbing,3,,,insufficient data,,,0.0
+Tayside,presentation skills,3,,,insufficient data,,,1.0
+Tayside,problem solving,3,,,insufficient data,,,1.0
+Tayside,project management,3,,,insufficient data,,,1.0
+Tayside,property management,3,,,insufficient data,,,1.0
+Tayside,provide ICT support,3,,,insufficient data,,,0.0
+Tayside,quality assurance,3,,,insufficient data,,,1.0
+Tayside,read engineering drawings,3,,,insufficient data,,,1.0
+Tayside,recruitment,3,,,insufficient data,,,3.0
+Tayside,renewable energy technologies,3,,,insufficient data,,,1.0
+Tayside,research,3,,,insufficient data,,,2.0
+Tayside,retail sales,3,,,insufficient data,,,0.0
+Tayside,risk management,3,,,insufficient data,,,1.0
+Tayside,safeguarding,3,,,insufficient data,,,3.0
+Tayside,sales techniques,3,,,insufficient data,,,1.0
+Tayside,scientific method,3,,,insufficient data,,,0.0
+Tayside,security guard duties,3,,,insufficient data,,,0.0
+Tayside,serve food and drinks,3,,,insufficient data,,,0.0
+Tayside,site management,3,,,insufficient data,,,0.0
+Tayside,social work,3,,,insufficient data,,,0.0
+Tayside,software development,3,,,insufficient data,,,1.0
+Tayside,stakeholder management,3,,,insufficient data,,,1.0
+Tayside,statistics,3,,,insufficient data,,,1.0
+Tayside,strategic planning,3,,,insufficient data,,,1.0
+Tayside,supply chain management,3,,,insufficient data,,,0.0
+Tayside,support people with disabilities,3,,,insufficient data,,,0.0
+Tayside,taxation,3,,,insufficient data,,,1.0
+Tayside,teaching,3,,,insufficient data,,,2.0
+Tayside,teamwork,3,,,insufficient data,,,1.0
+Tayside,time management,3,,,insufficient data,,,0.0
+Tayside,travel services,3,,,insufficient data,,,1.0
+Tayside,use Microsoft Office,3,,,insufficient data,,,0.0
+Tayside,use spreadsheets software,3,,,insufficient data,,,1.0
+Tayside,warehouse operations,3,,,insufficient data,,,0.0
+Tayside,web development,3,,,insufficient data,,,1.0
+Tayside,welding,3,,,insufficient data,,,1.0
+Tayside,work independently,3,,,insufficient data,,,0.0
+Tayside,written communication,3,,,insufficient data,,,0.0
+Unassigned,ACCA or CIMA qualification,2,,,insufficient data,,,1.0
+Unassigned,C#,2,,,insufficient data,,,0.0
+Unassigned,C++,2,,,insufficient data,,,1.0
+Unassigned,CRM software,2,,,insufficient data,,,1.0
+Unassigned,CSCS card,2,,,insufficient data,,,0.0
+Unassigned,DevOps,2,,,insufficient data,,,1.0
+Unassigned,GMP compliance,2,,,insufficient data,,,1.0
+Unassigned,GTCS registration,2,,,insufficient data,,,0.0
+Unassigned,Gaelic language,2,,,insufficient data,,,0.0
+Unassigned,HGV driving,2,,,insufficient data,,,1.0
+Unassigned,HVAC systems,2,,,insufficient data,,,3.0
+Unassigned,ICT system administration,2,,,insufficient data,,,3.0
+Unassigned,Java (computer programming),2,,,insufficient data,,,3.0
+Unassigned,JavaScript,2,,,insufficient data,,,1.0
+Unassigned,PLC programming,2,,,insufficient data,,,0.0
+Unassigned,Python (computer programming),2,,,insufficient data,,,1.0
+Unassigned,R (computer programming),2,,,insufficient data,,,
+Unassigned,SQL,2,,,insufficient data,,,0.0
+Unassigned,SSSC registration,2,,,insufficient data,,,0.0
+Unassigned,Sage accounting software,2,,,insufficient data,,,0.0
+Unassigned,account management,2,,,insufficient data,,,1.0
+Unassigned,accounting,2,,,insufficient data,,,1.0
+Unassigned,adaptability,2,,,insufficient data,,,3.0
+Unassigned,additional support needs,2,,,insufficient data,,,1.0
+Unassigned,administration,2,,,insufficient data,,,3.0
+Unassigned,agile project management,2,,,insufficient data,,,1.0
+Unassigned,attention to detail,2,,,insufficient data,,,0.0
+Unassigned,audit,2,,,insufficient data,,,1.0
+Unassigned,bookkeeping,2,,,insufficient data,,,1.0
+Unassigned,bricklaying,2,,,insufficient data,,,0.0
+Unassigned,budgeting,2,,,insufficient data,,,1.0
+Unassigned,building surveying,2,,,insufficient data,,,1.0
+Unassigned,business intelligence,2,,,insufficient data,,,3.0
+Unassigned,call centre operations,2,,,insufficient data,,,2.0
+Unassigned,carpentry,2,,,insufficient data,,,0.0
+Unassigned,change management,2,,,insufficient data,,,1.0
+Unassigned,charity fundraising,2,,,insufficient data,,,0.0
+Unassigned,childcare,2,,,insufficient data,,,1.0
+Unassigned,civil engineering,2,,,insufficient data,,,3.0
+Unassigned,cleaning,2,,,insufficient data,,,2.0
+Unassigned,clinical assessment,2,,,insufficient data,,,1.0
+Unassigned,cloud technologies,2,,,insufficient data,,,1.0
+Unassigned,communication,2,,,insufficient data,,,1.0
+Unassigned,computer-aided design,2,,,insufficient data,,,1.0
+Unassigned,construction,2,,,insufficient data,,,1.0
+Unassigned,content creation,2,,,insufficient data,,,0.0
+Unassigned,contract management,2,,,insufficient data,,,1.0
+Unassigned,cook,2,,,insufficient data,,,1.0
+Unassigned,critical thinking,2,,,insufficient data,,,1.0
+Unassigned,curriculum design,2,,,insufficient data,,,0.0
+Unassigned,customer service,2,,,insufficient data,,,2.0
+Unassigned,cyber security,2,,,insufficient data,,,1.0
+Unassigned,data analytics,2,,,insufficient data,,,1.0
+Unassigned,data entry,2,,,insufficient data,,,2.0
+Unassigned,database management systems,2,,,insufficient data,,,1.0
+Unassigned,drive vehicles,2,,,insufficient data,,,2.0
+Unassigned,electrical engineering,2,,,insufficient data,,,1.0
+Unassigned,environmental management,2,,,insufficient data,,,1.0
+Unassigned,financial analysis,2,,,insufficient data,,,0.0
+Unassigned,financial reporting,2,,,insufficient data,,,1.0
+Unassigned,first aid,2,,,insufficient data,,,0.0
+Unassigned,food hygiene,2,,,insufficient data,,,3.0
+Unassigned,graphic design,2,,,insufficient data,,,1.0
+Unassigned,health and safety regulations,2,,,insufficient data,,,3.0
+Unassigned,hotel management,2,,,insufficient data,,,1.0
+Unassigned,housekeeping,2,,,insufficient data,,,2.0
+Unassigned,human resources,2,,,insufficient data,,,1.0
+Unassigned,infection control,2,,,insufficient data,,,0.0
+Unassigned,interpersonal skills,2,,,insufficient data,,,0.0
+Unassigned,inventory management,2,,,insufficient data,,,3.0
+Unassigned,laboratory techniques,2,,,insufficient data,,,2.0
+Unassigned,leadership,2,,,insufficient data,,,1.0
+Unassigned,lean manufacturing,2,,,insufficient data,,,1.0
+Unassigned,legal advice,2,,,insufficient data,,,1.0
+Unassigned,machine learning,2,,,insufficient data,,,1.0
+Unassigned,maintain electrical equipment,2,,,insufficient data,,,0.0
+Unassigned,maintain mechanical equipment,2,,,insufficient data,,,0.0
+Unassigned,manage ICT network,2,,,insufficient data,,,0.0
+Unassigned,manage diary,2,,,insufficient data,,,2.0
+Unassigned,manage staff,2,,,insufficient data,,,0.0
+Unassigned,manufacturing operations,2,,,insufficient data,,,1.0
+Unassigned,marketing,2,,,insufficient data,,,1.0
+Unassigned,mechanical engineering,2,,,insufficient data,,,3.0
+Unassigned,medication administration,2,,,insufficient data,,,3.0
+Unassigned,mental health,2,,,insufficient data,,,1.0
+Unassigned,merchandising,2,,,insufficient data,,,0.0
+Unassigned,negotiation,2,,,insufficient data,,,3.0
+Unassigned,nursing,2,,,insufficient data,,,0.0
+Unassigned,oil and gas,2,,,insufficient data,,,1.0
+Unassigned,operate cash register,2,,,insufficient data,,,0.0
+Unassigned,operate forklift,2,,,insufficient data,,,0.0
+Unassigned,operations management,2,,,insufficient data,,,1.0
+Unassigned,painting and decorating,2,,,insufficient data,,,0.0
+Unassigned,patient care,2,,,insufficient data,,,1.0
+Unassigned,payroll,2,,,insufficient data,,,1.0
+Unassigned,personal care,2,,,insufficient data,,,2.0
+Unassigned,plumbing,2,,,insufficient data,,,0.0
+Unassigned,presentation skills,2,,,insufficient data,,,1.0
+Unassigned,problem solving,2,,,insufficient data,,,1.0
+Unassigned,project management,2,,,insufficient data,,,1.0
+Unassigned,property management,2,,,insufficient data,,,1.0
+Unassigned,provide ICT support,2,,,insufficient data,,,0.0
+Unassigned,quality assurance,2,,,insufficient data,,,1.0
+Unassigned,read engineering drawings,2,,,insufficient data,,,1.0
+Unassigned,recruitment,2,,,insufficient data,,,3.0
+Unassigned,renewable energy technologies,2,,,insufficient data,,,1.0
+Unassigned,research,2,,,insufficient data,,,2.0
+Unassigned,retail sales,2,,,insufficient data,,,0.0
+Unassigned,risk management,2,,,insufficient data,,,1.0
+Unassigned,safeguarding,2,,,insufficient data,,,3.0
+Unassigned,sales techniques,2,,,insufficient data,,,1.0
+Unassigned,scientific method,2,,,insufficient data,,,0.0
+Unassigned,security guard duties,2,,,insufficient data,,,0.0
+Unassigned,serve food and drinks,2,,,insufficient data,,,0.0
+Unassigned,site management,2,,,insufficient data,,,0.0
+Unassigned,social work,2,,,insufficient data,,,0.0
+Unassigned,software development,2,,,insufficient data,,,1.0
+Unassigned,stakeholder management,2,,,insufficient data,,,1.0
+Unassigned,statistics,2,,,insufficient data,,,1.0
+Unassigned,strategic planning,2,,,insufficient data,,,1.0
+Unassigned,supply chain management,2,,,insufficient data,,,0.0
+Unassigned,support people with disabilities,2,,,insufficient data,,,0.0
+Unassigned,taxation,2,,,insufficient data,,,1.0
+Unassigned,teaching,2,,,insufficient data,,,2.0
+Unassigned,teamwork,2,,,insufficient data,,,1.0
+Unassigned,time management,2,,,insufficient data,,,0.0
+Unassigned,travel services,2,,,insufficient data,,,1.0
+Unassigned,use Microsoft Office,2,,,insufficient data,,,0.0
+Unassigned,use spreadsheets software,2,,,insufficient data,,,1.0
+Unassigned,warehouse operations,2,,,insufficient data,,,0.0
+Unassigned,web development,2,,,insufficient data,,,1.0
+Unassigned,welding,2,,,insufficient data,,,1.0
+Unassigned,work independently,2,,,insufficient data,,,0.0
+Unassigned,written communication,2,,,insufficient data,,,0.0

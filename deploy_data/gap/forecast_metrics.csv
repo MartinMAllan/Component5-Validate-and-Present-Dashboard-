@@ -1,0 +1,46 @@
+skill,model,n_months,MAE,RMSE,MAPE,SMAPE,best
+customer service,naive,10,1455.667,1595.279,162.364,129.862,True
+customer service,holt,10,1894.662,2361.908,259.712,118.216,False
+customer service,arima,10,1989.734,2421.653,264.648,127.891,False
+drive vehicles,naive,10,880.0,943.203,159.692,126.854,True
+drive vehicles,holt,10,1091.167,1361.275,246.796,114.073,False
+drive vehicles,arima,10,1175.323,1408.819,253.423,126.436,False
+retail sales,naive,10,822.0,913.349,177.543,141.752,True
+retail sales,holt,10,1131.108,1388.282,295.428,140.938,False
+retail sales,arima,10,1172.186,1419.244,298.635,146.997,False
+sales techniques,naive,10,618.667,669.978,187.904,132.04,True
+sales techniques,holt,10,778.867,973.786,298.556,120.356,False
+sales techniques,arima,10,799.581,956.947,289.442,128.41,False
+cleaning,naive,10,516.667,582.067,154.364,132.189,True
+cleaning,holt,10,710.407,885.412,254.846,124.008,False
+cleaning,arima,10,677.034,815.412,234.554,130.711,False
+human resources,naive,10,470.667,530.13,187.021,121.788,True
+human resources,holt,10,630.339,798.139,310.065,109.538,False
+human resources,arima,10,597.865,735.636,284.838,112.844,False
+personal care,naive,10,369.333,424.756,106.667,108.212,True
+personal care,holt,10,534.294,658.106,177.888,112.793,False
+personal care,arima,10,490.991,577.999,162.001,126.038,False
+cook,naive,10,433.333,479.403,142.045,126.165,True
+cook,holt,10,578.461,718.931,227.291,115.831,False
+cook,arima,10,563.76,677.473,214.153,121.761,False
+operations management,naive,10,440.333,487.985,185.352,137.04,True
+operations management,holt,10,628.535,758.897,310.898,141.652,False
+operations management,arima,10,609.173,716.718,290.21,148.907,False
+manage staff,naive,10,419.333,456.784,190.4,133.465,True
+manage staff,holt,10,538.642,669.423,307.607,128.123,False
+manage staff,arima,10,543.738,649.271,294.844,135.138,False
+construction,naive,10,421.667,462.424,255.823,134.261,True
+construction,holt,10,538.005,674.472,420.004,127.283,False
+construction,arima,10,531.0,649.136,397.173,123.958,False
+manufacturing operations,naive,10,359.333,396.159,170.161,122.446,True
+manufacturing operations,holt,10,470.936,589.357,273.992,110.735,False
+manufacturing operations,arima,10,457.973,557.094,258.176,114.575,False
+hotel management,naive,10,342.667,365.721,182.638,132.862,True
+hotel management,holt,10,432.14,529.569,285.686,124.307,False
+hotel management,arima,10,445.373,522.563,278.284,133.828,False
+leadership,naive,10,345.333,384.376,186.552,127.129,True
+leadership,holt,10,456.221,574.374,305.614,113.782,False
+leadership,arima,10,440.851,537.935,284.619,118.414,False
+childcare,naive,10,357.333,407.994,194.358,135.625,True
+childcare,holt,10,535.796,653.186,339.344,147.731,False
+childcare,arima,10,463.628,560.888,294.801,134.321,False

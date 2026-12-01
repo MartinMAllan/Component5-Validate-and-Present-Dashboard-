@@ -1,0 +1,11 @@
+risk_id,cluster,risk,likelihood,impact,owner,contingency,status
+R01,Data and technology,Adzuna API quota or rate limit interrupts collection,4,4,Shedrack Nwanaforo,Resume from saved raw pages; collect fewer categories per day,Open
+R02,Data and technology,Single snapshot gives survivor-biased monthly series,5,4,Shedrack Nwanaforo,Collect weekly snapshots from Week 6 onwards,Open
+R03,Data and technology,Skill extraction F1 below 0.70 target,3,4,Chetachukwu Nnadi,Fall back to dictionary baseline and report strict and loose scores,Open
+R04,Data and technology,Curriculum descriptors unavailable or behind logins,3,4,Abdullahi Ibrahim,Limit to three subject areas with public catalogues,Open
+R05,Data and technology,Small regional cells give unstable gap estimates,4,3,Ighodaro Osadebamwen,Pool neighbouring regions or flag small cells,Open
+R06,Project,Component hand-over delayed beyond Week 7,3,5,Akinfenwa Temitope Sarah,Use sample_data fallbacks so downstream work continues,Open
+R07,People,Team member unavailable for a sprint,2,3,Akinfenwa Temitope Sarah,Pair working and documented READMEs per component,Open
+R08,External,Benchmark data released late or in incompatible units,2,3,Akinfenwa Temitope Sarah,Triangulate with Regional Skills Assessments and shortage lists,Open
+R09,Management,Scope creep from optional models such as LSTM or re-ranking,3,2,Akinfenwa Temitope Sarah,Hold to Definition of Done and backlog extras,Open
+R10,Economic,Cooler 2025-26 labour market distorts demand trends,3,3,Ighodaro Osadebamwen,Report trends as relative shares with caveats,Open

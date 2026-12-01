@@ -1,0 +1,18 @@
+version: "0.1.0"
+gap_dir: ../Gap-Analysis/output
+gap_sample_dir: sample_data/gap_outputs
+quality_report: ../Data-Integration/output/quality_report.csv
+quality_sample: sample_data/quality_report.csv
+benchmark_input: input/benchmark.csv
+benchmark_sample: sample_data/benchmark_ILLUSTRATIVE.csv
+governance_dir: governance
+output_dir: output
+deploy_dir: deploy_data
+min_validation_pairs: 5
+definition_of_done:
+  duplicate_job_id_rate: 0.0
+  exact_duplicate_text_rate: 0.0
+  outside_scotland: 0
+  unassigned_region: 0.05
+  missing_employer: 0.05
+user_name: ""

@@ -1,0 +1,331 @@
+skill,month,model,forecast,lower,upper
+customer service,2026-12,naive,591.0,0.0,2393.23
+customer service,2027-01,naive,591.0,0.0,3139.74
+customer service,2027-02,naive,591.0,0.0,3712.55
+customer service,2027-03,naive,591.0,0.0,4195.46
+customer service,2027-04,naive,591.0,0.0,4620.91
+customer service,2027-05,naive,591.0,0.0,5005.54
+customer service,2027-06,naive,591.0,0.0,5359.25
+customer service,2027-07,naive,591.0,0.0,5688.47
+customer service,2027-08,naive,591.0,0.0,5997.69
+customer service,2027-09,naive,591.0,0.0,6290.15
+customer service,2027-10,naive,591.0,0.0,6568.32
+customer service,2027-11,naive,591.0,0.0,6834.11
+customer service,2024-10,observed,60.0,,
+customer service,2026-02,observed,9.0,,
+customer service,2026-04,observed,13.0,,
+customer service,2026-05,observed,32.0,,
+customer service,2026-06,observed,27.0,,
+customer service,2026-07,observed,51.0,,
+customer service,2026-08,observed,100.0,,
+customer service,2026-09,observed,633.0,,
+customer service,2026-10,observed,2529.0,,
+customer service,2026-11,observed,591.0,,
+drive vehicles,2026-12,naive,362.0,0.0,1428.85
+drive vehicles,2027-01,naive,362.0,0.0,1870.75
+drive vehicles,2027-02,naive,362.0,0.0,2209.83
+drive vehicles,2027-03,naive,362.0,0.0,2495.7
+drive vehicles,2027-04,naive,362.0,0.0,2747.54
+drive vehicles,2027-05,naive,362.0,0.0,2975.23
+drive vehicles,2027-06,naive,362.0,0.0,3184.61
+drive vehicles,2027-07,naive,362.0,0.0,3379.5
+drive vehicles,2027-08,naive,362.0,0.0,3562.54
+drive vehicles,2027-09,naive,362.0,0.0,3735.67
+drive vehicles,2027-10,naive,362.0,0.0,3900.33
+drive vehicles,2027-11,naive,362.0,0.0,4057.67
+drive vehicles,2024-10,observed,82.0,,
+drive vehicles,2026-02,observed,11.0,,
+drive vehicles,2026-04,observed,12.0,,
+drive vehicles,2026-05,observed,22.0,,
+drive vehicles,2026-06,observed,20.0,,
+drive vehicles,2026-07,observed,37.0,,
+drive vehicles,2026-08,observed,66.0,,
+drive vehicles,2026-09,observed,470.0,,
+drive vehicles,2026-10,observed,1534.0,,
+drive vehicles,2026-11,observed,362.0,,
+retail sales,2026-12,naive,302.0,0.0,1333.54
+retail sales,2027-01,naive,302.0,0.0,1760.82
+retail sales,2027-02,naive,302.0,0.0,2088.69
+retail sales,2027-03,naive,302.0,0.0,2365.09
+retail sales,2027-04,naive,302.0,0.0,2608.6
+retail sales,2027-05,naive,302.0,0.0,2828.76
+retail sales,2027-06,naive,302.0,0.0,3031.21
+retail sales,2027-07,naive,302.0,0.0,3219.65
+retail sales,2027-08,naive,302.0,0.0,3396.63
+retail sales,2027-09,naive,302.0,0.0,3564.03
+retail sales,2027-10,naive,302.0,0.0,3723.24
+retail sales,2027-11,naive,302.0,0.0,3875.37
+retail sales,2024-10,observed,0.0,,
+retail sales,2026-02,observed,1.0,,
+retail sales,2026-04,observed,13.0,,
+retail sales,2026-05,observed,6.0,,
+retail sales,2026-06,observed,7.0,,
+retail sales,2026-07,observed,19.0,,
+retail sales,2026-08,observed,28.0,,
+retail sales,2026-09,observed,287.0,,
+retail sales,2026-10,observed,1398.0,,
+retail sales,2026-11,observed,302.0,,
+sales techniques,2026-12,naive,208.0,0.0,964.94
+sales techniques,2027-01,naive,208.0,0.0,1278.48
+sales techniques,2027-02,naive,208.0,0.0,1519.06
+sales techniques,2027-03,naive,208.0,0.0,1721.89
+sales techniques,2027-04,naive,208.0,0.0,1900.58
+sales techniques,2027-05,naive,208.0,0.0,2062.12
+sales techniques,2027-06,naive,208.0,0.0,2210.68
+sales techniques,2027-07,naive,208.0,0.0,2348.96
+sales techniques,2027-08,naive,208.0,0.0,2478.83
+sales techniques,2027-09,naive,208.0,0.0,2601.66
+sales techniques,2027-10,naive,208.0,0.0,2718.49
+sales techniques,2027-11,naive,208.0,0.0,2830.13
+sales techniques,2024-10,observed,0.0,,
+sales techniques,2026-02,observed,5.0,,
+sales techniques,2026-04,observed,5.0,,
+sales techniques,2026-05,observed,8.0,,
+sales techniques,2026-06,observed,20.0,,
+sales techniques,2026-07,observed,24.0,,
+sales techniques,2026-08,observed,42.0,,
+sales techniques,2026-09,observed,301.0,,
+sales techniques,2026-10,observed,1053.0,,
+sales techniques,2026-11,observed,208.0,,
+cleaning,2026-12,naive,226.0,0.0,883.71
+cleaning,2027-01,naive,226.0,0.0,1156.14
+cleaning,2027-02,naive,226.0,0.0,1365.19
+cleaning,2027-03,naive,226.0,0.0,1541.42
+cleaning,2027-04,naive,226.0,0.0,1696.68
+cleaning,2027-05,naive,226.0,0.0,1837.05
+cleaning,2027-06,naive,226.0,0.0,1966.14
+cleaning,2027-07,naive,226.0,0.0,2086.29
+cleaning,2027-08,naive,226.0,0.0,2199.13
+cleaning,2027-09,naive,226.0,0.0,2305.86
+cleaning,2027-10,naive,226.0,0.0,2407.38
+cleaning,2027-11,naive,226.0,0.0,2504.38
+cleaning,2024-10,observed,30.0,,
+cleaning,2026-02,observed,0.0,,
+cleaning,2026-04,observed,2.0,,
+cleaning,2026-05,observed,2.0,,
+cleaning,2026-06,observed,6.0,,
+cleaning,2026-07,observed,11.0,,
+cleaning,2026-08,observed,30.0,,
+cleaning,2026-09,observed,169.0,,
+cleaning,2026-10,observed,903.0,,
+cleaning,2026-11,observed,226.0,,
+human resources,2026-12,naive,158.0,0.0,757.49
+human resources,2027-01,naive,158.0,0.0,1005.81
+human resources,2027-02,naive,158.0,0.0,1196.35
+human resources,2027-03,naive,158.0,0.0,1356.98
+human resources,2027-04,naive,158.0,0.0,1498.5
+human resources,2027-05,naive,158.0,0.0,1626.45
+human resources,2027-06,naive,158.0,0.0,1744.11
+human resources,2027-07,naive,158.0,0.0,1853.62
+human resources,2027-08,naive,158.0,0.0,1956.48
+human resources,2027-09,naive,158.0,0.0,2053.76
+human resources,2027-10,naive,158.0,0.0,2146.29
+human resources,2027-11,naive,158.0,0.0,2234.7
+human resources,2024-10,observed,0.0,,
+human resources,2026-02,observed,2.0,,
+human resources,2026-04,observed,6.0,,
+human resources,2026-05,observed,15.0,,
+human resources,2026-06,observed,6.0,,
+human resources,2026-07,observed,25.0,,
+human resources,2026-08,observed,58.0,,
+human resources,2026-09,observed,184.0,,
+human resources,2026-10,observed,814.0,,
+human resources,2026-11,observed,158.0,,
+personal care,2026-12,naive,257.0,0.0,735.8
+personal care,2027-01,naive,257.0,0.0,934.13
+personal care,2027-02,naive,257.0,0.0,1086.31
+personal care,2027-03,naive,257.0,0.0,1214.6
+personal care,2027-04,naive,257.0,0.0,1327.63
+personal care,2027-05,naive,257.0,0.0,1429.82
+personal care,2027-06,naive,257.0,0.0,1523.79
+personal care,2027-07,naive,257.0,0.0,1611.25
+personal care,2027-08,naive,257.0,0.0,1693.4
+personal care,2027-09,naive,257.0,0.0,1771.1
+personal care,2027-10,naive,257.0,0.0,1845.0
+personal care,2027-11,naive,257.0,0.0,1915.62
+personal care,2024-10,observed,29.0,,
+personal care,2026-02,observed,9.0,,
+personal care,2026-04,observed,13.0,,
+personal care,2026-05,observed,13.0,,
+personal care,2026-06,observed,23.0,,
+personal care,2026-07,observed,15.0,,
+personal care,2026-08,observed,47.0,,
+personal care,2026-09,observed,129.0,,
+personal care,2026-10,observed,706.0,,
+personal care,2026-11,observed,257.0,,
+cook,2026-12,naive,210.0,0.0,750.74
+cook,2027-01,naive,210.0,0.0,974.72
+cook,2027-02,naive,210.0,0.0,1146.59
+cook,2027-03,naive,210.0,0.0,1291.48
+cook,2027-04,naive,210.0,0.0,1419.13
+cook,2027-05,naive,210.0,0.0,1534.53
+cook,2027-06,naive,210.0,0.0,1640.66
+cook,2027-07,naive,210.0,0.0,1739.44
+cook,2027-08,naive,210.0,0.0,1832.22
+cook,2027-09,naive,210.0,0.0,1919.97
+cook,2027-10,naive,210.0,0.0,2003.43
+cook,2027-11,naive,210.0,0.0,2083.17
+cook,2024-10,observed,0.0,,
+cook,2026-02,observed,2.0,,
+cook,2026-04,observed,8.0,,
+cook,2026-05,observed,5.0,,
+cook,2026-06,observed,9.0,,
+cook,2026-07,observed,13.0,,
+cook,2026-08,observed,32.0,,
+cook,2026-09,observed,176.0,,
+cook,2026-10,observed,771.0,,
+cook,2026-11,observed,210.0,,
+operations management,2026-12,naive,152.0,0.0,703.41
+operations management,2027-01,naive,152.0,0.0,931.81
+operations management,2027-02,naive,152.0,0.0,1107.07
+operations management,2027-03,naive,152.0,0.0,1254.82
+operations management,2027-04,naive,152.0,0.0,1385.0
+operations management,2027-05,naive,152.0,0.0,1502.68
+operations management,2027-06,naive,152.0,0.0,1610.9
+operations management,2027-07,naive,152.0,0.0,1711.63
+operations management,2027-08,naive,152.0,0.0,1806.24
+operations management,2027-09,naive,152.0,0.0,1895.72
+operations management,2027-10,naive,152.0,0.0,1980.83
+operations management,2027-11,naive,152.0,0.0,2062.15
+operations management,2024-10,observed,0.0,,
+operations management,2026-02,observed,3.0,,
+operations management,2026-04,observed,8.0,,
+operations management,2026-05,observed,4.0,,
+operations management,2026-06,observed,9.0,,
+operations management,2026-07,observed,29.0,,
+operations management,2026-08,observed,23.0,,
+operations management,2026-09,observed,166.0,,
+operations management,2026-10,observed,748.0,,
+operations management,2026-11,observed,152.0,,
+manage staff,2026-12,naive,139.0,0.0,655.24
+manage staff,2027-01,naive,139.0,0.0,869.08
+manage staff,2027-02,naive,139.0,0.0,1033.16
+manage staff,2027-03,naive,139.0,0.0,1171.49
+manage staff,2027-04,naive,139.0,0.0,1293.35
+manage staff,2027-05,naive,139.0,0.0,1403.53
+manage staff,2027-06,naive,139.0,0.0,1504.85
+manage staff,2027-07,naive,139.0,0.0,1599.15
+manage staff,2027-08,naive,139.0,0.0,1687.73
+manage staff,2027-09,naive,139.0,0.0,1771.5
+manage staff,2027-10,naive,139.0,0.0,1851.18
+manage staff,2027-11,naive,139.0,0.0,1927.32
+manage staff,2024-10,observed,0.0,,
+manage staff,2026-02,observed,1.0,,
+manage staff,2026-04,observed,12.0,,
+manage staff,2026-05,observed,1.0,,
+manage staff,2026-06,observed,8.0,,
+manage staff,2026-07,observed,11.0,,
+manage staff,2026-08,observed,27.0,,
+manage staff,2026-09,observed,192.0,,
+manage staff,2026-10,observed,712.0,,
+manage staff,2026-11,observed,139.0,,
+construction,2026-12,naive,98.0,0.0,621.03
+construction,2027-01,naive,98.0,0.0,837.67
+construction,2027-02,naive,98.0,0.0,1003.91
+construction,2027-03,naive,98.0,0.0,1144.05
+construction,2027-04,naive,98.0,0.0,1267.52
+construction,2027-05,naive,98.0,0.0,1379.15
+construction,2027-06,naive,98.0,0.0,1481.8
+construction,2027-07,naive,98.0,0.0,1577.34
+construction,2027-08,naive,98.0,0.0,1667.08
+construction,2027-09,naive,98.0,0.0,1751.96
+construction,2027-10,naive,98.0,0.0,1832.68
+construction,2027-11,naive,98.0,0.0,1909.82
+construction,2024-10,observed,0.0,,
+construction,2026-02,observed,6.0,,
+construction,2026-04,observed,5.0,,
+construction,2026-05,observed,9.0,,
+construction,2026-06,observed,11.0,,
+construction,2026-07,observed,16.0,,
+construction,2026-08,observed,35.0,,
+construction,2026-09,observed,194.0,,
+construction,2026-10,observed,699.0,,
+construction,2026-11,observed,98.0,,
+manufacturing operations,2026-12,naive,136.0,0.0,583.57
+manufacturing operations,2027-01,naive,136.0,0.0,768.96
+manufacturing operations,2027-02,naive,136.0,0.0,911.21
+manufacturing operations,2027-03,naive,136.0,0.0,1031.14
+manufacturing operations,2027-04,naive,136.0,0.0,1136.79
+manufacturing operations,2027-05,naive,136.0,0.0,1232.31
+manufacturing operations,2027-06,naive,136.0,0.0,1320.15
+manufacturing operations,2027-07,naive,136.0,0.0,1401.91
+manufacturing operations,2027-08,naive,136.0,0.0,1478.7
+manufacturing operations,2027-09,naive,136.0,0.0,1551.33
+manufacturing operations,2027-10,naive,136.0,0.0,1620.41
+manufacturing operations,2027-11,naive,136.0,0.0,1686.42
+manufacturing operations,2024-10,observed,0.0,,
+manufacturing operations,2026-02,observed,3.0,,
+manufacturing operations,2026-04,observed,7.0,,
+manufacturing operations,2026-05,observed,5.0,,
+manufacturing operations,2026-06,observed,9.0,,
+manufacturing operations,2026-07,observed,24.0,,
+manufacturing operations,2026-08,observed,40.0,,
+manufacturing operations,2026-09,observed,164.0,,
+manufacturing operations,2026-10,observed,627.0,,
+manufacturing operations,2026-11,observed,136.0,,
+hotel management,2026-12,naive,119.0,0.0,532.1
+hotel management,2027-01,naive,119.0,0.0,703.22
+hotel management,2027-02,naive,119.0,0.0,834.52
+hotel management,2027-03,naive,119.0,0.0,945.21
+hotel management,2027-04,naive,119.0,0.0,1042.73
+hotel management,2027-05,naive,119.0,0.0,1130.89
+hotel management,2027-06,naive,119.0,0.0,1211.97
+hotel management,2027-07,naive,119.0,0.0,1287.43
+hotel management,2027-08,naive,119.0,0.0,1358.31
+hotel management,2027-09,naive,119.0,0.0,1425.35
+hotel management,2027-10,naive,119.0,0.0,1489.11
+hotel management,2027-11,naive,119.0,0.0,1550.03
+hotel management,2024-10,observed,0.0,,
+hotel management,2026-02,observed,0.0,,
+hotel management,2026-04,observed,2.0,,
+hotel management,2026-05,observed,6.0,,
+hotel management,2026-06,observed,5.0,,
+hotel management,2026-07,observed,13.0,,
+hotel management,2026-08,observed,19.0,,
+hotel management,2026-09,observed,185.0,,
+hotel management,2026-10,observed,583.0,,
+hotel management,2026-11,observed,119.0,,
+leadership,2026-12,naive,117.0,0.0,551.4
+leadership,2027-01,naive,117.0,0.0,731.34
+leadership,2027-02,naive,117.0,0.0,869.41
+leadership,2027-03,naive,117.0,0.0,985.81
+leadership,2027-04,naive,117.0,0.0,1088.36
+leadership,2027-05,naive,117.0,0.0,1181.07
+leadership,2027-06,naive,117.0,0.0,1266.32
+leadership,2027-07,naive,117.0,0.0,1345.68
+leadership,2027-08,naive,117.0,0.0,1420.21
+leadership,2027-09,naive,117.0,0.0,1490.7
+leadership,2027-10,naive,117.0,0.0,1557.75
+leadership,2027-11,naive,117.0,0.0,1621.82
+leadership,2024-10,observed,0.0,,
+leadership,2026-02,observed,2.0,,
+leadership,2026-04,observed,3.0,,
+leadership,2026-05,observed,6.0,,
+leadership,2026-06,observed,6.0,,
+leadership,2026-07,observed,18.0,,
+leadership,2026-08,observed,33.0,,
+leadership,2026-09,observed,140.0,,
+leadership,2026-10,observed,593.0,,
+leadership,2026-11,observed,117.0,,
+childcare,2026-12,naive,116.0,0.0,577.08
+childcare,2027-01,naive,116.0,0.0,768.07
+childcare,2027-02,naive,116.0,0.0,914.62
+childcare,2027-03,naive,116.0,0.0,1038.17
+childcare,2027-04,naive,116.0,0.0,1147.02
+childcare,2027-05,naive,116.0,0.0,1245.42
+childcare,2027-06,naive,116.0,0.0,1335.91
+childcare,2027-07,naive,116.0,0.0,1420.14
+childcare,2027-08,naive,116.0,0.0,1499.25
+childcare,2027-09,naive,116.0,0.0,1574.08
+childcare,2027-10,naive,116.0,0.0,1645.24
+childcare,2027-11,naive,116.0,0.0,1713.24
+childcare,2024-10,observed,0.0,,
+childcare,2026-02,observed,5.0,,
+childcare,2026-04,observed,7.0,,
+childcare,2026-05,observed,2.0,,
+childcare,2026-06,observed,8.0,,
+childcare,2026-07,observed,15.0,,
+childcare,2026-08,observed,22.0,,
+childcare,2026-09,observed,101.0,,
+childcare,2026-10,observed,605.0,,
+childcare,2026-11,observed,116.0,,
